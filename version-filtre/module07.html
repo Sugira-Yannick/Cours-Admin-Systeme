@@ -10,12 +10,12 @@
     <style>
         /* === SYSTÈME DE COULEURS PRINCIPAL === */
         :root {
-            --rouge-critique: #dc3545;
-            --orange-avertissement: #fd7e14;
-            --vert-success: #28a745;
-            --bleu-information: #007bff;
-            --violet-concept: #6f42c1;
-            --noir-code: #212529;
+            --rouge-critique:#ef4444;
+            --orange-avertissement:#f97316;
+            --vert-success:#22c55e;
+            --bleu-information:#06b6d4;
+            --violet-concept:#a855f7;
+            --noir-code:#eef4ff;
             --gris-fond: #f8f9fa;
             --blanc: #ffffff;
             --border-radius: 8px;
@@ -32,8 +32,8 @@
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             line-height: 1.6;
-            color: #333;
-            background-color: var(--gris-fond);
+            color:#9aa8ba;
+            background-color:#12122a;
             padding: 20px;
             max-width: 1200px;
             margin: 0 auto;
@@ -50,10 +50,10 @@
             text-align: center;
             margin-bottom: 40px;
             padding: 30px;
-            background: linear-gradient(135deg, var(--bleu-information), var(--violet-concept));
-            color: white;
+            background:linear-gradient(135deg, rgba(6,182,212,.18), rgba(168,85,247,.18));
+            color:white;
             border-radius: var(--border-radius);
-            box-shadow: var(--box-shadow);
+            box-shadow:var(--box-shadow);
         }
         
         .module-title {
@@ -68,12 +68,12 @@
         
         /* === CARDS DE CONTENU === */
         .section-card {
-            background: var(--blanc);
+            background:#12122a;
             border-radius: var(--border-radius);
             padding: 30px;
             margin-bottom: 30px;
-            box-shadow: var(--box-shadow);
-            border-left: 5px solid;
+            box-shadow:var(--box-shadow);
+            border-left:5px solid;
         }
         
         .section-title {
@@ -85,43 +85,43 @@
         
         /* === COULEURS PAR PRIORITÉ === */
         .section-rouge {
-            border-left-color: var(--rouge-critique);
+            border-left-color:var(--rouge-critique);
         }
         
         .section-rouge .section-title {
-            color: var(--rouge-critique);
+            color:var(--rouge-critique);
         }
         
         .section-orange {
-            border-left-color: var(--orange-avertissement);
+            border-left-color:var(--orange-avertissement);
         }
         
         .section-orange .section-title {
-            color: var(--orange-avertissement);
+            color:var(--orange-avertissement);
         }
         
         .section-vert {
-            border-left-color: var(--vert-success);
+            border-left-color:var(--vert-success);
         }
         
         .section-vert .section-title {
-            color: var(--vert-success);
+            color:var(--vert-success);
         }
         
         .section-bleu {
-            border-left-color: var(--bleu-information);
+            border-left-color:var(--bleu-information);
         }
         
         .section-bleu .section-title {
-            color: var(--bleu-information);
+            color:var(--bleu-information);
         }
         
         .section-violet {
-            border-left-color: var(--violet-concept);
+            border-left-color:var(--violet-concept);
         }
         
         .section-violet .section-title {
-            color: var(--violet-concept);
+            color:var(--violet-concept);
         }
         
         /* === TYPOGRAPHIE SPÉCIFIQUE === */
@@ -133,7 +133,7 @@
         
         .loi-item::before {
             content: '!';
-            color: var(--rouge-critique);
+            color:var(--rouge-critique);
             font-weight: bold;
             position: absolute;
             left: 0;
@@ -141,7 +141,7 @@
         
         .piege-item::before {
             content: '?';
-            color: var(--orange-avertissement);
+            color:var(--orange-avertissement);
             font-weight: bold;
             position: absolute;
             left: 0;
@@ -149,7 +149,7 @@
         
         .solution-item::before {
             content: '+';
-            color: var(--vert-success);
+            color:var(--vert-success);
             font-weight: bold;
             position: absolute;
             left: 0;
@@ -157,8 +157,8 @@
         
         /* === BLOCS DE CODE - CORRIGÉ === */
         .code-container {
-            background-color: var(--noir-code);
-            color: #f8f9fa;
+            background-color:#12122a;
+            color:#f8f9fa;
             border-radius: var(--border-radius);
             margin: 20px 0;
             overflow-x: auto;
@@ -170,16 +170,16 @@
             justify-content: space-between;
             align-items: center;
             padding: 10px 15px;
-            background-color: rgba(255,255,255,0.1);
-            color: #aaa;
+            background-color:rgba(255,255,255,0.1);
+            color:#aaa;
             font-size: 0.9rem;
-            border-bottom: 1px solid rgba(255,255,255,0.2);
+            border-bottom:1px solid rgba(255,255,255,0.2);
         }
         
         .copy-btn {
-            background: var(--bleu-information);
-            color: white;
-            border: none;
+            background:rgba(6,182,212,.18);
+            color:white;
+            border:none;
             padding: 5px 10px;
             border-radius: 4px;
             cursor: pointer;
@@ -203,28 +203,28 @@
         }
         
         .code-cisco {
-            border-left: 4px solid var(--bleu-information);
+            border-left:4px solid var(--bleu-information);
         }
         
         .code-python {
-            border-left: 4px solid var(--vert-success);
+            border-left:4px solid var(--vert-success);
         }
         
         .code-yaml {
-            border-left: 4px solid var(--violet-concept);
+            border-left:4px solid var(--violet-concept);
         }
         
         .code-bash {
-            border-left: 4px solid var(--orange-avertissement);
+            border-left:4px solid var(--orange-avertissement);
         }
         
         /* === DIAGRAMMES MERMAID === */
         .mermaid-container {
-            background: white;
+            background:#0d0d1e;
             padding: 20px;
             border-radius: var(--border-radius);
             margin: 20px 0;
-            border: 2px solid var(--bleu-information);
+            border:2px solid var(--bleu-information);
             overflow-x: auto;
         }
         
@@ -237,38 +237,38 @@
         table {
             width: 100%;
             border-collapse: collapse;
-            background: white;
+            background:#0d0d1e;
         }
         
         th {
-            background-color: var(--bleu-information);
-            color: white;
+            background-color:rgba(6,182,212,.18);
+            color:white;
             padding: 12px;
             text-align: left;
         }
         
         td {
             padding: 12px;
-            border-bottom: 1px solid #ddd;
+            border-bottom:1px solid rgba(74,242,200,.18);
         }
         
         tr:hover {
-            background-color: #f5f5f5;
+            background-color:#0d0d1e;
         }
         
         /* === INTERACTIVITÉ === */
         .quiz-container {
-            background: var(--gris-fond);
+            background:#12122a;
             padding: 20px;
             border-radius: var(--border-radius);
             margin: 20px 0;
-            border: 2px dashed var(--orange-avertissement);
+            border:2px dashed var(--orange-avertissement);
         }
         
         .quiz-question {
             font-weight: bold;
             margin-bottom: 15px;
-            color: var(--orange-avertissement);
+            color:var(--orange-avertissement);
         }
         
         .quiz-options {
@@ -278,37 +278,37 @@
         .quiz-option {
             margin: 8px 0;
             padding: 10px;
-            background: white;
+            background:#0d0d1e;
             border-radius: 6px;
             cursor: pointer;
             transition: all 0.3s;
         }
         
         .quiz-option:hover {
-            background: #e9ecef;
+            background:#12122a;
             transform: translateX(5px);
         }
         
         .quiz-reponse {
             display: none;
             padding: 15px;
-            background: var(--vert-success);
-            color: white;
+            background:rgba(34,197,94,.18);
+            color:white;
             border-radius: var(--border-radius);
             margin-top: 15px;
         }
         
         .simulateur {
-            background: white;
-            border: 2px solid var(--bleu-information);
+            background:#0d0d1e;
+            border:2px solid var(--bleu-information);
             border-radius: var(--border-radius);
             padding: 20px;
             margin: 20px 0;
         }
         
         .simulateur-output {
-            background: var(--noir-code);
-            color: white;
+            background:#12122a;
+            color:white;
             padding: 15px;
             border-radius: 6px;
             margin-top: 15px;
@@ -319,8 +319,8 @@
         
         /* === MICRO-KIT === */
         .micro-kit {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            color: white;
+            background:linear-gradient(135deg, rgba(6,182,212,.16) 0%, rgba(168,85,247,.16) 100%);
+            color:white;
             padding: 30px;
             border-radius: var(--border-radius);
             margin: 40px 0;
@@ -334,7 +334,7 @@
         }
         
         .micro-kit-card {
-            background: rgba(255, 255, 255, 0.1);
+            background:rgba(255, 255, 255, 0.1);
             padding: 20px;
             border-radius: 8px;
             backdrop-filter: blur(10px);
@@ -381,13 +381,13 @@
             left: 0;
             width: 100%;
             height: 5px;
-            background: #ddd;
+            background:#12122a;
             z-index: 1000;
         }
         
         .progress-bar {
             height: 100%;
-            background: linear-gradient(90deg, var(--bleu-information), var(--vert-success));
+            background:linear-gradient(90deg, rgba(6,182,212,.18), rgba(34,197,94,.18));
             width: 0%;
             transition: width 0.3s ease;
         }
@@ -396,10 +396,10 @@
         .nav-sticky {
             position: sticky;
             top: 0;
-            background: white;
+            background:#0d0d1e;
             padding: 15px;
             border-radius: var(--border-radius);
-            box-shadow: var(--box-shadow);
+            box-shadow:var(--box-shadow);
             margin-bottom: 20px;
             z-index: 100;
         }
@@ -412,8 +412,8 @@
         
         .nav-link {
             padding: 8px 15px;
-            background: var(--bleu-information);
-            color: white;
+            background:rgba(6,182,212,.18);
+            color:white;
             text-decoration: none;
             border-radius: 20px;
             font-size: 0.9rem;
@@ -421,7 +421,7 @@
         }
         
         .nav-link:hover {
-            background: var(--violet-concept);
+            background:rgba(168,85,247,.18);
             transform: translateY(-2px);
         }
     </style>
@@ -429,15 +429,15 @@
   <script>mermaid.initialize({startOnLoad:false, theme:'neutral', securityLevel:'loose', flowchart:{htmlLabels:true}});</script>
   <style>
     :root{
-      --model-bg:#071018;
-      --model-bg2:#0c1722;
-      --model-panel:#12212b;
-      --model-line:rgba(121,221,210,.18);
-      --model-line-strong:rgba(121,221,210,.42);
-      --model-text:#eef7fa;
-      --model-muted:#a7bec6;
-      --model-accent:#72dfd2;
-      --model-accent2:#f4cb7e;
+      --model-bg:#080812;
+      --model-bg2:#0b0b18;
+      --model-panel:#0d0d1e;
+      --model-line:rgba(74,242,200,.18);
+      --model-line-strong:rgba(74,242,200,.42);
+      --model-text:#eef4ff;
+      --model-muted:#9aa8ba;
+      --model-accent:#4af2c8;
+      --model-accent2:#a855f7;
       --model-shadow:0 28px 70px rgba(0,0,0,.34);
       --model-radius-xl:30px;
       --model-radius-lg:22px;
@@ -447,10 +447,9 @@
     html,body{
       margin:0;
       padding:0;
-      background:
-        radial-gradient(circle at top left, rgba(114,223,210,.14), transparent 26%),
-        radial-gradient(circle at top right, rgba(244,203,126,.10), transparent 24%),
-        linear-gradient(155deg,#051019 0%,#091521 46%,#061019 100%);
+      background:radial-gradient(circle at top left, rgba(74,242,200,.14), transparent 26%),
+        radial-gradient(circle at top right, rgba(168,85,247,.10), transparent 24%),
+        linear-gradient(155deg,#080812 0%,#0b0b18 46%,#080812 100%);
       color:var(--model-text);
       font-family:"Aptos","Segoe UI","Trebuchet MS",sans-serif;
     }
@@ -468,7 +467,7 @@
       overflow:hidden;
       border:1px solid var(--model-line);
       border-radius:var(--model-radius-xl);
-      background:linear-gradient(180deg,rgba(18,33,43,.95),rgba(12,24,33,.96));
+      background:linear-gradient(180deg,rgba(13,13,30,.95),rgba(11,11,24,.96));
       box-shadow:var(--model-shadow);
     }
 
@@ -478,9 +477,8 @@
       position:absolute;
       inset:0;
       pointer-events:none;
-      background:
-        linear-gradient(120deg, rgba(114,223,210,.10), transparent 38%),
-        linear-gradient(320deg, rgba(244,203,126,.08), transparent 36%);
+      background:linear-gradient(120deg, rgba(74,242,200,.10), transparent 38%),
+        linear-gradient(320deg, rgba(168,85,247,.08), transparent 36%);
     }
 
     .model-hero > *,
@@ -586,7 +584,7 @@
 
     .mermaid-btn{
       border:1px solid var(--model-line);
-      background:rgba(18,33,43,.9);
+      background:rgba(13,13,30,.9);
       color:var(--model-text);
       border-radius:10px;
       padding:6px 10px;
@@ -596,7 +594,7 @@
 
     .mermaid-btn:hover{
       border-color:var(--model-line-strong);
-      background:rgba(114,223,210,.12);
+      background:rgba(74,242,200,.12);
     }
 
     .mermaid-stage{
@@ -619,6 +617,21 @@
       }
     }
   </style>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet"><style id="nx-neon">
+/* palette néon : nuit #080812, cadres #0d0d1e/#12122a, turquoise #4af2c8, 8 couleurs de zones */
+:root{--nx-bg:#080812;--nx-panel:#0d0d1e;--nx-panel2:#12122a;--nx-accent:#4af2c8;--nx-violet:#a855f7;--nx-text:#eef4ff;--nx-body:#c8d5e0;--nx-muted:#8899aa;--nx-line:rgba(74,242,200,.16);
+--nx-band:linear-gradient(90deg,#ef4444,#f97316,#eab308,#22c55e,#06b6d4,#4af2c8,#a855f7,#ec4899)}
+html{background:#080812}
+body{background-color:#080812}
+body::before{content:"";position:fixed;top:0;left:0;right:0;height:3px;background:var(--nx-band);z-index:2147483000;pointer-events:none}
+h1,h2{font-family:"Orbitron","JetBrains Mono",ui-monospace,monospace!important;letter-spacing:.02em!important}
+h1{text-shadow:0 0 18px rgba(74,242,200,.25);font-size:clamp(28px,3.4vw,50px)!important;line-height:1.15!important}
+h2{line-height:1.3!important}
+code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!important}
+::selection{background:rgba(74,242,200,.28);color:#fff}
+::-webkit-scrollbar{width:10px;height:10px}::-webkit-scrollbar-track{background:#080812}::-webkit-scrollbar-thumb{background:#12122a;border:1px solid rgba(74,242,200,.25);border-radius:8px}
+
+</style>
 </head>
 <body>
   <div class="model-page">
@@ -671,12 +684,12 @@
     <!-- Section Analogie Systémique -->
     <div id="analogie" class="section-card section-violet">
         <h2 class="section-title">📍 ANALOGIE SYSTÉMIQUE PÉDAGOGIQUE</h2>
-        <div style="background: rgba(111, 66, 193, 0.1); padding: 20px; border-radius: 8px; margin: 20px 0;">
+        <div style="background:rgba(111, 66, 193, 0.1); padding: 20px; border-radius: 8px; margin: 20px 0;">
             <p><strong>Thème central:</strong> "Gestion dynamique des identités réseau avec contrat de location"</p>
             <p><strong>Métaphore:</strong> <strong>"Service de Location de Véhicules avec Contrôle Centralisé"</strong></p>
             
             <div style="margin-top: 15px;">
-                <h4 style="color: var(--violet-concept); margin-bottom: 10px;">Éléments clés:</h4>
+                <h4 style="color:var(--violet-concept); margin-bottom: 10px;">Éléments clés:</h4>
                 <ul style="list-style-type: none; padding-left: 20px;">
                     <li style="margin-bottom: 10px;">🚗 <strong>Agence de Location (Serveur DHCP):</strong> Possède un parc de véhicules (adresses IP), établit des contrats (baux), tient un registre des locations en cours.</li>
                     <li style="margin-bottom: 10px;">🔑 <strong>Véhicule Loué (Adresse IP + Config):</strong> Identifié par une plaque unique (IP), loué pour durée limitée, avec équipements inclus (GPS=Gateway, Radio=DNS).</li>
@@ -728,7 +741,7 @@ flowchart TD
             </div>
         </div>
         
-        <div style="margin-top: 20px; padding: 15px; background: #f0f8ff; border-radius: 8px;">
+        <div style="margin-top: 20px; padding: 15px; background:#0d0d1e; border-radius: 8px;">
             <p><strong>Points clés du modèle :</strong></p>
             <ul style="margin-left: 20px;">
                 <li>Processus en 4 étapes obligatoires (DORA) pour toute nouvelle acquisition</li>
@@ -745,49 +758,49 @@ flowchart TD
         
         <div class="loi-item">
             <strong>Loi #1 :</strong> DHCPv4 est un protocole de couche application (UDP ports 67/68) qui résout le problème de la configuration manuelle d'adresses IP.
-            <div style="margin-top: 5px; padding: 10px; background: rgba(220, 53, 69, 0.1); border-radius: 5px;">
+            <div style="margin-top: 5px; padding: 10px; background:rgba(220, 53, 69, 0.1); border-radius: 5px;">
                 <strong>Preuve technique :</strong> Basé sur BOOTP (RFC 951), étendu par RFC 2131. Utilise UDP car la connexion TCP nécessiterait déjà une adresse IP configurée.
             </div>
         </div>
         
         <div class="loi-item">
             <strong>Loi #2 :</strong> Le processus DORA (Discover-Offer-Request-Acknowledge) est obligatoire pour toute nouvelle acquisition d'adresse.
-            <div style="margin-top: 5px; padding: 10px; background: rgba(220, 53, 69, 0.1); border-radius: 5px;">
+            <div style="margin-top: 5px; padding: 10px; background:rgba(220, 53, 69, 0.1); border-radius: 5px;">
                 <strong>Détails critiques :</strong> DHCPDISCOVER (Client → Broadcast), DHCPOFFER (Serveur → Unicast/Broadcast), DHCPREQUEST (Client → Broadcast), DHCPACK (Serveur → Confirmation).
             </div>
         </div>
         
         <div class="loi-item">
             <strong>Loi #3 :</strong> Les routeurs Cisco IOS peuvent agir comme serveur DHCPv4, mais nécessitent une configuration explicite par pool par sous-réseau.
-            <div style="margin-top: 5px; padding: 10px; background: rgba(220, 53, 69, 0.1); border-radius: 5px;">
+            <div style="margin-top: 5px; padding: 10px; background:rgba(220, 53, 69, 0.1); border-radius: 5px;">
                 <strong>Configuration minimale obligatoire :</strong> <code>ip dhcp excluded-address</code> + <code>ip dhcp pool</code> + <code>network</code> + <code>default-router</code>.
             </div>
         </div>
         
         <div class="loi-item">
             <strong>Loi #4 :</strong> Un routeur ne transmet PAS les broadcasts entre interfaces par défaut. La communication avec un serveur DHCP sur un autre sous-réseau nécessite <code>ip helper-address</code>.
-            <div style="margin-top: 5px; padding: 10px; background: rgba(220, 53, 69, 0.1); border-radius: 5px;">
+            <div style="margin-top: 5px; padding: 10px; background:rgba(220, 53, 69, 0.1); border-radius: 5px;">
                 <strong>Fonctionnement du relay :</strong> Interception paquet UDP port 67 → Modification IP source → Forwarding unicast vers serveur spécifié.
             </div>
         </div>
         
         <div class="loi-item">
             <strong>Loi #5 :</strong> Le bail DHCP a une durée définie avec deux timers critiques : T1 (50%) pour le renouvellement auprès du serveur original, T2 (87.5%) pour la recherche de tout serveur disponible.
-            <div style="margin-top: 5px; padding: 10px; background: rgba(220, 53, 69, 0.1); border-radius: 5px;">
+            <div style="margin-top: 5px; padding: 10px; background:rgba(220, 53, 69, 0.1); border-radius: 5px;">
                 <strong>Calcul des timers :</strong> Bail 24h = T1 à 12h, T2 à 21h. Bail 8 jours = T1 à 4 jours, T2 à 7 jours.
             </div>
         </div>
         
         <div class="loi-item">
             <strong>Loi #6 :</strong> Les exclusions (<code>ip dhcp excluded-address</code>) sont GLOBALES au routeur et prioritaires sur tous les pools.
-            <div style="margin-top: 5px; padding: 10px; background: rgba(220, 53, 69, 0.1); border-radius: 5px;">
+            <div style="margin-top: 5px; padding: 10px; background:rgba(220, 53, 69, 0.1); border-radius: 5px;">
                 <strong>Conséquence importante :</strong> Une adresse exclue ne sera JAMAIS offerte, même si elle appartient au réseau d'un pool.
             </div>
         </div>
         
         <div class="loi-item">
             <strong>Loi #7 :</strong> DHCPv4 inclut des options extensibles (Option 53 = Type de message, Option 61 = Client Identifier, etc.) qui permettent des fonctionnalités avancées comme les réservations par adresse MAC.
-            <div style="margin-top: 5px; padding: 10px; background: rgba(220, 53, 69, 0.1); border-radius: 5px;">
+            <div style="margin-top: 5px; padding: 10px; background:rgba(220, 53, 69, 0.1); border-radius: 5px;">
                 <strong>Option critique :</strong> Option 50 ("Requested IP Address") permet à un client de demander une adresse spécifique (utile après un reboot).
             </div>
         </div>
@@ -797,8 +810,8 @@ flowchart TD
     <div id="securite" class="section-card section-rouge">
         <h2 class="section-title">🔐 PROFONDEUR SÉCURITÉ & MÉTIER INTÉGRÉE</h2>
         
-        <div style="background: rgba(220, 53, 69, 0.1); padding: 20px; border-radius: 8px; margin-bottom: 20px;">
-            <h3 style="color: var(--rouge-critique); margin-bottom: 15px;">🚨 RISQUE PRINCIPAL : SERVEUR DHCP ROGUE (USURPATION)</h3>
+        <div style="background:rgba(220, 53, 69, 0.1); padding: 20px; border-radius: 8px; margin-bottom: 20px;">
+            <h3 style="color:var(--rouge-critique); margin-bottom: 15px;">🚨 RISQUE PRINCIPAL : SERVEUR DHCP ROGUE (USURPATION)</h3>
             
             <p><strong>Impact Métier :</strong> Panne réseau généralisée, interception de trafic (Man-in-the-Middle), vol d'informations.</p>
             
@@ -880,8 +893,8 @@ Switch# show ip dhcp snooping binding</pre>
             </div>
         </div>
         
-        <div style="background: rgba(253, 126, 20, 0.1); padding: 20px; border-radius: 8px;">
-            <h3 style="color: var(--orange-avertissement); margin-bottom: 15px;">🚨 RISQUE SECONDAIRE : DHCP STARVATION ATTACK</h3>
+        <div style="background:rgba(253, 126, 20, 0.1); padding: 20px; border-radius: 8px;">
+            <h3 style="color:var(--orange-avertissement); margin-bottom: 15px;">🚨 RISQUE SECONDAIRE : DHCP STARVATION ATTACK</h3>
             
             <p><strong>Mécanisme :</strong> L'attaquant envoie des milliers de requêtes DHCPDISCOVER avec des adresses MAC sources forgées, épuisant tout le pool d'adresses disponibles.</p>
             
@@ -922,7 +935,7 @@ Switch(config-if)# storm-control action trap</pre>
         </div>
         
         <div style="margin-top: 30px;">
-            <h3 style="color: var(--orange-avertissement); margin-bottom: 15px;">⚠️ Pièges Fréquents CCNA</h3>
+            <h3 style="color:var(--orange-avertissement); margin-bottom: 15px;">⚠️ Pièges Fréquents CCNA</h3>
             
             <div class="piege-item">
                 <strong>Piège #1 :</strong> La différence entre <code>ip helper-address</code> et un serveur DHCP local sur le routeur. Beaucoup pensent que <code>ip helper-address</code> transforme le routeur en serveur, mais il ne fait que relayer.
@@ -1068,8 +1081,8 @@ if __name__ == "__main__":
     <div id="depannage" class="section-card section-rouge">
         <h2 class="section-title">🚨 SCÉNARIO DE DÉPANNAGE AVANCÉ</h2>
         
-        <div style="background: rgba(220, 53, 69, 0.1); padding: 20px; border-radius: 8px; margin-bottom: 20px;">
-            <h3 style="color: var(--rouge-critique); margin-bottom: 15px;">SYMPTÔME COMPLEXE</h3>
+        <div style="background:rgba(220, 53, 69, 0.1); padding: 20px; border-radius: 8px; margin-bottom: 20px;">
+            <h3 style="color:var(--rouge-critique); margin-bottom: 15px;">SYMPTÔME COMPLEXE</h3>
             <p>30% des postes du bâtiment A n'obtiennent pas d'adresse IP. Certains obtiennent 169.254.x.x (APIPA), d'autres ont une adresse mais avec une mauvaise passerelle.</p>
         </div>
         
@@ -1150,8 +1163,8 @@ R1# clear ip dhcp conflict *</pre>
             
             <div class="micro-kit-card">
                 <h3>🔧 Commandes de Diagnostic</h3>
-                <div style="background: rgba(255,255,255,0.2); padding: 10px; border-radius: 5px; margin-top: 10px; font-family: monospace;">
-<pre style="margin: 0; color: white; background: transparent;">show ip dhcp pool
+                <div style="background:rgba(255,255,255,0.2); padding: 10px; border-radius: 5px; margin-top: 10px; font-family: monospace;">
+<pre style="margin: 0; color:white; background:transparent;">show ip dhcp pool
 show ip dhcp binding
 show ip dhcp conflict
 show ip dhcp server statistics
@@ -1182,8 +1195,8 @@ debug ip dhcp detail</pre>
             
             <div class="micro-kit-card">
                 <h3>🔐 Sécurité Minimum</h3>
-                <div style="background: rgba(255,255,255,0.2); padding: 10px; border-radius: 5px; margin-top: 10px; font-family: monospace;">
-<pre style="margin: 0; color: white; background: transparent;">ip dhcp snooping
+                <div style="background:rgba(255,255,255,0.2); padding: 10px; border-radius: 5px; margin-top: 10px; font-family: monospace;">
+<pre style="margin: 0; color:white; background:transparent;">ip dhcp snooping
 ip dhcp snooping vlan 10,20
 interface Gi1/0/1
   ip dhcp snooping trust</pre>
@@ -1200,7 +1213,7 @@ interface Gi1/0/1
             </div>
         </div>
         
-        <div style="text-align: center; margin-top: 30px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.3);">
+        <div style="text-align: center; margin-top: 30px; padding-top: 20px; border-top:1px solid rgba(255,255,255,0.3);">
             <p><strong>🎯 OBJECTIF :</strong> Fiche imprimable, parfaitement concise, mémorisable et utilisable en révision accélérée avant l'examen.</p>
         </div>
     </div>
@@ -1212,9 +1225,9 @@ interface Gi1/0/1
         
         <div style="display: flex; gap: 10px; margin-bottom: 15px;">
             <input type="text" id="cli-input" placeholder="Entrez une commande (ex: show ip dhcp pool)" 
-                   style="flex: 1; padding: 10px; border: 1px solid #ddd; border-radius: 4px;">
-            <button onclick="executeCLI()" style="padding: 10px 20px; background: var(--bleu-information); color: white; border: none; border-radius: 4px; cursor: pointer;">Exécuter</button>
-            <button onclick="clearCLI()" style="padding: 10px 20px; background: var(--orange-avertissement); color: white; border: none; border-radius: 4px; cursor: pointer;">Effacer</button>
+                   style="flex: 1; padding: 10px; border:1px solid rgba(74,242,200,.18); border-radius: 4px;">
+            <button onclick="executeCLI()" style="padding: 10px 20px; background:rgba(6,182,212,.18); color:white; border:none; border-radius: 4px; cursor: pointer;">Exécuter</button>
+            <button onclick="clearCLI()" style="padding: 10px 20px; background:rgba(249,115,22,.18); color:white; border:none; border-radius: 4px; cursor: pointer;">Effacer</button>
         </div>
         
         <div class="simulateur-output" id="cli-output">
@@ -1224,7 +1237,7 @@ interface Gi1/0/1
     </div>
 
     <!-- Footer -->
-    <footer style="text-align: center; margin-top: 50px; padding: 20px; color: #666; border-top: 1px solid #ddd;">
+    <footer style="text-align: center; margin-top: 50px; padding: 20px; color:#9aa8ba; border-top:1px solid rgba(74,242,200,.18);">
         <p>Module-Kit de Maîtrise DHCPv4</p>
         <p>@2025</p>
     </footer>

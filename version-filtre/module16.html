@@ -10,30 +10,30 @@
         /* Variables de couleur pour le mode light */
         :root {
             /* Couleurs primaires */
-            --primary-blue: #1e88e5;
-            --primary-green: #43a047;
-            --primary-orange: #fb8c00;
-            --primary-purple: #8e24aa;
-            --primary-red: #e53935;
-            --primary-gray: #757575;
+            --primary-blue:#06b6d4;
+            --primary-green:#22c55e;
+            --primary-orange:#f97316;
+            --primary-purple:#a855f7;
+            --primary-red:#ef4444;
+            --primary-gray:#9aa8ba;
             
             /* Couleurs de fond */
-            --bg-light: #ffffff;
-            --bg-section: #f8f9fa;
-            --bg-code: #f5f5f5;
-            --bg-emphasis: #fff8e1;
+            --bg-light:#0d0d1e;
+            --bg-section:#0d0d1e;
+            --bg-code:#0d0d1e;
+            --bg-emphasis:#0d0d1e;
             
             /* Couleurs de texte */
-            --text-primary: #212121;
-            --text-secondary: #616161;
-            --text-code: #c7254e;
+            --text-primary:#c8d5e0;
+            --text-secondary:#9aa8ba;
+            --text-code:#c7254e;
             
             /* Bordures */
-            --border-light: #e0e0e0;
-            --border-medium: #bdbdbd;
+            --border-light:#0d0d1e;
+            --border-medium:#bdbdbd;
             
             /* Ombres */
-            --shadow-light: 0 2px 4px rgba(0,0,0,0.1);
+            --shadow-light:0 2px 4px rgba(0,0,0,0.1);
             --shadow-medium: 0 4px 8px rgba(0,0,0,0.15);
             
             /* Espacement */
@@ -54,8 +54,8 @@
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             line-height: 1.6;
-            color: var(--text-primary);
-            background-color: var(--bg-light);
+            color:var(--text-primary);
+            background-color:#12122a;
             max-width: 1200px;
             margin: 0 auto;
             padding: var(--spacing-sm);
@@ -63,32 +63,32 @@
         
         /* Typographie */
         h1, h2, h3, h4 {
-            color: var(--primary-blue);
+            color:var(--primary-blue);
             margin-top: var(--spacing-lg);
             margin-bottom: var(--spacing-sm);
         }
         
         h1 {
             font-size: 2.2rem;
-            border-bottom: 3px solid var(--primary-blue);
+            border-bottom:3px solid var(--primary-blue);
             padding-bottom: var(--spacing-sm);
             margin-top: 0;
         }
         
         h2 {
             font-size: 1.8rem;
-            border-left: 4px solid var(--primary-green);
+            border-left:4px solid var(--primary-green);
             padding-left: var(--spacing-sm);
         }
         
         h3 {
             font-size: 1.5rem;
-            color: var(--primary-orange);
+            color:var(--primary-orange);
         }
         
         h4 {
             font-size: 1.2rem;
-            color: var(--primary-purple);
+            color:var(--primary-purple);
         }
         
         p {
@@ -97,80 +97,80 @@
         
         /* Sections avec couleurs */
         .section-analogy {
-            background-color: rgba(142, 36, 170, 0.05);
-            border-left: 4px solid var(--primary-purple);
+            background-color:rgba(142, 36, 170, 0.05);
+            border-left:4px solid var(--primary-purple);
             padding: var(--spacing-md);
             margin: var(--spacing-md) 0;
             border-radius: 0 8px 8px 0;
         }
         
         .section-mental-model {
-            background-color: rgba(67, 160, 71, 0.05);
-            border: 1px solid var(--primary-green);
+            background-color:rgba(67, 160, 71, 0.05);
+            border:1px solid var(--primary-green);
             padding: var(--spacing-md);
             margin: var(--spacing-md) 0;
             border-radius: 8px;
         }
         
         .section-core {
-            background-color: rgba(229, 57, 53, 0.05);
-            border: 2px solid var(--primary-red);
+            background-color:rgba(229, 57, 53, 0.05);
+            border:2px solid var(--primary-red);
             padding: var(--spacing-md);
             margin: var(--spacing-md) 0;
             border-radius: 8px;
         }
         
         .section-security {
-            background-color: rgba(251, 140, 0, 0.05);
-            border-left: 4px solid var(--primary-orange);
+            background-color:rgba(251, 140, 0, 0.05);
+            border-left:4px solid var(--primary-orange);
             padding: var(--spacing-md);
             margin: var(--spacing-md) 0;
             border-radius: 0 8px 8px 0;
         }
         
         .section-exam {
-            background-color: rgba(30, 136, 229, 0.05);
-            border: 1px solid var(--primary-blue);
+            background-color:rgba(30, 136, 229, 0.05);
+            border:1px solid var(--primary-blue);
             padding: var(--spacing-md);
             margin: var(--spacing-md) 0;
             border-radius: 8px;
         }
         
         .section-lab {
-            background-color: rgba(117, 117, 117, 0.05);
-            border: 1px solid var(--primary-gray);
+            background-color:rgba(117, 117, 117, 0.05);
+            border:1px solid var(--primary-gray);
             padding: var(--spacing-md);
             margin: var(--spacing-md) 0;
             border-radius: 8px;
         }
         
         .section-troubleshooting {
-            background-color: rgba(229, 57, 53, 0.08);
-            border: 2px dashed var(--primary-red);
+            background-color:rgba(229, 57, 53, 0.08);
+            border:2px dashed var(--primary-red);
             padding: var(--spacing-md);
             margin: var(--spacing-md) 0;
             border-radius: 8px;
         }
         
         .section-connections {
-            background-color: rgba(142, 36, 170, 0.08);
-            border: 1px solid var(--primary-purple);
+            background-color:rgba(142, 36, 170, 0.08);
+            border:1px solid var(--primary-purple);
             padding: var(--spacing-md);
             margin: var(--spacing-md) 0;
             border-radius: 8px;
         }
         
         .section-validation {
-            background-color: rgba(67, 160, 71, 0.08);
-            border: 1px solid var(--primary-green);
+            background-color:rgba(67, 160, 71, 0.08);
+            border:1px solid var(--primary-green);
             padding: var(--spacing-md);
             margin: var(--spacing-md) 0;
             border-radius: 8px;
         }
         
         .section-microkit {
-            background-color: rgba(30, 136, 229, 0.08);
-            border: 2px solid var(--primary-blue);
+            background-color:rgba(30, 136, 229, 0.08);
+            border:2px solid var(--primary-blue);
             padding: var(--spacing-md);
             margin: var(--spacing-md) 0;
             border-radius: 8px;
@@ -179,7 +179,7 @@
         /* Code blocks */
         pre, code {
             font-family: 'Courier New', Courier, monospace;
-            background-color: var(--bg-code);
+            background-color:#12122a;
             border-radius: 4px;
         }
         
@@ -187,42 +187,42 @@
             padding: var(--spacing-md);
             margin: var(--spacing-md) 0;
             overflow-x: auto;
-            border-left: 4px solid var(--primary-gray);
+            border-left:4px solid var(--primary-gray);
         }
         
         code {
             padding: 0.2em 0.4em;
             font-size: 0.9em;
-            color: var(--text-code);
+            color:var(--text-code);
         }
         
         /* Blocs de code avec coloration syntaxique */
         .cisco-command {
-            border-left: 4px solid var(--primary-blue);
-            background-color: rgba(30, 136, 229, 0.1);
+            border-left:4px solid var(--primary-blue);
+            background-color:rgba(30, 136, 229, 0.1);
         }
         
         .python-code {
-            border-left: 4px solid var(--primary-green);
-            background-color: rgba(67, 160, 71, 0.1);
+            border-left:4px solid var(--primary-green);
+            background-color:rgba(67, 160, 71, 0.1);
         }
         
         .mermaid-diagram {
-            background-color: white;
+            background-color:#0d0d1e;
             padding: var(--spacing-md);
             border-radius: 8px;
             margin: var(--spacing-md) 0;
-            border: 1px solid var(--border-light);
+            border:1px solid var(--border-light);
             overflow: auto;
         }
         
         /* Éléments interactifs */
         .interactive-quiz {
-            background-color: var(--bg-section);
+            background-color:#12122a;
             border-radius: 8px;
             padding: var(--spacing-md);
             margin: var(--spacing-md) 0;
-            box-shadow: var(--shadow-light);
+            box-shadow:var(--shadow-light);
         }
         
         .quiz-question {
@@ -237,26 +237,26 @@
         
         .quiz-option {
             padding: var(--spacing-sm);
-            background-color: white;
-            border: 1px solid var(--border-light);
+            background-color:#0d0d1e;
+            border:1px solid var(--border-light);
             border-radius: 4px;
             cursor: pointer;
             transition: all 0.2s;
         }
         
         .quiz-option:hover {
-            background-color: rgba(30, 136, 229, 0.1);
-            border-color: var(--primary-blue);
+            background-color:rgba(30, 136, 229, 0.1);
+            border-color:var(--primary-blue);
         }
         
         .quiz-option.correct {
-            background-color: rgba(67, 160, 71, 0.2);
-            border-color: var(--primary-green);
+            background-color:rgba(67, 160, 71, 0.2);
+            border-color:var(--primary-green);
         }
         
         .quiz-option.incorrect {
-            background-color: rgba(229, 57, 53, 0.2);
-            border-color: var(--primary-red);
+            background-color:rgba(229, 57, 53, 0.2);
+            border-color:var(--primary-red);
         }
         
         .quiz-feedback {
@@ -267,19 +267,19 @@
         }
         
         .feedback-correct {
-            background-color: rgba(67, 160, 71, 0.2);
-            border-left: 4px solid var(--primary-green);
+            background-color:rgba(67, 160, 71, 0.2);
+            border-left:4px solid var(--primary-green);
         }
         
         .feedback-incorrect {
-            background-color: rgba(229, 57, 53, 0.2);
-            border-left: 4px solid var(--primary-red);
+            background-color:rgba(229, 57, 53, 0.2);
+            border-left:4px solid var(--primary-red);
         }
         
         /* Simulateur CLI */
         .cli-simulator {
-            background-color: #000;
-            color: #0f0;
+            background-color:#000;
+            color:#0f0;
             font-family: 'Courier New', Courier, monospace;
             padding: var(--spacing-md);
             border-radius: 8px;
@@ -289,7 +289,7 @@
         }
         
         .cli-prompt {
-            color: #0af;
+            color:#0af;
             font-weight: bold;
         }
         
@@ -305,7 +305,7 @@
         }
         
         .cli-cursor {
-            background-color: #0f0;
+            background-color:rgba(34,197,94,.16);
             width: 8px;
             height: 16px;
             animation: blink 1s infinite;
@@ -320,9 +320,9 @@
         .nav-container {
             position: sticky;
             top: 0;
-            background-color: var(--bg-light);
+            background-color:#12122a;
             padding: var(--spacing-sm) 0;
-            border-bottom: 2px solid var(--border-light);
+            border-bottom:2px solid var(--border-light);
             z-index: 100;
             margin-bottom: var(--spacing-md);
         }
@@ -336,20 +336,20 @@
         
         .nav-item {
             padding: var(--spacing-xs) var(--spacing-sm);
-            background-color: var(--bg-section);
+            background-color:#12122a;
             border-radius: 20px;
             text-decoration: none;
-            color: var(--text-primary);
+            color:var(--text-primary);
             font-size: 0.9rem;
             transition: all 0.2s;
-            border: 1px solid transparent;
+            border:1px solid transparent;
         }
         
         .nav-item:hover {
-            background-color: var(--primary-blue);
-            color: white;
+            background-color:rgba(6,182,212,.18);
+            color:white;
             transform: translateY(-2px);
-            box-shadow: var(--shadow-light);
+            box-shadow:var(--shadow-light);
         }
         
         /* Liste et éléments */
@@ -365,16 +365,16 @@
         .law-item {
             padding: var(--spacing-sm);
             margin-bottom: var(--spacing-sm);
-            background-color: white;
-            border-left: 4px solid var(--primary-red);
+            background-color:#0d0d1e;
+            border-left:4px solid var(--primary-red);
             border-radius: 0 4px 4px 0;
         }
         
         .command-item {
             padding: var(--spacing-sm);
             margin-bottom: var(--spacing-xs);
-            background-color: white;
-            border-left: 4px solid var(--primary-blue);
+            background-color:#0d0d1e;
+            border-left:4px solid var(--primary-blue);
             border-radius: 0 4px 4px 0;
         }
         
@@ -409,12 +409,12 @@
         }
         
         /* Utilitaires */
-        .color-red { color: var(--primary-red); }
-        .color-orange { color: var(--primary-orange); }
-        .color-green { color: var(--primary-green); }
-        .color-blue { color: var(--primary-blue); }
-        .color-purple { color: var(--primary-purple); }
-        .color-gray { color: var(--primary-gray); }
+        .color-red { color:var(--primary-red); }
+        .color-orange { color:var(--primary-orange); }
+        .color-green { color:var(--primary-green); }
+        .color-blue { color:var(--primary-blue); }
+        .color-purple { color:var(--primary-purple); }
+        .color-gray { color:var(--primary-gray); }
         
         .icon {
             margin-right: 0.5rem;
@@ -429,11 +429,11 @@
             margin-right: 0.5rem;
         }
         
-        .badge-red { background-color: var(--primary-red); color: white; }
-        .badge-orange { background-color: var(--primary-orange); color: white; }
-        .badge-green { background-color: var(--primary-green); color: white; }
-        .badge-blue { background-color: var(--primary-blue); color: white; }
-        .badge-purple { background-color: var(--primary-purple); color: white; }
+        .badge-red { background-color:rgba(239,68,68,.18); color:white; }
+        .badge-orange { background-color:rgba(249,115,22,.18); color:white; }
+        .badge-green { background-color:rgba(34,197,94,.18); color:white; }
+        .badge-blue { background-color:rgba(6,182,212,.18); color:white; }
+        .badge-purple { background-color:rgba(168,85,247,.18); color:white; }
         
         .toggle-section {
             cursor: pointer;
@@ -457,15 +457,15 @@
   <script>mermaid.initialize({startOnLoad:false, theme:'neutral', securityLevel:'loose', flowchart:{htmlLabels:true}});</script>
   <style>
     :root{
-      --model-bg:#071018;
-      --model-bg2:#0c1722;
-      --model-panel:#12212b;
-      --model-line:rgba(121,221,210,.18);
-      --model-line-strong:rgba(121,221,210,.42);
-      --model-text:#eef7fa;
-      --model-muted:#a7bec6;
-      --model-accent:#72dfd2;
-      --model-accent2:#f4cb7e;
+      --model-bg:#080812;
+      --model-bg2:#0b0b18;
+      --model-panel:#0d0d1e;
+      --model-line:rgba(74,242,200,.18);
+      --model-line-strong:rgba(74,242,200,.42);
+      --model-text:#eef4ff;
+      --model-muted:#9aa8ba;
+      --model-accent:#4af2c8;
+      --model-accent2:#a855f7;
       --model-shadow:0 28px 70px rgba(0,0,0,.34);
       --model-radius-xl:30px;
       --model-radius-lg:22px;
@@ -475,10 +475,9 @@
     html,body{
       margin:0;
       padding:0;
-      background:
-        radial-gradient(circle at top left, rgba(114,223,210,.14), transparent 26%),
-        radial-gradient(circle at top right, rgba(244,203,126,.10), transparent 24%),
-        linear-gradient(155deg,#051019 0%,#091521 46%,#061019 100%);
+      background:radial-gradient(circle at top left, rgba(74,242,200,.14), transparent 26%),
+        radial-gradient(circle at top right, rgba(168,85,247,.10), transparent 24%),
+        linear-gradient(155deg,#080812 0%,#0b0b18 46%,#080812 100%);
       color:var(--model-text);
       font-family:"Aptos","Segoe UI","Trebuchet MS",sans-serif;
     }
@@ -496,7 +495,7 @@
       overflow:hidden;
       border:1px solid var(--model-line);
       border-radius:var(--model-radius-xl);
-      background:linear-gradient(180deg,rgba(18,33,43,.95),rgba(12,24,33,.96));
+      background:linear-gradient(180deg,rgba(13,13,30,.95),rgba(11,11,24,.96));
       box-shadow:var(--model-shadow);
     }
 
@@ -506,9 +505,8 @@
       position:absolute;
       inset:0;
       pointer-events:none;
-      background:
-        linear-gradient(120deg, rgba(114,223,210,.10), transparent 38%),
-        linear-gradient(320deg, rgba(244,203,126,.08), transparent 36%);
+      background:linear-gradient(120deg, rgba(74,242,200,.10), transparent 38%),
+        linear-gradient(320deg, rgba(168,85,247,.08), transparent 36%);
     }
 
     .model-hero > *,
@@ -614,7 +612,7 @@
 
     .mermaid-btn{
       border:1px solid var(--model-line);
-      background:rgba(18,33,43,.9);
+      background:rgba(13,13,30,.9);
       color:var(--model-text);
       border-radius:10px;
       padding:6px 10px;
@@ -624,7 +622,7 @@
 
     .mermaid-btn:hover{
       border-color:var(--model-line-strong);
-      background:rgba(114,223,210,.12);
+      background:rgba(74,242,200,.12);
     }
 
     .mermaid-stage{
@@ -647,6 +645,21 @@
       }
     }
   </style>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet"><style id="nx-neon">
+/* palette néon : nuit #080812, cadres #0d0d1e/#12122a, turquoise #4af2c8, 8 couleurs de zones */
+:root{--nx-bg:#080812;--nx-panel:#0d0d1e;--nx-panel2:#12122a;--nx-accent:#4af2c8;--nx-violet:#a855f7;--nx-text:#eef4ff;--nx-body:#c8d5e0;--nx-muted:#8899aa;--nx-line:rgba(74,242,200,.16);
+--nx-band:linear-gradient(90deg,#ef4444,#f97316,#eab308,#22c55e,#06b6d4,#4af2c8,#a855f7,#ec4899)}
+html{background:#080812}
+body{background-color:#080812}
+body::before{content:"";position:fixed;top:0;left:0;right:0;height:3px;background:var(--nx-band);z-index:2147483000;pointer-events:none}
+h1,h2{font-family:"Orbitron","JetBrains Mono",ui-monospace,monospace!important;letter-spacing:.02em!important}
+h1{text-shadow:0 0 18px rgba(74,242,200,.25);font-size:clamp(28px,3.4vw,50px)!important;line-height:1.15!important}
+h2{line-height:1.3!important}
+code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!important}
+::selection{background:rgba(74,242,200,.28);color:#fff}
+::-webkit-scrollbar{width:10px;height:10px}::-webkit-scrollbar-track{background:#080812}::-webkit-scrollbar-thumb{background:#12122a;border:1px solid rgba(74,242,200,.25);border-radius:8px}
+
+</style>
 </head>
 <body>
   <div class="model-page">
@@ -1011,7 +1024,7 @@ R1(config)# ip route 192.168.100.0 255.255.255.0 10.0.0.2</code></pre>
                 </div>
                 <div class="cli-input">
                     <span class="cli-prompt">R1# </span>
-                    <input type="text" id="cli-input" style="flex-grow: 1; background: transparent; border: none; color: #0f0; font-family: 'Courier New'; outline: none;" placeholder="Tapez une commande...">
+                    <input type="text" id="cli-input" style="flex-grow: 1; background:transparent; border:none; color:#0f0; font-family: 'Courier New'; outline:none;" placeholder="Tapez une commande...">
                     <div class="cli-cursor"></div>
                 </div>
             </div>
@@ -1106,7 +1119,7 @@ R1(config)# ip route 192.168.100.0 255.255.255.0 10.0.0.2</code></pre>
         
     </main>
     
-    <footer style="text-align: center; padding: var(--spacing-md); border-top: 1px solid var(--border-light); margin-top: var(--spacing-xl); color: var(--text-secondary);">
+    <footer style="text-align: center; padding: var(--spacing-md); border-top:1px solid var(--border-light); margin-top: var(--spacing-xl); color:var(--text-secondary);">
         <p>Module-Kit de Maîtrise - Dépannage des routes statiques et par défaut</p>
         <p><small>Conforme aux spécifications de fidélité.</small></p>
 		<p>© 2025</p>

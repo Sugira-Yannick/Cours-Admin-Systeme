@@ -8,17 +8,17 @@
     
     <style>
         :root {
-            --primary-red: #e74c3c;
-            --primary-orange: #e67e22;
-            --primary-green: #27ae60;
-            --primary-blue: #3498db;
-            --primary-purple: #9b59b6;
+            --primary-red:#ef4444;
+            --primary-orange:#f97316;
+            --primary-green:#22c55e;
+            --primary-blue:#06b6d4;
+            --primary-purple:#a855f7;
             --primary-gray: #7f8c8d;
-            --light-bg: #f8f9fa;
-            --card-bg: #ffffff;
-            --text-dark: #2c3e50;
-            --text-light: #5d6d7e;
-            --border-color: #e0e0e0;
+            --light-bg:#0d0d1e;
+            --card-bg:#0d0d1e;
+            --text-dark:#c8d5e0;
+            --text-light:#9aa8ba;
+            --border-color:rgba(74,242,200,.18);
             --shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
         }
         
@@ -31,8 +31,8 @@
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             line-height: 1.6;
-            color: var(--text-dark);
-            background-color: var(--light-bg);
+            color:var(--text-dark);
+            background-color:#12122a;
             max-width: 1200px;
             margin: 0 auto;
             padding: 20px;
@@ -42,27 +42,27 @@
             text-align: center;
             margin-bottom: 40px;
             padding-bottom: 20px;
-            border-bottom: 3px solid var(--primary-blue);
+            border-bottom:3px solid var(--primary-blue);
         }
         
         .header h1 {
-            color: var(--primary-blue);
+            color:var(--primary-blue);
             font-size: 2.2rem;
             margin-bottom: 10px;
         }
         
         .header .subtitle {
-            color: var(--text-light);
+            color:var(--text-light);
             font-size: 1.1rem;
         }
         
         .module-card {
-            background-color: var(--card-bg);
+            background-color:#12122a;
             border-radius: 10px;
-            box-shadow: var(--shadow);
+            box-shadow:var(--shadow);
             margin-bottom: 30px;
             padding: 25px;
-            border-left: 5px solid;
+            border-left:5px solid;
             transition: transform 0.3s ease;
         }
         
@@ -75,7 +75,7 @@
             align-items: center;
             margin-bottom: 20px;
             padding-bottom: 15px;
-            border-bottom: 1px solid var(--border-color);
+            border-bottom:1px solid var(--border-color);
         }
         
         .card-header i {
@@ -85,47 +85,47 @@
         
         .card-header h2 {
             font-size: 1.5rem;
-            color: var(--text-dark);
+            color:var(--text-dark);
         }
         
         .analogy-card {
-            border-left-color: var(--primary-purple);
+            border-left-color:var(--primary-purple);
         }
         
         .mental-model-card {
-            border-left-color: var(--primary-purple);
+            border-left-color:var(--primary-purple);
         }
         
         .core-card {
-            border-left-color: var(--primary-red);
+            border-left-color:var(--primary-red);
         }
         
         .security-card {
-            border-left-color: var(--primary-red);
+            border-left-color:var(--primary-red);
         }
         
         .exam-card {
-            border-left-color: var(--primary-orange);
+            border-left-color:var(--primary-orange);
         }
         
         .lab-card {
-            border-left-color: var(--primary-green);
+            border-left-color:var(--primary-green);
         }
         
         .troubleshooting-card {
-            border-left-color: var(--primary-red);
+            border-left-color:var(--primary-red);
         }
         
         .connections-card {
-            border-left-color: var(--primary-blue);
+            border-left-color:var(--primary-blue);
         }
         
         .validation-card {
-            border-left-color: var(--primary-orange);
+            border-left-color:var(--primary-orange);
         }
         
         .microkit-card {
-            border-left-color: var(--primary-blue);
+            border-left-color:var(--primary-blue);
         }
         
         .content-section {
@@ -135,20 +135,20 @@
         .content-section h3 {
             font-size: 1.3rem;
             margin-bottom: 15px;
-            color: var(--text-dark);
+            color:var(--text-dark);
             padding-bottom: 8px;
-            border-bottom: 1px dashed var(--border-color);
+            border-bottom:1px dashed var(--border-color);
         }
         
         .content-section h4 {
             font-size: 1.1rem;
             margin-bottom: 10px;
-            color: var(--text-dark);
+            color:var(--text-dark);
         }
         
         .content-section p, .content-section ul, .content-section ol {
             margin-bottom: 15px;
-            color: var(--text-light);
+            color:var(--text-light);
         }
         
         .content-section ul, .content-section ol {
@@ -168,38 +168,38 @@
         }
         
         .red-code {
-            background-color: rgba(231, 76, 60, 0.15);
-            color: var(--primary-red);
-            border-left: 3px solid var(--primary-red);
+            background-color:rgba(231, 76, 60, 0.15);
+            color:var(--primary-red);
+            border-left:3px solid var(--primary-red);
         }
         
         .orange-code {
-            background-color: rgba(230, 126, 34, 0.15);
-            color: var(--primary-orange);
-            border-left: 3px solid var(--primary-orange);
+            background-color:rgba(230, 126, 34, 0.15);
+            color:var(--primary-orange);
+            border-left:3px solid var(--primary-orange);
         }
         
         .green-code {
-            background-color: rgba(39, 174, 96, 0.15);
-            color: var(--primary-green);
-            border-left: 3px solid var(--primary-green);
+            background-color:rgba(39, 174, 96, 0.15);
+            color:var(--primary-green);
+            border-left:3px solid var(--primary-green);
         }
         
         .blue-code {
-            background-color: rgba(52, 152, 219, 0.15);
-            color: var(--primary-blue);
-            border-left: 3px solid var(--primary-blue);
+            background-color:rgba(52, 152, 219, 0.15);
+            color:var(--primary-blue);
+            border-left:3px solid var(--primary-blue);
         }
         
         .purple-code {
-            background-color: rgba(155, 89, 182, 0.15);
-            color: var(--primary-purple);
-            border-left: 3px solid var(--primary-purple);
+            background-color:rgba(155, 89, 182, 0.15);
+            color:var(--primary-purple);
+            border-left:3px solid var(--primary-purple);
         }
         
         pre {
-            background-color: #2d2d2d;
-            color: #f8f8f2;
+            background-color:#2d2d2d;
+            color:#f8f8f2;
             padding: 15px;
             border-radius: 8px;
             overflow-x: auto;
@@ -211,86 +211,86 @@
         
         code {
             font-family: 'Courier New', Courier, monospace;
-            background-color: rgba(0, 0, 0, 0.05);
+            background-color:rgba(0, 0, 0, 0.05);
             padding: 2px 6px;
             border-radius: 3px;
             font-size: 0.9rem;
         }
         
         .command {
-            color: #7ec699;
+            color:#7ec699;
         }
         
         .comment {
-            color: #999;
+            color:#999;
             font-style: italic;
         }
         
         .keyword {
-            color: #cc99cd;
+            color:#cc99cd;
         }
         
         .string {
-            color: #7ec699;
+            color:#7ec699;
         }
         
         .number {
-            color: #f08d49;
+            color:#f08d49;
         }
         
         .mermaid-container {
-            background-color: white;
+            background-color:#0d0d1e;
             padding: 20px;
             border-radius: 8px;
             margin: 20px 0;
-            border: 1px solid var(--border-color);
+            border:1px solid var(--border-color);
             overflow-x: auto;
         }
         
         .warning-box {
-            background-color: rgba(230, 126, 34, 0.1);
-            border-left: 4px solid var(--primary-orange);
+            background-color:rgba(230, 126, 34, 0.1);
+            border-left:4px solid var(--primary-orange);
             padding: 15px;
             margin: 20px 0;
             border-radius: 0 8px 8px 0;
         }
         
         .danger-box {
-            background-color: rgba(231, 76, 60, 0.1);
-            border-left: 4px solid var(--primary-red);
+            background-color:rgba(231, 76, 60, 0.1);
+            border-left:4px solid var(--primary-red);
             padding: 15px;
             margin: 20px 0;
             border-radius: 0 8px 8px 0;
         }
         
         .success-box {
-            background-color: rgba(39, 174, 96, 0.1);
-            border-left: 4px solid var(--primary-green);
+            background-color:rgba(39, 174, 96, 0.1);
+            border-left:4px solid var(--primary-green);
             padding: 15px;
             margin: 20px 0;
             border-radius: 0 8px 8px 0;
         }
         
         .info-box {
-            background-color: rgba(52, 152, 219, 0.1);
-            border-left: 4px solid var(--primary-blue);
+            background-color:rgba(52, 152, 219, 0.1);
+            border-left:4px solid var(--primary-blue);
             padding: 15px;
             margin: 20px 0;
             border-radius: 0 8px 8px 0;
         }
         
         .law-item {
-            background-color: rgba(231, 76, 60, 0.05);
+            background-color:rgba(231, 76, 60, 0.05);
             padding: 15px;
             margin-bottom: 15px;
             border-radius: 8px;
-            border-left: 4px solid var(--primary-red);
+            border-left:4px solid var(--primary-red);
         }
         
         .law-number {
             display: inline-block;
-            background-color: var(--primary-red);
-            color: white;
+            background-color:rgba(239,68,68,.18);
+            color:white;
             width: 30px;
             height: 30px;
             border-radius: 50%;
@@ -301,17 +301,17 @@
         }
         
         .interactive-quiz {
-            background-color: var(--card-bg);
+            background-color:#12122a;
             padding: 20px;
             border-radius: 8px;
             margin: 20px 0;
-            border: 2px solid var(--primary-blue);
+            border:2px solid var(--primary-blue);
         }
         
         .quiz-question {
             font-weight: bold;
             margin-bottom: 15px;
-            color: var(--text-dark);
+            color:var(--text-dark);
         }
         
         .quiz-options {
@@ -322,23 +322,23 @@
             margin-bottom: 10px;
             padding: 10px;
             border-radius: 5px;
-            border: 1px solid var(--border-color);
+            border:1px solid var(--border-color);
             cursor: pointer;
             transition: background-color 0.2s;
         }
         
         .quiz-option:hover {
-            background-color: rgba(52, 152, 219, 0.1);
+            background-color:rgba(52, 152, 219, 0.1);
         }
         
         .quiz-option.correct {
-            background-color: rgba(39, 174, 96, 0.2);
-            border-color: var(--primary-green);
+            background-color:rgba(39, 174, 96, 0.2);
+            border-color:var(--primary-green);
         }
         
         .quiz-option.incorrect {
-            background-color: rgba(231, 76, 60, 0.1);
-            border-color: var(--primary-red);
+            background-color:rgba(231, 76, 60, 0.1);
+            border-color:var(--primary-red);
         }
         
         .quiz-feedback {
@@ -353,8 +353,8 @@
         }
         
         .simulator {
-            background-color: #1e1e1e;
-            color: #f8f8f2;
+            background-color:#1e1e1e;
+            color:#f8f8f2;
             padding: 20px;
             border-radius: 8px;
             margin: 20px 0;
@@ -363,7 +363,7 @@
         
         .simulator-output {
             min-height: 150px;
-            background-color: #252526;
+            background-color:#252526;
             padding: 15px;
             border-radius: 5px;
             margin-bottom: 15px;
@@ -376,24 +376,24 @@
         }
         
         .simulator-prompt {
-            color: #7ec699;
+            color:#7ec699;
             margin-right: 10px;
             line-height: 40px;
         }
         
         .simulator-input-field {
             flex-grow: 1;
-            background-color: #252526;
-            border: 1px solid #3e3e42;
-            color: #f8f8f2;
+            background-color:#252526;
+            border:1px solid #3e3e42;
+            color:#f8f8f2;
             padding: 10px;
             font-family: 'Courier New', Courier, monospace;
             border-radius: 5px;
         }
         
         .simulator-input-field:focus {
-            outline: none;
-            border-color: #007acc;
+            outline:none;
+            border-color:#007acc;
         }
         
         .microkit-grid {
@@ -404,17 +404,17 @@
         }
         
         .microkit-item {
-            background-color: var(--card-bg);
+            background-color:#12122a;
             padding: 20px;
             border-radius: 8px;
-            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+            box-shadow:0 2px 8px rgba(0, 0, 0, 0.05);
         }
         
         .microkit-item h4 {
             display: flex;
             align-items: center;
             margin-bottom: 15px;
-            color: var(--primary-blue);
+            color:var(--primary-blue);
         }
         
         .microkit-item h4 i {
@@ -429,21 +429,21 @@
         }
         
         .quick-command {
-            background-color: #2d2d2d;
-            color: #f8f8f2;
+            background-color:#2d2d2d;
+            color:#f8f8f2;
             padding: 15px;
             border-radius: 8px;
             font-family: 'Courier New', Courier, monospace;
             font-size: 0.85rem;
-            border-left: 4px solid var(--primary-green);
+            border-left:4px solid var(--primary-green);
         }
         
         .footer {
             text-align: center;
             margin-top: 50px;
             padding-top: 20px;
-            border-top: 1px solid var(--border-color);
-            color: var(--text-light);
+            border-top:1px solid var(--border-color);
+            color:var(--text-light);
             font-size: 0.9rem;
         }
         
@@ -471,33 +471,33 @@
         
         .tab-buttons {
             display: flex;
-            border-bottom: 1px solid var(--border-color);
+            border-bottom:1px solid var(--border-color);
             margin-bottom: 0;
         }
         
         .tab-button {
             padding: 12px 20px;
-            background: none;
-            border: none;
-            border-bottom: 3px solid transparent;
+            background:none;
+            border:none;
+            border-bottom:3px solid transparent;
             cursor: pointer;
             font-weight: 600;
-            color: var(--text-light);
+            color:var(--text-light);
             transition: all 0.3s;
         }
         
         .tab-button:hover {
-            color: var(--primary-blue);
+            color:var(--primary-blue);
         }
         
         .tab-button.active {
-            color: var(--primary-blue);
-            border-bottom: 3px solid var(--primary-blue);
+            color:var(--primary-blue);
+            border-bottom:3px solid var(--primary-blue);
         }
         
         .tab-content {
             padding: 20px;
-            background-color: var(--card-bg);
+            background-color:#12122a;
             border-radius: 0 0 8px 8px;
             display: none;
         }
@@ -510,15 +510,15 @@
   <script>mermaid.initialize({startOnLoad:false, theme:'neutral', securityLevel:'loose', flowchart:{htmlLabels:true}});</script>
   <style>
     :root{
-      --model-bg:#071018;
-      --model-bg2:#0c1722;
-      --model-panel:#12212b;
-      --model-line:rgba(121,221,210,.18);
-      --model-line-strong:rgba(121,221,210,.42);
-      --model-text:#eef7fa;
-      --model-muted:#a7bec6;
-      --model-accent:#72dfd2;
-      --model-accent2:#f4cb7e;
+      --model-bg:#080812;
+      --model-bg2:#0b0b18;
+      --model-panel:#0d0d1e;
+      --model-line:rgba(74,242,200,.18);
+      --model-line-strong:rgba(74,242,200,.42);
+      --model-text:#eef4ff;
+      --model-muted:#9aa8ba;
+      --model-accent:#4af2c8;
+      --model-accent2:#a855f7;
       --model-shadow:0 28px 70px rgba(0,0,0,.34);
       --model-radius-xl:30px;
       --model-radius-lg:22px;
@@ -528,10 +528,9 @@
     html,body{
       margin:0;
       padding:0;
-      background:
-        radial-gradient(circle at top left, rgba(114,223,210,.14), transparent 26%),
-        radial-gradient(circle at top right, rgba(244,203,126,.10), transparent 24%),
-        linear-gradient(155deg,#051019 0%,#091521 46%,#061019 100%);
+      background:radial-gradient(circle at top left, rgba(74,242,200,.14), transparent 26%),
+        radial-gradient(circle at top right, rgba(168,85,247,.10), transparent 24%),
+        linear-gradient(155deg,#080812 0%,#0b0b18 46%,#080812 100%);
       color:var(--model-text);
       font-family:"Aptos","Segoe UI","Trebuchet MS",sans-serif;
     }
@@ -549,7 +548,7 @@
       overflow:hidden;
       border:1px solid var(--model-line);
       border-radius:var(--model-radius-xl);
-      background:linear-gradient(180deg,rgba(18,33,43,.95),rgba(12,24,33,.96));
+      background:linear-gradient(180deg,rgba(13,13,30,.95),rgba(11,11,24,.96));
       box-shadow:var(--model-shadow);
     }
 
@@ -559,9 +558,8 @@
       position:absolute;
       inset:0;
       pointer-events:none;
-      background:
-        linear-gradient(120deg, rgba(114,223,210,.10), transparent 38%),
-        linear-gradient(320deg, rgba(244,203,126,.08), transparent 36%);
+      background:linear-gradient(120deg, rgba(74,242,200,.10), transparent 38%),
+        linear-gradient(320deg, rgba(168,85,247,.08), transparent 36%);
     }
 
     .model-hero > *,
@@ -667,7 +665,7 @@
 
     .mermaid-btn{
       border:1px solid var(--model-line);
-      background:rgba(18,33,43,.9);
+      background:rgba(13,13,30,.9);
       color:var(--model-text);
       border-radius:10px;
       padding:6px 10px;
@@ -677,7 +675,7 @@
 
     .mermaid-btn:hover{
       border-color:var(--model-line-strong);
-      background:rgba(114,223,210,.12);
+      background:rgba(74,242,200,.12);
     }
 
     .mermaid-stage{
@@ -700,6 +698,21 @@
       }
     }
   </style>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet"><style id="nx-neon">
+/* palette néon : nuit #080812, cadres #0d0d1e/#12122a, turquoise #4af2c8, 8 couleurs de zones */
+:root{--nx-bg:#080812;--nx-panel:#0d0d1e;--nx-panel2:#12122a;--nx-accent:#4af2c8;--nx-violet:#a855f7;--nx-text:#eef4ff;--nx-body:#c8d5e0;--nx-muted:#8899aa;--nx-line:rgba(74,242,200,.16);
+--nx-band:linear-gradient(90deg,#ef4444,#f97316,#eab308,#22c55e,#06b6d4,#4af2c8,#a855f7,#ec4899)}
+html{background:#080812}
+body{background-color:#080812}
+body::before{content:"";position:fixed;top:0;left:0;right:0;height:3px;background:var(--nx-band);z-index:2147483000;pointer-events:none}
+h1,h2{font-family:"Orbitron","JetBrains Mono",ui-monospace,monospace!important;letter-spacing:.02em!important}
+h1{text-shadow:0 0 18px rgba(74,242,200,.25);font-size:clamp(28px,3.4vw,50px)!important;line-height:1.15!important}
+h2{line-height:1.3!important}
+code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!important}
+::selection{background:rgba(74,242,200,.28);color:#fff}
+::-webkit-scrollbar{width:10px;height:10px}::-webkit-scrollbar-track{background:#080812}::-webkit-scrollbar-thumb{background:#12122a;border:1px solid rgba(74,242,200,.25);border-radius:8px}
+
+</style>
 </head>
 <body>
   <div class="model-page">
@@ -725,7 +738,7 @@
     <!-- ANALOGIE SYSTÉMIQUE -->
     <div class="module-card analogy-card">
         <div class="card-header">
-            <i class="fas fa-brain" style="color: var(--primary-purple);"></i>
+            <i class="fas fa-brain" style="color:var(--primary-purple);"></i>
             <h2>📍 ANALOGIE SYSTÉMIQUE</h2>
         </div>
         
@@ -760,7 +773,7 @@
     <!-- MODÈLE MENTAL -->
     <div class="module-card mental-model-card">
         <div class="card-header">
-            <i class="fas fa-project-diagram" style="color: var(--primary-purple);"></i>
+            <i class="fas fa-project-diagram" style="color:var(--primary-purple);"></i>
             <h2>🧠 MODÈLE MENTAL</h2>
         </div>
         
@@ -803,7 +816,7 @@ graph TD
     <!-- NOYAU DUR -->
     <div class="module-card core-card">
         <div class="card-header">
-            <i class="fas fa-gavel" style="color: var(--primary-red);"></i>
+            <i class="fas fa-gavel" style="color:var(--primary-red);"></i>
             <h2>⚡ NOYAU DUR (Les lois Immuables)</h2>
         </div>
         
@@ -841,7 +854,7 @@ graph TD
     <!-- PROFONDEUR SÉCURITÉ & MÉTIER -->
     <div class="module-card security-card">
         <div class="card-header">
-            <i class="fas fa-shield-alt" style="color: var(--primary-red);"></i>
+            <i class="fas fa-shield-alt" style="color:var(--primary-red);"></i>
             <h2>🔐 PROFONDEUR SÉCURITÉ & MÉTIER</h2>
         </div>
         
@@ -882,7 +895,7 @@ graph TD
     <!-- PROFONDEUR EXAMEN CCNA -->
     <div class="module-card exam-card">
         <div class="card-header">
-            <i class="fas fa-graduation-cap" style="color: var(--primary-orange);"></i>
+            <i class="fas fa-graduation-cap" style="color:var(--primary-orange);"></i>
             <h2>📚 PROFONDEUR EXAMEN CCNA</h2>
         </div>
         
@@ -931,7 +944,7 @@ graph TD
     <!-- LAB COMPLET -->
     <div class="module-card lab-card">
         <div class="card-header">
-            <i class="fas fa-flask" style="color: var(--primary-green);"></i>
+            <i class="fas fa-flask" style="color:var(--primary-green);"></i>
             <h2>⚙️ LAB COMPLET : DE LA CONFIG À L'AUTOMATISATION</h2>
         </div>
         
@@ -1012,7 +1025,7 @@ graph TD
     
     <!-- SIMULATEUR DE COMMANDES -->
     <div class="simulator">
-        <h3 style="color: #fff; margin-bottom: 15px;"><i class="fas fa-terminal"></i> Simulateur CLI HSRP</h3>
+        <h3 style="color:#fff; margin-bottom: 15px;"><i class="fas fa-terminal"></i> Simulateur CLI HSRP</h3>
         <div class="simulator-output" id="sim-output">
             <p>Bienvenue dans le simulateur CLI HSRP.</p>
             <p>Tapez 'help' pour voir les commandes disponibles.</p>
@@ -1027,7 +1040,7 @@ graph TD
     <!-- SCÉNARIO DE DÉPANNAGE AVANCÉ -->
     <div class="module-card troubleshooting-card">
         <div class="card-header">
-            <i class="fas fa-bug" style="color: var(--primary-red);"></i>
+            <i class="fas fa-bug" style="color:var(--primary-red);"></i>
             <h2>🚨 SCÉNARIO DE DÉPANNAGE AVANCÉ</h2>
         </div>
         
@@ -1091,7 +1104,7 @@ graph TD
     <!-- CONNECTIONS SYSTÉMIQUES -->
     <div class="module-card connections-card">
         <div class="card-header">
-            <i class="fas fa-link" style="color: var(--primary-blue);"></i>
+            <i class="fas fa-link" style="color:var(--primary-blue);"></i>
             <h2>🔗 CONNECTIONS SYSTÉMIQUES</h2>
         </div>
         
@@ -1118,7 +1131,7 @@ graph TD
     <!-- VALIDATION PAR EXERCICE MENTAL -->
     <div class="module-card validation-card">
         <div class="card-header">
-            <i class="fas fa-check-double" style="color: var(--primary-orange);"></i>
+            <i class="fas fa-check-double" style="color:var(--primary-orange);"></i>
             <h2>❓ VALIDATION PAR EXERCICE MENTAL</h2>
         </div>
         
@@ -1127,7 +1140,7 @@ graph TD
                 <h4><i class="fas fa-brain"></i> Question de Concept :</h4>
                 <p>En utilisant l'analogie de la Garde Royale, expliquez ce qui se passe si le "Code Secret" (Hello Timer) est changé de 3 secondes à 1 seconde sur le Garde Principal, mais pas sur le Garde de Secours. Quel est le risque pour le Royaume (le réseau) ?</p>
                 <button class="tab-button" onclick="toggleAnswer('answer1')">Voir la réponse</button>
-                <div id="answer1" style="display: none; margin-top: 15px; padding: 10px; background-color: rgba(52, 152, 219, 0.1); border-radius: 5px;">
+                <div id="answer1" style="display: none; margin-top: 15px; padding: 10px; background-color:rgba(52, 152, 219, 0.1); border-radius: 5px;">
                     <p><strong>Réponse :</strong> Le Garde Principal crie "Je suis vivant !" toutes les secondes. Le Garde de Secours s'attend toujours à l'entendre toutes les 3 secondes. S'il ne l'entend pas pendant 10 secondes (son délai d'attente), il pensera que le Garde Principal est mort, même s'il crie plus souvent, et déclenchera une prise de pouvoir inutile (basculement instable). Cela cause une interruption de service.</p>
                 </div>
             </div>
@@ -1136,7 +1149,7 @@ graph TD
                 <h4><i class="fas fa-exclamation-triangle"></i> Question de Piège :</h4>
                 <p>Quelle est la différence fondamentale entre l'adresse MAC virtuelle utilisée par HSRP groupe 15 et VRRP groupe 15 ?</p>
                 <button class="tab-button" onclick="toggleAnswer('answer2')">Voir la réponse</button>
-                <div id="answer2" style="display: none; margin-top: 15px; padding: 10px; background-color: rgba(230, 126, 34, 0.1); border-radius: 5px;">
+                <div id="answer2" style="display: none; margin-top: 15px; padding: 10px; background-color:rgba(230, 126, 34, 0.1); border-radius: 5px;">
                     <p><strong>Réponse :</strong></p>
                     <ul>
                         <li>HSRP groupe 15 : <code>0000.0C07.AC0F</code> (AC = identifiant HSRP, 0F = 15 en hex).</li>
@@ -1150,7 +1163,7 @@ graph TD
                 <h4><i class="fas fa-skull-crossbones"></i> Question de Crise :</h4>
                 <p>"Il est 3h du matin, tous les utilisateurs du bâtiment A sont hors d'Internet. Votre monitoring montre que le routeur R1 (HSRP Actif pour le VLAN principal) est en ligne et pingable, mais le trafic des hôtes ne passe plus. Quelle est votre première commande, votre première hypothèse, et votre plan d'action en 3 étapes ?"</p>
                 <button class="tab-button" onclick="toggleAnswer('answer3')">Voir la réponse</button>
-                <div id="answer3" style="display: none; margin-top: 15px; padding: 10px; background-color: rgba(231, 76, 60, 0.1); border-radius: 5px;">
+                <div id="answer3" style="display: none; margin-top: 15px; padding: 10px; background-color:rgba(231, 76, 60, 0.1); border-radius: 5px;">
                     <p><strong>Réponse :</strong></p>
                     <ol>
                         <li><strong>Première commande :</strong> <code>show standby brief</code> sur R1 et R2. <strong>Objectif :</strong> Vérifier l'état HSRP. Hypothèse : Split-brain ou R1 a perdu sa connectivité en aval tout en restant HSRP Actif.</li>
@@ -1171,7 +1184,7 @@ graph TD
     <!-- MICRO-KIT ESSENTIEL -->
     <div class="module-card microkit-card">
         <div class="card-header">
-            <i class="fas fa-file-contract" style="color: var(--primary-blue);"></i>
+            <i class="fas fa-file-contract" style="color:var(--primary-blue);"></i>
             <h2>🧩 MICRO-KIT ESSENTIEL (SYNTHÈSE 1 PAGE A4)</h2>
         </div>
         
@@ -1226,7 +1239,7 @@ graph LR
             
             <div class="microkit-item">
                 <h4><i class="fas fa-calculator"></i> 1 Équation Mentale</h4>
-                <div style="text-align: center; font-size: 1.2rem; padding: 15px; background-color: rgba(155, 89, 182, 0.1); border-radius: 8px;">
+                <div style="text-align: center; font-size: 1.2rem; padding: 15px; background-color:rgba(155, 89, 182, 0.1); border-radius: 8px;">
                     <strong>Élection HSRP = MAX(Priorité) → Si Égalité → MAX(Adresse IP Physique)</strong>
                 </div>
             </div>
@@ -1237,27 +1250,27 @@ graph LR
             <div class="quick-commands">
                 <div class="quick-command">
                     <code>show standby brief</code>
-                    <div style="color: #7ec699; margin-top: 5px;">✅ État de tous les groupes</div>
+                    <div style="color:#7ec699; margin-top: 5px;">✅ État de tous les groupes</div>
                 </div>
                 <div class="quick-command">
                     <code>show standby interface gi0/0.10</code>
-                    <div style="color: #3498db; margin-top: 5px;">🔵 Détails complets par interface</div>
+                    <div style="color:#3498db; margin-top: 5px;">🔵 Détails complets par interface</div>
                 </div>
                 <div class="quick-command">
                     <code>debug standby events</code>
-                    <div style="color: #e67e22; margin-top: 5px;">🟠 Dépannage (à utiliser avec prudence)</div>
+                    <div style="color:#e67e22; margin-top: 5px;">🟠 Dépannage (à utiliser avec prudence)</div>
                 </div>
                 <div class="quick-command">
                     <code>standby 10 ip 192.168.1.1</code>
-                    <div style="color: #3498db; margin-top: 5px;">🔵 Configuration de base</div>
+                    <div style="color:#3498db; margin-top: 5px;">🔵 Configuration de base</div>
                 </div>
                 <div class="quick-command">
                     <code>standby 10 priority 150 preempt</code>
-                    <div style="color: #27ae60; margin-top: 5px;">🟢 Définir le maître et ses droits</div>
+                    <div style="color:#27ae60; margin-top: 5px;">🟢 Définir le maître et ses droits</div>
                 </div>
                 <div class="quick-command">
                     <code>standby 10 track 1 decrement 30</code>
-                    <div style="color: #9b59b6; margin-top: 5px;">🎯 Suivi d'interface pour basculement proactif</div>
+                    <div style="color:#a855f7; margin-top: 5px;">🎯 Suivi d'interface pour basculement proactif</div>
                 </div>
             </div>
         </div>
@@ -1344,7 +1357,7 @@ graph LR
                 const output = document.getElementById('sim-output');
                 
                 // Ajouter la commande à l'historique
-                output.innerHTML += `<p><span style="color: #7ec699">R1#</span> ${command}</p>`;
+                output.innerHTML += `<p><span style="color:#7ec699">R1#</span> ${command}</p>`;
                 
                 // Traiter la commande
                 if (commands[command.toLowerCase()]) {

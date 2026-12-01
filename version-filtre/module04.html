@@ -8,15 +8,15 @@
     
     <style>
         :root {
-            --primary-red: #dc3545;
-            --primary-orange: #fd7e14;
-            --primary-green: #28a745;
-            --primary-blue: #007bff;
-            --primary-purple: #6f42c1;
-            --primary-dark: #343a40;
-            --primary-light: #f8f9fa;
-            --code-bg: #f5f5f5;
-            --border-color: #dee2e6;
+            --primary-red:#ef4444;
+            --primary-orange:#f97316;
+            --primary-green:#22c55e;
+            --primary-blue:#06b6d4;
+            --primary-purple:#a855f7;
+            --primary-dark:#eef4ff;
+            --primary-light:#0d0d1e;
+            --code-bg:#0d0d1e;
+            --border-color:rgba(74,242,200,.18);
         }
 
         * {
@@ -28,34 +28,34 @@
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             line-height: 1.6;
-            color: var(--primary-dark);
-            background-color: var(--primary-light);
+            color:var(--primary-dark);
+            background-color:#12122a;
             padding: 20px;
             max-width: 1200px;
             margin: 0 auto;
         }
 
         /* Système de Couleurs */
-        .critical { color: var(--primary-red); font-weight: bold; }
-        .warning { color: var(--primary-orange); font-style: italic; }
-        .success { color: var(--primary-green); }
-        .info { color: var(--primary-blue); }
-        .concept { color: var(--primary-purple); font-weight: bold; }
+        .critical { color:var(--primary-red); font-weight: bold; }
+        .warning { color:var(--primary-orange); font-style: italic; }
+        .success { color:var(--primary-green); }
+        .info { color:var(--primary-blue); }
+        .concept { color:var(--primary-purple); font-weight: bold; }
 
-        .red-border { border-left: 4px solid var(--primary-red); padding-left: 15px; margin: 15px 0; }
-        .orange-border { border-left: 4px solid var(--primary-orange); padding-left: 15px; margin: 15px 0; }
-        .green-border { border-left: 4px solid var(--primary-green); padding-left: 15px; margin: 15px 0; }
-        .blue-border { border-left: 4px solid var(--primary-blue); padding-left: 15px; margin: 15px 0; }
-        .purple-border { border-left: 4px solid var(--primary-purple); padding-left: 15px; margin: 15px 0; }
+        .red-border { border-left:4px solid var(--primary-red); padding-left: 15px; margin: 15px 0; }
+        .orange-border { border-left:4px solid var(--primary-orange); padding-left: 15px; margin: 15px 0; }
+        .green-border { border-left:4px solid var(--primary-green); padding-left: 15px; margin: 15px 0; }
+        .blue-border { border-left:4px solid var(--primary-blue); padding-left: 15px; margin: 15px 0; }
+        .purple-border { border-left:4px solid var(--primary-purple); padding-left: 15px; margin: 15px 0; }
 
         /* En-tête et Sections */
         header {
-            background: linear-gradient(135deg, var(--primary-blue), var(--primary-purple));
-            color: white;
+            background:linear-gradient(135deg, rgba(6,182,212,.18), rgba(168,85,247,.18));
+            color:white;
             padding: 30px;
             border-radius: 10px;
             margin-bottom: 30px;
-            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            box-shadow:0 5px 15px rgba(0,0,0,0.1);
         }
 
         h1 {
@@ -69,19 +69,19 @@
         }
 
         section {
-            background: white;
+            background:#0d0d1e;
             padding: 25px;
             margin-bottom: 25px;
             border-radius: 8px;
-            box-shadow: 0 3px 10px rgba(0,0,0,0.08);
-            border: 1px solid var(--border-color);
+            box-shadow:0 3px 10px rgba(0,0,0,0.08);
+            border:1px solid var(--border-color);
         }
 
         h2 {
-            color: var(--primary-blue);
+            color:var(--primary-blue);
             margin-bottom: 20px;
             padding-bottom: 10px;
-            border-bottom: 2px solid var(--border-color);
+            border-bottom:2px solid var(--border-color);
             display: flex;
             align-items: center;
             gap: 10px;
@@ -90,17 +90,17 @@
         h2 i { font-size: 1.3rem; }
 
         h3 {
-            color: var(--primary-dark);
+            color:var(--primary-dark);
             margin: 15px 0 10px 0;
         }
 
         /* Table des matières */
         #toc {
-            background: var(--primary-light);
+            background:#12122a;
             padding: 20px;
             border-radius: 8px;
             margin-bottom: 30px;
-            border: 1px solid var(--border-color);
+            border:1px solid var(--border-color);
         }
 
         #toc h2 { margin-top: 0; }
@@ -115,7 +115,7 @@
         }
 
         #toc a {
-            color: var(--primary-blue);
+            color:var(--primary-blue);
             text-decoration: none;
             display: flex;
             align-items: center;
@@ -124,13 +124,13 @@
 
         #toc a:hover {
             text-decoration: underline;
-            color: var(--primary-purple);
+            color:var(--primary-purple);
         }
 
         /* Code et Pré */
         pre, code {
             font-family: 'Courier New', monospace;
-            background-color: var(--code-bg);
+            background-color:#12122a;
             border-radius: 5px;
         }
 
@@ -138,7 +138,7 @@
             padding: 15px;
             overflow-x: auto;
             margin: 15px 0;
-            border: 1px solid var(--border-color);
+            border:1px solid var(--border-color);
         }
 
         code {
@@ -146,9 +146,9 @@
             font-size: 0.9em;
         }
 
-        .command { color: var(--primary-blue); }
-        .comment { color: var(--primary-green); font-style: italic; }
-        .config { color: var(--primary-purple); }
+        .command { color:var(--primary-blue); }
+        .comment { color:var(--primary-green); font-style: italic; }
+        .config { color:var(--primary-purple); }
 
         /* Tableaux */
         table {
@@ -160,23 +160,23 @@
         th, td {
             padding: 12px 15px;
             text-align: left;
-            border: 1px solid var(--border-color);
+            border:1px solid var(--border-color);
         }
 
         th {
-            background-color: var(--primary-blue);
-            color: white;
+            background-color:rgba(6,182,212,.18);
+            color:white;
         }
 
         tr:nth-child(even) {
-            background-color: #f2f2f2;
+            background-color:#0d0d1e;
         }
 
         /* Interactivité */
         .toggle-btn {
-            background-color: var(--primary-blue);
-            color: white;
-            border: none;
+            background-color:rgba(6,182,212,.18);
+            color:white;
+            border:none;
             padding: 10px 15px;
             border-radius: 5px;
             cursor: pointer;
@@ -188,42 +188,42 @@
         }
 
         .toggle-btn:hover {
-            background-color: var(--primary-purple);
+            background-color:rgba(168,85,247,.18);
         }
 
         .toggle-content {
             display: none;
             padding: 15px;
-            background-color: var(--primary-light);
+            background-color:#12122a;
             border-radius: 5px;
             margin-top: 10px;
-            border: 1px solid var(--border-color);
+            border:1px solid var(--border-color);
         }
 
         .quiz-question {
-            background: #f8f9fa;
+            background:#0d0d1e;
             padding: 20px;
             border-radius: 8px;
             margin: 15px 0;
-            border-left: 4px solid var(--primary-blue);
+            border-left:4px solid var(--primary-blue);
         }
 
         .quiz-option {
             margin: 10px 0;
             padding: 10px;
-            background: white;
+            background:#0d0d1e;
             border-radius: 5px;
             cursor: pointer;
             transition: background-color 0.3s;
-            border: 1px solid var(--border-color);
+            border:1px solid var(--border-color);
         }
 
         .quiz-option:hover {
-            background-color: #e9ecef;
+            background-color:#12122a;
         }
 
-        .correct { background-color: #d4edda !important; border-color: #c3e6cb !important; }
-        .incorrect { background-color: #f8d7da !important; border-color: #f5c6cb !important; }
+        .correct { background-color:#12122a !important; border-color:rgba(74,242,200,.18) !important; }
+        .incorrect { background-color:#12122a !important; border-color:rgba(74,242,200,.18) !important; }
 
         /* Responsive */
         @media (max-width: 768px) {
@@ -235,14 +235,14 @@
 
         /* Micro-kit */
         .micro-kit {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            color: black;
+            background:linear-gradient(135deg, rgba(6,182,212,.16) 0%, rgba(168,85,247,.16) 100%);
+            color:#c8d5e0;
             padding: 25px;
             border-radius: 10px;
             margin-top: 30px;
         }
 
-        .micro-kit h2 { color: white; border-bottom-color: rgba(255,255,255,0.3); }
+        .micro-kit h2 { color:white; border-bottom-color:rgba(255,255,255,0.3); }
         
         .kit-grid {
             display: grid;
@@ -252,7 +252,7 @@
         }
         
         .kit-card {
-            background: rgba(255,255,255,0.1);
+            background:rgba(255,255,255,0.1);
             padding: 20px;
             border-radius: 8px;
             backdrop-filter: blur(10px);
@@ -269,15 +269,15 @@
   <script>mermaid.initialize({startOnLoad:false, theme:'neutral', securityLevel:'loose', flowchart:{htmlLabels:true}});</script>
   <style>
     :root{
-      --model-bg:#071018;
-      --model-bg2:#0c1722;
-      --model-panel:#12212b;
-      --model-line:rgba(121,221,210,.18);
-      --model-line-strong:rgba(121,221,210,.42);
-      --model-text:#eef7fa;
-      --model-muted:#a7bec6;
-      --model-accent:#72dfd2;
-      --model-accent2:#f4cb7e;
+      --model-bg:#080812;
+      --model-bg2:#0b0b18;
+      --model-panel:#0d0d1e;
+      --model-line:rgba(74,242,200,.18);
+      --model-line-strong:rgba(74,242,200,.42);
+      --model-text:#eef4ff;
+      --model-muted:#9aa8ba;
+      --model-accent:#4af2c8;
+      --model-accent2:#a855f7;
       --model-shadow:0 28px 70px rgba(0,0,0,.34);
       --model-radius-xl:30px;
       --model-radius-lg:22px;
@@ -287,10 +287,9 @@
     html,body{
       margin:0;
       padding:0;
-      background:
-        radial-gradient(circle at top left, rgba(114,223,210,.14), transparent 26%),
-        radial-gradient(circle at top right, rgba(244,203,126,.10), transparent 24%),
-        linear-gradient(155deg,#051019 0%,#091521 46%,#061019 100%);
+      background:radial-gradient(circle at top left, rgba(74,242,200,.14), transparent 26%),
+        radial-gradient(circle at top right, rgba(168,85,247,.10), transparent 24%),
+        linear-gradient(155deg,#080812 0%,#0b0b18 46%,#080812 100%);
       color:var(--model-text);
       font-family:"Aptos","Segoe UI","Trebuchet MS",sans-serif;
     }
@@ -308,7 +307,7 @@
       overflow:hidden;
       border:1px solid var(--model-line);
       border-radius:var(--model-radius-xl);
-      background:linear-gradient(180deg,rgba(18,33,43,.95),rgba(12,24,33,.96));
+      background:linear-gradient(180deg,rgba(13,13,30,.95),rgba(11,11,24,.96));
       box-shadow:var(--model-shadow);
     }
 
@@ -318,9 +317,8 @@
       position:absolute;
       inset:0;
       pointer-events:none;
-      background:
-        linear-gradient(120deg, rgba(114,223,210,.10), transparent 38%),
-        linear-gradient(320deg, rgba(244,203,126,.08), transparent 36%);
+      background:linear-gradient(120deg, rgba(74,242,200,.10), transparent 38%),
+        linear-gradient(320deg, rgba(168,85,247,.08), transparent 36%);
     }
 
     .model-hero > *,
@@ -426,7 +424,7 @@
 
     .mermaid-btn{
       border:1px solid var(--model-line);
-      background:rgba(18,33,43,.9);
+      background:rgba(13,13,30,.9);
       color:var(--model-text);
       border-radius:10px;
       padding:6px 10px;
@@ -436,7 +434,7 @@
 
     .mermaid-btn:hover{
       border-color:var(--model-line-strong);
-      background:rgba(114,223,210,.12);
+      background:rgba(74,242,200,.12);
     }
 
     .mermaid-stage{
@@ -459,6 +457,21 @@
       }
     }
   </style>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet"><style id="nx-neon">
+/* palette néon : nuit #080812, cadres #0d0d1e/#12122a, turquoise #4af2c8, 8 couleurs de zones */
+:root{--nx-bg:#080812;--nx-panel:#0d0d1e;--nx-panel2:#12122a;--nx-accent:#4af2c8;--nx-violet:#a855f7;--nx-text:#eef4ff;--nx-body:#c8d5e0;--nx-muted:#8899aa;--nx-line:rgba(74,242,200,.16);
+--nx-band:linear-gradient(90deg,#ef4444,#f97316,#eab308,#22c55e,#06b6d4,#4af2c8,#a855f7,#ec4899)}
+html{background:#080812}
+body{background-color:#080812}
+body::before{content:"";position:fixed;top:0;left:0;right:0;height:3px;background:var(--nx-band);z-index:2147483000;pointer-events:none}
+h1,h2{font-family:"Orbitron","JetBrains Mono",ui-monospace,monospace!important;letter-spacing:.02em!important}
+h1{text-shadow:0 0 18px rgba(74,242,200,.25);font-size:clamp(28px,3.4vw,50px)!important;line-height:1.15!important}
+h2{line-height:1.3!important}
+code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!important}
+::selection{background:rgba(74,242,200,.28);color:#fff}
+::-webkit-scrollbar{width:10px;height:10px}::-webkit-scrollbar-track{background:#080812}::-webkit-scrollbar-thumb{background:#12122a;border:1px solid rgba(74,242,200,.25);border-radius:8px}
+
+</style>
 </head>
 <body>
   <div class="model-page">
@@ -773,7 +786,7 @@ AVEC VLANs (ex: 10 VLANs de 100 hôtes):
                 <div class="quiz-option" onclick="checkAnswer(this, 'B')">D) Le câble est défectueux</div>
             </div>
             
-            <div id="answer-explanation" style="display: none; margin-top: 15px; padding: 15px; background: #e7f3ff; border-radius: 5px;">
+            <div id="answer-explanation" style="display: none; margin-top: 15px; padding: 15px; background:#0d0d1e; border-radius: 5px;">
                 <p><strong>Explication :</strong> C'est le piège CLASSIQUE. Si le tag VLAN dans <code>encapsulation dot1Q</code> ne correspond pas au VLAN configuré sur le port d'accès du switch, le routeur ignore les trames.</p>
             </div>
         </div>
@@ -927,7 +940,7 @@ AVEC VLANs (ex: 10 VLANs de 100 hôtes):
             
             <div class="quiz-option" onclick="showConceptAnswer()">Cliquez pour voir la réponse</div>
             
-            <div id="concept-answer" style="display: none; margin-top: 15px; padding: 15px; background: #d4edda; border-radius: 5px;">
+            <div id="concept-answer" style="display: none; margin-top: 15px; padding: 15px; background:#12122a; border-radius: 5px;">
                 <p><strong>Réponse :</strong> Les habitants de l'étage 5 (VLAN 5) seraient complètement isolés. Ils pourraient communiquer entre eux (dans le même étage), mais ne pourraient ni recevoir de visite d'autres étages, ni envoyer du courrier à l'extérieur. Techniquement, ils n'auraient pas de passerelle par défaut pour quitter leur sous-réseau.</p>
             </div>
         </div>
@@ -1000,12 +1013,12 @@ AVEC VLANs (ex: 10 VLANs de 100 hôtes):
         </div>
         
         <div style="margin-top: 20px; text-align: center;">
-            <button class="toggle-btn" onclick="window.print()" style="background-color: white; color: #764ba2;">
+            <button class="toggle-btn" onclick="window.print()" style="background-color:#0d0d1e; color:#a855f7;">
                 <i class="fas fa-print"></i> Imprimer ce Micro-Kit
             </button>
         </div>
     </section>
-	 <div style="text-align: center; margin-top: 50px; padding-top: 20px; border-top: 1px solid var(--light-border); color: #6c757d; font-size: 0.9rem;">
+	 <div style="text-align: center; margin-top: 50px; padding-top: 20px; border-top:1px solid var(--light-border); color:#9aa8ba; font-size: 0.9rem;">
         <p>Module-Kit de Maîtrise - Inter-VLAN</p>
         <p>© 2025</p>
     </div>
