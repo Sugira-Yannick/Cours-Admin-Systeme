@@ -1,22 +1,45 @@
-﻿# Kit de Maîtrise Cisco – Sécurité LAN
+# Administration systèmes et réseaux : commutation, routage et sans-fil
 
-## Vue d'ensemble
-Hub academique principal pour les parcours Cisco, les versions filtrees, condensees et les modules d'administration systeme.
+Référentiel de cours sur les réseaux locaux d'entreprise, construit sur la progression Cisco (commutation, routage, WLAN). Il existe en plusieurs niveaux de lecture selon le temps dont on dispose.
 
-## Positionnement
-- Categorie : Cours academique
-- Role : ressource publiee dans l'ecosysteme Github-Nouveau-Modele, avec une structure HTML harmonisee.
-- Publication cible : [https://sugira-yannick.github.io/Cours-Admin-Systeme](https://sugira-yannick.github.io/Cours-Admin-Systeme)
+**Lire le cours :** https://sugira-yannick.github.io/Cours-Admin-Systeme/
 
-## Contenu
-- Structure : 36 fichier(s) HTML et 2 sous-repertoire(s) principaux.
-- Point d'entree principal : index.html quand il est present.
-- Objectif : proposer un contenu lisible, utile et professionnel pour la pedagogie, la reference technique et la valorisation du parcours.
+## Les versions
 
-## Utilisation
-1. Ouvrir la version publiee via GitHub Pages.
-2. Parcourir les sections HTML selon le besoin : apprentissage, revision, demonstration ou consultation rapide.
-3. Revenir au portail principal pour naviguer vers les autres repositories.
+| Version | Pour qui | Lien |
+|---|---|---|
+| Filtrée | révision rapide : commandes clés, pièges d'examen, synthèse | [version-filtre](https://sugira-yannick.github.io/Cours-Admin-Systeme/version-filtre/) |
+| Condensée | apprentissage complet : modèles mentaux, labs, scénarios métier | [version-condense](https://sugira-yannick.github.io/Cours-Admin-Systeme/version-condense/) |
 
-## Intention
-Ce repository fait partie d'un ensemble plus large consacre a l'administration systeme et reseau, a la securite, au cloud hybride et aux pratiques DevOps. Le but est de construire une presence web claire, coherente et credible pour des usages pedagogiques, techniques et recrutement.
+## Au programme
+
+1. Configuration de base des équipements
+2. Concepts de commutation
+3. VLAN
+4. Routage inter-VLAN
+5. Spanning Tree
+6. EtherChannel
+7. DHCPv4
+8. SLAAC et DHCPv6
+9. Redondance de premier saut (FHRP)
+10. Principes de sécurité LAN
+11. Sécurité de la couche 2
+12. Concepts WLAN
+13. Configuration WLAN
+14. Principes du routage
+15. Routage statique
+16. Dépannage du routage statique
+
+La version condensée ajoute un module de synthèse sur l'architecture réseau de bout en bout.
+
+## Arborescence
+
+```text
+index.html          page d'accueil, choix de la version
+version-filtre/     16 modules, format fiche
+version-condense/   17 modules, format cours
+```
+
+## Licence
+
+Contenu sous licence [CC BY-NC-SA 4.0](LICENSE) : réutilisation libre en citant la source, sans usage commercial, et partage dans les mêmes conditions.
