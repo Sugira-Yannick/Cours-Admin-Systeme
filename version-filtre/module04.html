@@ -500,22 +500,22 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
     <section id="toc">
         <h2><i class="fas fa-list"></i> TABLE DES MATIÈRES</h2>
         <ul>
-            <li><a href="#analogie"><i class="fas fa-brain"></i> Analogie Systémique</a></li>
-            <li><a href="#modele-mental"><i class="fas fa-project-diagram"></i> Modèle Mental</a></li>
+            <li><a href="#analogie"><i class="fas fa-brain"></i> Analogie</a></li>
+            <li><a href="#modele-mental"><i class="fas fa-project-diagram"></i> Vue d'ensemble</a></li>
             <li><a href="#noyau-dur"><i class="fas fa-gem"></i> Noyau Dur</a></li>
             <li><a href="#pourquoi-vlans"><i class="fas fa-question-circle"></i> Pourquoi les VLANs ?</a></li>
             <li><a href="#comparaison"><i class="fas fa-balance-scale"></i> Comparaison des 3 méthodes</a></li>
             <li><a href="#securite"><i class="fas fa-shield-alt"></i> Profondeur Sécurité</a></li>
-            <li><a href="#examen"><i class="fas fa-graduation-cap"></i> Profondeur Examen CCNA</a></li>
+            <li><a href="#examen"><i class="fas fa-graduation-cap"></i> Points d'examen CCNA</a></li>
             <li><a href="#lab"><i class="fas fa-flask"></i> Lab Complet</a></li>
             <li><a href="#depannage"><i class="fas fa-bug"></i> Scénario Dépannage</a></li>
             <li><a href="#quiz"><i class="fas fa-check-circle"></i> Validation Interactive</a></li>
-            <li><a href="#microkit"><i class="fas fa-file-pdf"></i> Micro-Kit Essentiel</a></li>
+            <li><a href="#microkit"><i class="fas fa-file-pdf"></i> Fiche de synthèse</a></li>
         </ul>
     </section>
 
     <section id="analogie">
-        <h2><i class="fas fa-brain concept"></i> ANALOGIE SYSTÉMIQUE</h2>
+        <h2><i class="fas fa-brain concept"></i> ANALOGIE</h2>
         <div class="purple-border">
             <p><strong>Thème central :</strong> <span class="concept">"Un système de boîtes aux lettres dans un immeuble avec service de courrier interne"</span></p>
             <p><strong>Métaphore :</strong> Imaginez un immeuble (votre réseau) où chaque famille (groupe d'utilisateurs) vit dans un appartement différent (VLAN). Chaque appartement a sa propre <strong>boîte aux lettres</strong> (domaine de broadcast).</p>
@@ -532,7 +532,7 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
     </section>
 
     <section id="modele-mental">
-        <h2><i class="fas fa-project-diagram concept"></i> MODÈLE MENTAL PÉDAGOGIQUE</h2>
+        <h2><i class="fas fa-project-diagram concept"></i> VUE D'ENSEMBLE PÉDAGOGIQUE</h2>
         <div class="mermaid">
             flowchart TD
     A[Problème: Tous les hôtes dans<br>le même domaine de broadcast] --> B{Causes}
@@ -728,7 +728,7 @@ AVEC VLANs (ex: 10 VLANs de 100 hôtes):
     </section>
 
     <section id="securite">
-        <h2><i class="fas fa-shield-alt"></i> PROFONDEUR SÉCURITÉ & MÉTIER</h2>
+        <h2><i class="fas fa-shield-alt"></i> SÉCURITÉ ET PRATIQUE MÉTIER</h2>
         
         <div class="red-border">
             <p class="critical"><i class="fas fa-skull-crossbones"></i> <strong>RISQUE PRINCIPAL : VLAN Hopping par Double-Tagging</strong></p>
@@ -772,7 +772,7 @@ AVEC VLANs (ex: 10 VLANs de 100 hôtes):
     </section>
 
     <section id="examen">
-        <h2><i class="fas fa-graduation-cap"></i> PROFONDEUR EXAMEN CCNA</h2>
+        <h2><i class="fas fa-graduation-cap"></i> POINTS D'EXAMEN CCNA</h2>
         
         <div class="orange-border">
             <p class="warning"><i class="fas fa-question-circle"></i> <strong>QUESTION PIÈGE N°1 :</strong></p>
@@ -880,7 +880,7 @@ AVEC VLANs (ex: 10 VLANs de 100 hôtes):
     </section>
 
     <section id="depannage">
-        <h2><i class="fas fa-bug"></i> SCÉNARIO DE DÉPANNAGE AVANCÉ</h2>
+        <h2><i class="fas fa-bug"></i> SCÉNARIO DE DÉPANNAGE</h2>
         
         <div class="red-border">
             <p class="critical"><i class="fas fa-exclamation-triangle"></i> <strong>Symptôme Complexe :</strong> Les utilisateurs du VLAN 10 (172.17.10.0/24) peuvent pinger leur passerelle mais ne peuvent PAS atteindre les serveurs dans le VLAN 20 (172.17.20.0/24), ni Internet.</p>
@@ -969,7 +969,7 @@ AVEC VLANs (ex: 10 VLANs de 100 hôtes):
     </section>
 
     <section class="micro-kit" id="microkit">
-        <h2><i class="fas fa-file-pdf"></i> MICRO-KIT ESSENTIEL (SYNTHÈSE 1 PAGE A4)</h2>
+        <h2><i class="fas fa-file-pdf"></i> FICHE DE SYNTHÈSE (1 PAGE A4)</h2>
         
         <div class="kit-grid">
             <div class="kit-card">

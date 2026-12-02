@@ -685,7 +685,7 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
     <div class="nav-container">
         <div class="nav-menu">
             <a href="#analogie" class="nav-item"><i class="fas fa-brain icon"></i>Analogies</a>
-            <a href="#modele-mental" class="nav-item"><i class="fas fa-project-diagram icon"></i>Modèle Mental</a>
+            <a href="#modele-mental" class="nav-item"><i class="fas fa-project-diagram icon"></i>Vue d'ensemble</a>
             <a href="#noyau-dur" class="nav-item"><i class="fas fa-gem icon"></i>Noyau Dur</a>
             <a href="#securite" class="nav-item"><i class="fas fa-shield-alt icon"></i>Sécurité</a>
             <a href="#examen" class="nav-item"><i class="fas fa-graduation-cap icon"></i>Examen CCNA</a>
@@ -698,7 +698,7 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
     
     <main>
         <section id="analogie" class="section-analogy">
-            <h2><i class="fas fa-map-signs icon color-purple"></i>📍 ANALOGIE SYSTÉMIQUE</h2>
+            <h2><i class="fas fa-map-signs icon color-purple"></i>ANALOGIE</h2>
             <p><strong>Thème_central:</strong> "La traçabilité complète du colis réseau"</p>
             <p><strong>Métaphore:</strong> "Un réseau est un système logistique où chaque routeur est un centre de tri qui doit avoir une fiche de routage précise pour chaque destination. Une route statique est comme une instruction manuscrite permanente, une route par défaut est comme 'envoyer toutes les expéditions inconnues vers le hub central'."</p>
             
@@ -718,14 +718,14 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
         </section>
         
         <section id="modele-mental" class="section-mental-model">
-            <h2><i class="fas fa-mind-share icon color-green"></i>🧠 MODÈLE MENTAL</h2>
+            <h2><i class="fas fa-mind-share icon color-green"></i>VUE D'ENSEMBLE</h2>
             <div class="mermaid-diagram">
                 <div id="mermaid-diagram-1"></div>
             </div>
         </section>
         
         <section id="noyau-dur" class="section-core">
-            <h2><i class="fas fa-bolt icon color-red"></i>⚡ NOYAU DUR (Les lois Immuables)</h2>
+            <h2><i class="fas fa-bolt icon color-red"></i>RÈGLES FONDAMENTALES</h2>
             
             <div class="law-item">
                 <h4><span class="badge badge-red">!</span> Loi #1 : Une route statique nécessite UN chemin de sortie valide ET UNE résolution récursive réussie.</h4>
@@ -754,9 +754,9 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
         </section>
         
         <section id="securite" class="section-security">
-            <h2><i class="fas fa-lock icon color-orange"></i>## 🔐 PROFONDEUR SÉCURITÉ & MÉTIER</h2>
+            <h2><i class="fas fa-lock icon color-orange"></i>##  SÉCURITÉ ET PRATIQUE MÉTIER</h2>
             
-            <h3><i class="fas fa-exclamation-triangle icon color-red"></i># 🚨 RISQUE PRINCIPAL</h3>
+            <h3><i class="fas fa-exclamation-triangle icon color-red"></i>#  RISQUE PRINCIPAL</h3>
             <p><strong>Risque Principal :</strong> Configuration de routes statiques incorrectes créant des trous noirs (black holes) ou des boucles de routage.</p>
             
             <div class="toggle-section" onclick="toggleSection('attaque-details')">
@@ -788,7 +788,7 @@ ip route 192.168.1.0 255.255.255.0 10.1.1.2 name "Route vers serveurs RH"</code>
         </section>
         
         <section id="examen" class="section-exam">
-            <h2><i class="fas fa-book-reader icon color-blue"></i>📚 PROFONDEUR EXAMEN CCNA</h2>
+            <h2><i class="fas fa-book-reader icon color-blue"></i>POINTS D'EXAMEN CCNA</h2>
             
             <div class="interactive-quiz">
                 <div class="quiz-question">
@@ -829,7 +829,7 @@ ip route 192.168.1.0 255.255.255.0 10.1.1.2 name "Route vers serveurs RH"</code>
         </section>
         
         <section id="lab" class="section-lab">
-            <h2><i class="fas fa-cogs icon color-gray"></i>⚙️ LAB COMPLET : DE LA CONFIG À L'AUTOMATISATION</h2>
+            <h2><i class="fas fa-cogs icon color-gray"></i>LAB : DE LA CONFIGURATION À L'AUTOMATISATION</h2>
             
             <div class="toggle-section" onclick="toggleSection('niveau1')">
                 <h3><i class="fas fa-caret-right toggle-icon icon"></i>### Niveau 1 (CCNA) : Configuration Fondamentale</h3>
@@ -906,7 +906,7 @@ with ConnectHandler(**device) as net_connect:
         </section>
         
         <section id="depannage" class="section-troubleshooting">
-            <h2><i class="fas fa-exclamation-circle icon color-red"></i>🚨 SCÉNARIO DE DÉPANNAGE AVANCÉ</h2>
+            <h2><i class="fas fa-exclamation-circle icon color-red"></i>SCÉNARIO DE DÉPANNAGE</h2>
             
             <p><strong>Symptôme Complexe :</strong> Les utilisateurs du réseau 172.16.10.0/24 ne peuvent pas joindre le serveur 192.168.100.5, mais peuvent accéder à d'autres destinations sur Internet. Le ping depuis le routeur frontalier (R1) vers 192.168.100.5 fonctionne.</p>
             
@@ -961,7 +961,7 @@ R1(config)# ip route 192.168.100.0 255.255.255.0 10.0.0.2</code></pre>
         </section>
         
         <section id="quiz" class="section-validation">
-            <h2><i class="fas fa-question-circle icon color-green"></i>❓ VALIDATION PAR EXERCICE MENTAL</h2>
+            <h2><i class="fas fa-question-circle icon color-green"></i>EXERCICES D'AUTO-ÉVALUATION</h2>
             
             <div class="interactive-quiz">
                 <div class="quiz-question">
@@ -1031,13 +1031,13 @@ R1(config)# ip route 192.168.100.0 255.255.255.0 10.0.0.2</code></pre>
         </section>
         
         <section id="microkit" class="section-microkit">
-            <h2><i class="fas fa-puzzle-piece icon color-blue"></i>🧩 MICRO-KIT ESSENTIEL (SYNTHÈSE 1 PAGE A4)</h2>
+            <h2><i class="fas fa-puzzle-piece icon color-blue"></i>FICHE DE SYNTHÈSE (1 PAGE A4)</h2>
             
             <div class="toggle-section" onclick="toggleSection('microkit-content')">
                 <h3><i class="fas fa-caret-right toggle-icon icon"></i>Contenu du Micro-Kit</h3>
             </div>
             <div id="microkit-content" class="toggle-content">
-                <h4>🔹 Les 5 Lois Immuables (version courte)</h4>
+                <h4>Les 5 Lois Immuables (version courte)</h4>
                 <ol>
                     <li><strong>Statique = Route + Next-hop joignable</strong> (Sinon, elle est invalide).</li>
                     <li><strong>La table se lit du plus spécifique au plus général</strong> (Longest Prefix Match).</li>
@@ -1046,12 +1046,12 @@ R1(config)# ip route 192.168.100.0 255.255.255.0 10.0.0.2</code></pre>
                     <li><strong>IPv6 = mêmes règles, autres commandes</strong> (<code>ipv6 route</code>, <code>show ipv6 route</code>).</li>
                 </ol>
                 
-                <h4>🔹 Mini-modèle mental</h4>
+                <h4>Carte des concepts</h4>
                 <div class="mermaid-diagram">
                     <div id="mermaid-diagram-2"></div>
                 </div>
                 
-                <h4>🔹 Les 6 commandes CLI incontournables</h4>
+                <h4>Les 6 commandes CLI incontournables</h4>
                 <div class="command-item">
                     <code>show ip route [réseau]</code> → <strong>Vérifie l'existence et les détails d'une route.</strong>
                 </div>
@@ -1071,25 +1071,25 @@ R1(config)# ip route 192.168.100.0 255.255.255.0 10.0.0.2</code></pre>
                     <code>show ip interface brief</code> → <strong>État "Up/Up" des interfaces.</strong>
                 </div>
                 
-                <h4>🔹 Les 3 pièges CCNA les plus fréquents</h4>
+                <h4>Les 3 pièges CCNA les plus fréquents</h4>
                 <ol>
                     <li><strong>Confondre <code>ip route ... [interface]</code> et <code>ip route ... [next-hop]</code></strong> sur Ethernet.</li>
                     <li><strong>Oublier que la route statique a besoin d'une route vers son next-hop</strong> (récursivité).</li>
                     <li><strong>Penser qu'une route par défaut est prioritaire</strong> (elle a la priorité la PLUS FAIBLE en termes de LPM).</li>
                 </ol>
                 
-                <h4>🔹 Un scénario de dépannage résumé en 3 étapes</h4>
+                <h4>Un scénario de dépannage résumé en 3 étapes</h4>
                 <ol>
                     <li><strong>De la source, <code>ping</code> la destination.</strong> Si ça échoue...</li>
                     <li><strong>Sur le routeur local, <code>show ip route [destination]</code>.</strong> Si manquant ou incorrect...</li>
                     <li><strong><code>traceroute</code> pour voir où ça bloque, puis vérifiez la route/interface à ce saut.</strong></li>
                 </ol>
                 
-                <h4>🔹 1 risque sécurité + la mitigation la plus cruciale</h4>
+                <h4>1 risque sécurité + la mitigation la plus cruciale</h4>
                 <p><strong>Risque :</strong> Injection d'une route statique malveillante détournant le trafic.</p>
                 <p><strong>Mitigation :</strong> Utiliser l'authentification AAA et des listes de contrôle d'accès (ACL) pour restreindre l'accès en mode configuration (<code>enable secret</code>, <code>aaa authentication</code>).</p>
                 
-                <h4>🔹 1 équation mentale</h4>
+                <h4>1 Équation clé</h4>
                 <div class="section-core" style="padding: var(--spacing-sm);">
                     <p class="color-red" style="text-align: center; font-size: 1.2rem; font-weight: bold;">
                         <strong>Routage = (Destination & Masque) → (Next-hop & Interface)</strong>
@@ -1102,13 +1102,13 @@ R1(config)# ip route 192.168.100.0 255.255.255.0 10.0.0.2</code></pre>
         </section>
         
         <section class="section-connections">
-            <h2><i class="fas fa-link icon color-purple"></i>🔗 CONNECTIONS SYSTÉMIQUES</h2>
+            <h2><i class="fas fa-link icon color-purple"></i>LIENS ENTRE LES NOTIONS</h2>
             
             <p><strong>← Module Précédent (Configuration des routes statiques) :</strong> Ce module de dépannage suppose que vous savez configurer une route statique. Il se concentre sur le diagnostic lorsque cette configuration ne produit pas le résultat attendu, souvent à cause de problèmes de connectivité sous-jacents ou d'erreurs de conception.</p>
             
             <p><strong>→ Module Suivant (Routing Dynamique - OSPF/EIGRP) :</strong> La maîtrise du dépannage des routes statiques est le pré-requis ABSOLU pour aborder le routage dynamique. Pourquoi ? Parce que les protocoles dynamiques automatisent la découverte et la maintenance des routes, mais les <strong>principes fondamentaux de la consultation de la table de routage, de la récursivité et du Longest Prefix Match restent identiques</strong>. Si vous ne savez pas dépanner une route statique manuelle, vous serez perdu face aux routes dynamiques apprises automatiquement.</p>
             
-            <h4>🔄 Écosystème Réel :</h4>
+            <h4>Écosystème Réel :</h4>
             <ul>
                 <li><strong>Avec le Firewall :</strong> Les routes statiques dirigent souvent le trafic vers un firewall (next-hop). Une erreur de route peut contourner complètement les politiques de sécurité.</li>
                 <li><strong>Avec le Contrôleur SD-WAN :</strong> Dans un SD-WAN, les routes statiques peuvent être utilisées pour forcer le trafic à emprunter un tunnel spécifique vers le cloud.</li>

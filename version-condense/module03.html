@@ -394,7 +394,7 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
 <div class="page">
   <section class="hero">
     <p class="eyebrow">Module Académique</p>
-    <h1>📘 Module Académique : Systèmes de Réseau à Commutation Virtuelle (VLAN)</h1>
+    <h1>Module Académique : Systèmes de Réseau à Commutation Virtuelle (VLAN)</h1>
     <p class="hero-copy">Reconstruction académique ultra-approfondie orientée maîtrise — Formation d'un administrateur réseau d'exception (Niveau Élite)</p>
     <div class="hero-grid">
       <div class="hero-card"><strong>Analogie</strong><span>Modèle systémique et vision d'ensemble</span></div>
@@ -418,12 +418,12 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
         <nav class="nav">
           <ul class="nav-menu" id="main-menu">
 
-                <li><a href="#analogie" class="active">Analogie Maître</a></li>
-                <li><a href="#modele-mental">Modèle Mental</a></li>
+                <li><a href="#analogie" class="active">Analogie</a></li>
+                <li><a href="#modele-mental">Vue d'ensemble</a></li>
                 <li><a href="#architecture">Architecture</a></li>
                 <li><a href="#mecanismes">Mécanismes</a></li>
                 <li><a href="#protocoles">Protocoles & Services</a></li>
-                <li><a href="#illusions">Illusions Conceptuelles</a></li>
+                <li><a href="#illusions">Idées reçues</a></li>
                 <li><a href="#raisonnement">Raisonnement</a></li>
                 <li><a href="#synthese">Synthèse</a></li>
                 <li><a href="#extension">Extension</a></li>
@@ -433,21 +433,21 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
           <div style="height:12px;"></div>
           <ul class="sidebar-nav">
 
-                <li><a href="#analogie" class="active-section">🧠 Analogie Systémique Maître</a></li>
-                <li><a href="#modele-mental">🧩 Modèle Mental Global</a></li>
-                <li><a href="#architecture">1️⃣ Architecture Conceptuelle Fondamentale</a></li>
-                <li><a href="#mecanismes">2️⃣ Mécanismes Internes Détaillés</a>
+                <li><a href="#analogie" class="active-section">Analogie de départ</a></li>
+                <li><a href="#modele-mental">Vue d'ensemble</a></li>
+                <li><a href="#architecture">1. Architecture</a></li>
+                <li><a href="#mecanismes">2. Fonctionnement interne</a>
                     <ul style="margin-left: 1rem; margin-top: 0.5rem; font-size: 0.9rem;">
                         <li><a href="#mecanisme-access">Port d'Accès</a></li>
                         <li><a href="#mecanisme-trunk">Port de Trunk (802.1Q)</a></li>
                     </ul>
                 </li>
-                <li><a href="#protocoles">3️⃣ Protocoles, Couches et Services</a></li>
-                <li><a href="#illusions">4️⃣ Erreurs Conceptuelles Majeures</a></li>
-                <li><a href="#raisonnement">5️⃣ Raisonnement d'Administrateur Réseau Expert</a></li>
-                <li><a href="#synthese">6️⃣ Synthèse Mémorisable Long Terme</a></li>
-                <li><a href="#extension">7️⃣ Extension Au-Delà de NetAcad (500%+)</a></li>
-                <li><a href="#objectifs">🎯 Objectifs Cognitifs Finaux</a></li>
+                <li><a href="#protocoles">3. Protocoles, Couches et Services</a></li>
+                <li><a href="#illusions">4. Erreurs Conceptuelles Majeures</a></li>
+                <li><a href="#raisonnement">5. Démarche de l'administrateur réseau</a></li>
+                <li><a href="#synthese">6. Synthèse à retenir</a></li>
+                <li><a href="#extension">7. Pour aller plus loin</a></li>
+                <li><a href="#objectifs">Objectifs du module</a></li>
             
           </ul>
         </nav>
@@ -464,7 +464,7 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
             <section id="analogie" class="module-section">
                 <div class="section-header">
                     <span class="section-tag">Analogie Centrale</span>
-                    <h2>🧠 Analogie Systémique Maître</h2>
+                    <h2>Analogie de départ</h2>
                 </div>
                 <p>Imaginez un immeuble de bureaux moderne. Physiquement, il s'agit d'un seul grand bâtiment. Cependant, il est divisé en étages (VLAN), chacun appartenant à une société ou un service différent (service financier, R&D, marketing). Les ascenseurs et les escaliers représentent les liaisons de trunk, transportant des employés (trames de données) de tous les étages. Le hall d'entrée au rez-de-chaussée est le *VLAN natif* – un espace commun où les visiteurs (trames non étiquetées) peuvent arriver avant d'être dirigés vers l'étage approprié. Les règles de sécurité (politiques du commutateur) empêchent les employés du 3ème étage d'accéder librement aux bureaux du 10ème étage, même s'ils partagent le même ascenseur.</p>
                 <div class="analogy-box">
@@ -486,7 +486,7 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
             <section id="modele-mental" class="module-section">
                 <div class="section-header">
                     <span class="section-tag">Schéma Directeur</span>
-                    <h2>🧩 Modèle Mental Global du Système</h2>
+                    <h2>Vue d'ensemble</h2>
                 </div>
                 <p>Le réseau local moderne est un système vivant de segmentation logique. Le commutateur est l'organe central, mais son intelligence réside dans sa capacité à créer des univers logiques parallèles (VLAN) sur une même infrastructure physique. Chaque univers possède ses propres règles de diffusion, sa table d'adressage et ses politiques de sécurité. La santé du système dépend de la cohérence de la cartographie de ces univers entre les commutateurs (trunking), de l'isolement strict entre eux et de la gestion sécurisée de leur point d'administration.</p>
                 <div class="mermaid-diagram">
@@ -524,7 +524,7 @@ graph TD
             <section id="architecture" class="module-section">
                 <div class="section-header">
                     <span class="section-tag">Fondamentaux</span>
-                    <h2>1️⃣ Architecture Conceptuelle Fondamentale</h2>
+                    <h2>1. Architecture</h2>
                 </div>
                 <p>Les VLAN opèrent au <strong>niveau de la couche 2 (Liaison de données)</strong> du modèle OSI et correspondent à la couche <strong>Accès Réseau</strong> du modèle TCP/IP. Ils sont une fonctionnalité des <strong>commutateurs (switches)</strong>, pas des routeurs (bien que les routeurs soient essentiels pour l'interconnexion des VLAN). Leur rôle est de <strong>substituer la segmentation logique à la segmentation physique</strong>, créant des <strong>domaines de broadcast distincts</strong> au sein d'un même domaine de collision (qui est, sur un switch moderne, réduit à chaque port).</p>
                 <h4>Frontières et relations :</h4>
@@ -539,7 +539,7 @@ graph TD
             <section id="mecanismes" class="module-section">
                 <div class="section-header">
                     <span class="section-tag">Fonctionnement Causal</span>
-                    <h2>2️⃣ Mécanismes Internes Détaillés</h2>
+                    <h2>2. Fonctionnement interne</h2>
                 </div>
 
                 <h3 id="mecanisme-access">Fonctionnement d'un Port d'Accès (Access Port) :</h3>
@@ -604,7 +604,7 @@ graph TD
             <section id="protocoles" class="module-section">
                 <div class="section-header">
                     <span class="section-tag">Éléments du Système</span>
-                    <h2>3️⃣ Protocoles, Couches et Services (Exhaustif)</h2>
+                    <h2>3. Protocoles, couches et services</h2>
                 </div>
                 <ul>
                     <li><span class="concept-key">802.1Q (IEEE Standard)</span>
@@ -675,7 +675,7 @@ graph TD
             <section id="illusions" class="module-section">
                 <div class="section-header">
                     <span class="section-tag">Pièges à Éviter</span>
-                    <h2>4️⃣ Erreurs Conceptuelles Majeures (Issues des Réponses Fausses)</h2>
+                    <h2>4. Erreurs fréquentes</h2>
                 </div>
 
                 <div class="illusion-box">
@@ -715,7 +715,7 @@ graph TD
             <section id="raisonnement" class="module-section">
                 <div class="section-header">
                     <span class="section-tag">Méthode Expert</span>
-                    <h2>5️⃣ Raisonnement d'Administrateur Réseau Expert</h2>
+                    <h2>5. Démarche de l'administrateur réseau</h2>
                 </div>
                 <p>Un expert pense en termes de <strong>logique, pas de physique</strong>. Voici sa démarche :</p>
                 <ol>
@@ -738,7 +738,7 @@ graph TD
             <section id="synthese" class="module-section">
                 <div class="section-header">
                     <span class="section-tag">À Retenir Absolument</span>
-                    <h2>6️⃣ Synthèse Mémorisable Long Terme</h2>
+                    <h2>6. Synthèse à retenir</h2>
                 </div>
 
                 <h3>Lois Conceptuelles :</h3>
@@ -749,7 +749,7 @@ graph TD
                     <p><strong>4. Dogme de Sécurité</strong> : "VLAN 1 est un territoire hostile. Le VLAN natif est une passerelle non gardée. Isole-les et surveille-les."</p>
                 </div>
 
-                <h3>Équations Mentales :</h3>
+                <h3>Équations clés :</h3>
                 <div class="equation-box">
                     <p><strong>Connectivité Inter-VLAN = Routage (Couche 3)</strong></p>
                     <p><strong>Bonne Pratique = VLAN dédié (Gestion) ≠ VLAN Natif ≠ VLAN 1</strong></p>
@@ -767,7 +767,7 @@ graph TD
             <section id="extension" class="module-section">
                 <div class="section-header">
                     <span class="section-tag">Perspectives</span>
-                    <h2>7️⃣ Extension Au-Delà de NetAcad (500%+)</h2>
+                    <h2>7. Pour aller plus loin</h2>
                 </div>
                 <ul>
                     <li><span class="concept-key">VLAN Hopping</span> : Attaque où un attaquant exploite une double étiquetage 802.1Q ou une mauvaise configuration du VLAN natif pour accéder à un VLAN non autorisé. Contre-mesures : Placer les ports non fiables en mode accès, utiliser un VLAN natif dédié et non utilisé, désactiver DTP (`switchport nonegotiate`).</li>
@@ -783,7 +783,7 @@ graph TD
             <section id="objectifs" class="module-section">
                 <div class="section-header">
                     <span class="section-tag">Finalité</span>
-                    <h2>🎯 Objectifs Cognitifs Finaux – Administrateur Réseau Élite</h2>
+                    <h2>Objectifs du module</h2>
                 </div>
                 <div class="cognitive-objectives">
                     <p>À la fin de ce module, vous ne voyez plus des commutateurs et des câbles, mais un <span class="concept-key">système de domaines logiques</span>. Vous concevez des segments réseau basés sur des exigences fonctionnelles et de sécurité, pas sur des contraintes physiques. Vous savez que la puissance des VLAN réside dans leur capacité à créer et à maintenir ces frontières logiques de manière fiable et sécurisée à travers toute l'infrastructure.</p>

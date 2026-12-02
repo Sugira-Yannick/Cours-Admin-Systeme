@@ -624,13 +624,13 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
 
     <!-- Indicateur de progression (navigation minimale) -->
     <div class="progress-indicator">
-        <a href="#analogy">📍</a>
-        <a href="#core">⚡</a>
-        <a href="#security">🔐</a>
-        <a href="#exam">📚</a>
-        <a href="#lab">⚙️</a>
-        <a href="#troubleshooting">🚨</a>
-        <a href="#microkit">🧩</a>
+        <a href="#analogy"></a>
+        <a href="#core"></a>
+        <a href="#security"></a>
+        <a href="#exam"></a>
+        <a href="#lab"></a>
+        <a href="#troubleshooting"></a>
+        <a href="#microkit"></a>
     </div>
     
     <!-- En-tête -->
@@ -643,7 +643,7 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
     <span id="analogy" class="section-anchor"></span>
     <div class="section-header">
         <i class="fas fa-brain"></i>
-        <h2>📍 Analogie Systémique : L'Immeuble de Bureau Sécurisé</h2>
+        <h2>Analogie : L'Immeuble de Bureau Sécurisé</h2>
     </div>
     
     <div class="card">
@@ -655,23 +655,23 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
         <h3>Éléments Clés :</h3>
         <div class="micro-kit-grid">
             <div class="micro-item">
-                <h4><span class="emoji-badge badge-blue">🔵</span> Port inutilisé (shutdown)</h4>
+                <h4><span class="emoji-badge badge-blue"></span> Port inutilisé (shutdown)</h4>
                 <p>Porte blindée scellée. Aucun accès possible.</p>
             </div>
             <div class="micro-item">
-                <h4><span class="emoji-badge badge-green">✅</span> Port Security</h4>
+                <h4><span class="emoji-badge badge-green"></span> Port Security</h4>
                 <p>Serrure à badge. Seules les adresses MAC (badges) enregistrées ouvrent la porte. Trop de tentatives incorrectes verrouillent la porte (err-disabled).</p>
             </div>
             <div class="micro-item">
-                <h4><span class="emoji-badge badge-purple">🧠</span> DHCP Snooping</h4>
+                <h4><span class="emoji-badge badge-purple"></span> DHCP Snooping</h4>
                 <p>Concierge vérifié. Seul le serveur DHCP officiel (concierge de confiance) peut attribuer des bureaux (adresses IP). Les concierges imposteurs sont bloqués.</p>
             </div>
             <div class="micro-item">
-                <h4><span class="emoji-badge badge-orange">⚠️</span> DAI (Dynamic ARP Inspection)</h4>
+                <h4><span class="emoji-badge badge-orange"></span> DAI (Dynamic ARP Inspection)</h4>
                 <p>Vérification d'identité croisée. Empêche un visiteur de se faire passer pour le propriétaire d'un bureau en falsifiant sa carte d'identité (paquet ARP).</p>
             </div>
             <div class="micro-item">
-                <h4><span class="emoji-badge badge-red">🔴</span> BPDU Guard & PortFast</h4>
+                <h4><span class="emoji-badge badge-red"></span> BPDU Guard & PortFast</h4>
                 <p>Porte de service. Ouverture rapide pour les employés (hôtes finaux), mais verrouillage immédiat si quelqu'un tente d'amener un autre immeuble (commutateur) par cette porte (BPDU).</p>
             </div>
         </div>
@@ -681,7 +681,7 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
         </div>
         
         <!-- Diagramme Mermaid intégré -->
-        <h3>Modèle Mental : Flowchart de Sécurité</h3>
+        <h3>Vue d'ensemble : Flowchart de Sécurité</h3>
         <div class="mermaid-container">
             <div class="mermaid">
 flowchart TD
@@ -725,7 +725,7 @@ flowchart TD
     <span id="core" class="section-anchor"></span>
     <div class="section-header">
         <i class="fas fa-gem"></i>
-        <h2>⚡ Noyau Dur : Les 5 Lois Immuables</h2>
+        <h2>Noyau Dur : Les 5 Lois Immuables</h2>
     </div>
     
     <div class="card">
@@ -791,7 +791,7 @@ interface FastEthernet0/3
     <span id="security" class="section-anchor"></span>
     <div class="section-header">
         <i class="fas fa-user-shield"></i>
-        <h2>🔐 Profondeur Sécurité & Métier</h2>
+        <h2>Sécurité et pratique métier</h2>
     </div>
     
     <div class="card">
@@ -800,7 +800,7 @@ interface FastEthernet0/3
         </div>
         
         <div class="priority-critical">
-            <h3>🚨 RISQUE PRINCIPAL</h3>
+            <h3>RISQUE PRINCIPAL</h3>
             <p><strong>Risque Principal :</strong> Compromission de la couche 2 permettant une exfiltration de données ou un déni de service (DoS) étendu.</p>
             <p>→ <strong>Attaque Type :</strong> VLAN Hopping via double étiquetage 802.1Q ou usurpation DTP.</p>
             <p>→ <strong>Détection :</strong> <code>show interfaces trunk</code> (vérifier ports trunk non désirés) et logs : <code>%DTP-5-NONTRUNKPORTON</code> ou <code>%SPANTREE-2-RECV_PVID_ERR</code>.</p>
@@ -862,7 +862,7 @@ interface gi0/48
     <span id="exam" class="section-anchor"></span>
     <div class="section-header">
         <i class="fas fa-graduation-cap"></i>
-        <h2>📚 Profondeur Examen CCNA</h2>
+        <h2>Points d'examen CCNA</h2>
     </div>
     
     <div class="card">
@@ -952,7 +952,7 @@ interface gi0/48
     <span id="lab" class="section-anchor"></span>
     <div class="section-header">
         <i class="fas fa-flask"></i>
-        <h2>⚙️ Lab Complet : De la Configuration à l'Automatisation</h2>
+        <h2>Lab Complet : De la Configuration à l'Automatisation</h2>
     </div>
     
     <div class="card">
@@ -1068,7 +1068,7 @@ Switch(config)#
     <span id="troubleshooting" class="section-anchor"></span>
     <div class="section-header">
         <i class="fas fa-search"></i>
-        <h2>🚨 Scénario de Dépannage Avancé</h2>
+        <h2>Scénario de dépannage</h2>
     </div>
     
     <div class="card">
@@ -1161,13 +1161,13 @@ S1(config-if)# description Port-User-Reset</pre>
     <span id="microkit" class="section-anchor"></span>
     <div class="section-header">
         <i class="fas fa-compress-alt"></i>
-        <h2>🧩 Micro-Kit Essentiel - Synthèse 1 Page A4</h2>
+        <h2>Fiche de synthèse - Synthèse 1 Page A4</h2>
     </div>
     
     <div class="micro-kit">
         <div class="micro-kit-grid">
             <div class="micro-item">
-                <h4><span class="emoji-badge badge-red">🔴</span> 5 Lois Immuables (version courte)</h4>
+                <h4><span class="emoji-badge badge-red"></span> 5 Lois Immuables (version courte)</h4>
                 <ol style="padding-left: 20px; margin-top: 10px;">
                     <li><strong>Pas de port "par défaut".</strong></li>
                     <li><strong>Sécurité couche 2 d'abord.</strong></li>
@@ -1178,7 +1178,7 @@ S1(config-if)# description Port-User-Reset</pre>
             </div>
             
             <div class="micro-item">
-                <h4><span class="emoji-badge badge-blue">🔵</span> 6 Commandes CLI Incontournables</h4>
+                <h4><span class="emoji-badge badge-blue"></span> 6 Commandes CLI Incontournables</h4>
                 <pre style="background:#0d0d1e; padding: 10px; font-size: 0.85rem; margin-top: 10px;">
 show port-security interface gi0/1
 show ip dhcp snooping binding
@@ -1189,7 +1189,7 @@ show run interface gi0/1 | sec port-security</pre>
             </div>
             
             <div class="micro-item">
-                <h4><span class="emoji-badge badge-orange">⚠️</span> 3 Pièges CCNA Fréquents</h4>
+                <h4><span class="emoji-badge badge-orange"></span> 3 Pièges CCNA Fréquents</h4>
                 <ul style="padding-left: 20px; margin-top: 10px;">
                     <li>Port Security refuse <code>dynamic auto</code></li>
                     <li><code>mac-address sticky</code> sauvegarde dans running-config</li>
@@ -1198,7 +1198,7 @@ show run interface gi0/1 | sec port-security</pre>
             </div>
             
             <div class="micro-item">
-                <h4><span class="emoji-badge badge-green">✅</span> Dépannage en 3 Étapes</h4>
+                <h4><span class="emoji-badge badge-green"></span> Dépannage en 3 Étapes</h4>
                 <ol style="padding-left: 20px; margin-top: 10px;">
                     <li><strong>Identifier :</strong> <code>show interfaces status err-disabled</code></li>
                     <li><strong>Diagnostiquer :</strong> <code>show logging | sec ERR_DISABLE</code></li>
@@ -1208,7 +1208,7 @@ show run interface gi0/1 | sec port-security</pre>
         </div>
         
         <!-- Mini-modèle mental simplifié -->
-        <h4 style="margin-top: 30px; margin-bottom: 15px;">🧠 Mini-Modèle Mental Simplifié</h4>
+        <h4 style="margin-top: 30px; margin-bottom: 15px;">Carte des concepts Simplifié</h4>
         <div class="mermaid-container" style="background-color:#0d0d1e;">
             <div class="mermaid">
 flowchart LR
@@ -1223,14 +1223,14 @@ flowchart LR
         
         <!-- Risque sécurité + mitigation -->
         <div class="priority-critical" style="margin-top: 25px;">
-            <h4>🔐 1 Risque Sécurité + Mitigation Cruciale</h4>
+            <h4>1 Risque Sécurité + Mitigation Cruciale</h4>
             <p><strong>Risque :</strong> Usurpation ARP -> Interception du trafic (Man-in-the-Middle).</p>
             <p><strong>Mitigation :</strong> <code>ip arp inspection vlan [id]</code> <strong>ET</strong> <code>ip dhcp snooping</code> préalable. Sans DHCP Snooping, DAI est inefficace.</p>
         </div>
         
         <!-- Équation mentale -->
         <div class="priority-purple" style="margin-top: 25px; text-align: center; padding: 20px; background-color:rgba(111, 66, 193, 0.05); border-radius: 8px;">
-            <h4>🧮 Équation Mentale</h4>
+            <h4>Équation clé</h4>
             <p style="font-size: 1.5rem; font-weight: bold; color:var(--priority-purple);">
                 Sécurité Port = (Mode Accès) + (MAC Max + Sticky) + (Violation Shutdown)
             </p>
@@ -1291,7 +1291,7 @@ flowchart LR
                     
                     if (command.toLowerCase() === 'analyze') {
                         coreFeedback.innerHTML = `
-                            <h4>🔍 Analyse de la Configuration</h4>
+                            <h4>Analyse de la Configuration</h4>
                             <p><span class="emoji-badge badge-green">✅</span> <strong>Fa0/1 :</strong> Configuré correctement en mode access.</p>
                             <p><span class="emoji-badge badge-orange">⚠️</span> <strong>Fa0/2 :</strong> <code>dynamic auto</code> - Violation de la <strong>Loi #1</strong>. Ce port ne peut pas activer Port Security.</p>
                             <p><span class="emoji-badge badge-red">🔴</span> <strong>Fa0/3 :</strong> Pas de configuration de mode - Port totalement non sécurisé.</p>

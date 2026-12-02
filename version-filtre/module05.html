@@ -119,8 +119,8 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
     <!-- Navigation Menu -->
     <nav class="nav-container">
         <ul class="nav-list">
-            <li class="nav-item"><a href="#analogie"><i class="fas fa-brain"></i> Analogie Systémique</a></li>
-            <li class="nav-item"><a href="#modele-mental"><i class="fas fa-sitemap"></i> Modèle Mental</a></li>
+            <li class="nav-item"><a href="#analogie"><i class="fas fa-brain"></i> Analogie</a></li>
+            <li class="nav-item"><a href="#modele-mental"><i class="fas fa-sitemap"></i> Vue d'ensemble</a></li>
             <li class="nav-item"><a href="#noyau-dur"><i class="fas fa-gavel"></i> Noyau Dur</a></li>
             <li class="nav-item"><a href="#securite"><i class="fas fa-shield-alt"></i> Sécurité</a></li>
             <li class="nav-item"><a href="#examen"><i class="fas fa-graduation-cap"></i> Examen CCNA</a></li>
@@ -246,7 +246,7 @@ flowchart TD
                 </div>
                 
                 <div id="securite-content" class="collapsible-content">
-                    <h3>🚨 RISQUE PRINCIPAL</h3>
+                    <h3>RISQUE PRINCIPAL</h3>
                     
                     <p><strong>Risque Principal :</strong> Usurpation de Pont Racine & Boucles Non Détectées</p>
                     <p><strong>→ Attaque Type :</strong> Attaque par BPDU forgées. Un pirate connecte un switch (ex: Kali Linux avec yersinia) et envoie des BPDU annonçant un BID avec priorité 0, devenant le Root Bridge. Le trafic peut être redirigé vers son port d'écoute.</p>
@@ -518,7 +518,7 @@ interface GigabitEthernet0/23
                     
                     <div class="microkit-grid">
                         <div class="microkit-item">
-                            <h4><i class="fas fa-gavel"></i> 🔹 Les 5 Lois Immuables (version courte)</h4>
+                            <h4><i class="fas fa-gavel"></i> Les 5 Lois Immuables (version courte)</h4>
                             <ol>
                                 <li><strong>STP bloque</strong> pour éviter les boucles.</li>
                                 <li><strong>Le Root est élu</strong> au BID le plus bas.</li>
@@ -529,7 +529,7 @@ interface GigabitEthernet0/23
                         </div>
                         
                         <div class="microkit-item">
-                            <h4><i class="fas fa-sitemap"></i> 🔹 Un mini-modèle mental simplifié (diagramme flowchart TD)</h4>
+                            <h4><i class="fas fa-sitemap"></i> Un Carte des concepts simplifié (diagramme flowchart TD)</h4>
                             <div class="mermaid">
 flowchart TD
     S[Start: STP Goal] --> R[Élire Root Bridge<br>Lowest BID Wins]
@@ -543,7 +543,7 @@ flowchart TD
                         </div>
                         
                         <div class="microkit-item">
-                            <h4><i class="fas fa-terminal"></i> 🔹 Les 6 commandes CLI incontournables du module</h4>
+                            <h4><i class="fas fa-terminal"></i> Les 6 commandes CLI incontournables du module</h4>
                             <ol>
                                 <li><code>show spanning-tree vlan X</code></li>
                                 <li><code>show spanning-tree root</code></li>
@@ -555,7 +555,7 @@ flowchart TD
                         </div>
                         
                         <div class="microkit-item">
-                            <h4><i class="fas fa-exclamation-triangle"></i> 🔹 Les 3 pièges CCNA les plus fréquents</h4>
+                            <h4><i class="fas fa-exclamation-triangle"></i> Les 3 pièges CCNA les plus fréquents</h4>
                             <ol>
                                 <li>Priorité par défaut = 32768, mais <strong>BID = 32768 + VLAN ID</strong>.</li>
                                 <li><strong>PortFast sans BPDU Guard</strong> est dangereux.</li>
@@ -564,7 +564,7 @@ flowchart TD
                         </div>
                         
                         <div class="microkit-item">
-                            <h4><i class="fas fa-wrench"></i> 🔹 Un scénario de dépannage résumé en 3 étapes</h4>
+                            <h4><i class="fas fa-wrench"></i> Un scénario de dépannage résumé en 3 étapes</h4>
                             <ol>
                                 <li><strong>Symptôme :</strong> CPU élevé, broadcast storm. <strong>Action :</strong> <code>show interface | i broadcast</code> → trouver le port.</li>
                                 <li><strong>Diagnostic :</strong> Boucle L2. <strong>Action :</strong> <code>shutdown</code> le port fautif.</li>
@@ -573,7 +573,7 @@ flowchart TD
                         </div>
                         
                         <div class="microkit-item">
-                            <h4><i class="fas fa-project-diagram"></i> 🔹 Un mini-schéma Un diagramme flowchart TD ultra-intuitif</h4>
+                            <h4><i class="fas fa-project-diagram"></i> Un mini-schéma Un diagramme flowchart TD ultra-intuitif</h4>
                             <div class="mermaid">
 flowchart TD
     A[Topologie avec<br>redondance L2] --> B{STP Activé?}
@@ -586,13 +586,13 @@ flowchart TD
                         </div>
                         
                         <div class="microkit-item">
-                            <h4><i class="fas fa-shield-alt"></i> 🔹 1 risque sécurité + la mitigation la plus cruciale</h4>
+                            <h4><i class="fas fa-shield-alt"></i> 1 risque sécurité + la mitigation la plus cruciale</h4>
                             <p><strong>Risque :</strong> Usurpation de Root Bridge via BPDU forgées.</p>
                             <p><strong>Mitigation :</strong> <code>spanning-tree bpduguard enable</code> sur <strong>TOUS</strong> les ports d'accès (<code>switchport mode access</code>).</p>
                         </div>
                         
                         <div class="microkit-item">
-                            <h4><i class="fas fa-calculator"></i> 🔹 1 équation mentale (ex: "STP = Priorité + MAC → Root")</h4>
+                            <h4><i class="fas fa-calculator"></i> 1 Équation clé (ex: "STP = Priorité + MAC → Root")</h4>
                             <p style="background-color:#0d0d1e; padding: 10px; border-radius: 5px; font-family: monospace; border:1px solid rgba(74,242,200,.18);">
                                 <strong>STP Decision =</strong><br>
                                 Lowest [Root BID] →<br>

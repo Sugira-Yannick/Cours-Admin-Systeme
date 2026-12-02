@@ -394,7 +394,7 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
 <div class="page">
   <section class="hero">
     <p class="eyebrow">Module Académique</p>
-    <h1>📘 Module 16 : La Mécanique Déterministe du Routage - Fondements, Sémantique et Dépannage des Routes Statiques</h1>
+    <h1>Module 16 : La Mécanique Déterministe du Routage - Fondements, Sémantique et Dépannage des Routes Statiques</h1>
     <p class="hero-copy">Reconstruction académique ultra-approfondie orientée maîtrise — Formation d'un architecte réseau d'exception (Niveau Élite)</p>
     <div class="hero-grid">
       <div class="hero-card"><strong>Analogie</strong><span>Modèle systémique et vision d'ensemble</span></div>
@@ -418,12 +418,12 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
         <nav class="nav">
           <ul class="nav-menu" id="main-menu">
 
-                <li><a href="#analogie" class="active">Analogie Maître</a></li>
-                <li><a href="#modele-mental">Modèle Mental</a></li>
+                <li><a href="#analogie" class="active">Analogie</a></li>
+                <li><a href="#modele-mental">Vue d'ensemble</a></li>
                 <li><a href="#architecture">Architecture</a></li>
                 <li><a href="#mecanismes">Mécanismes</a></li>
                 <li><a href="#protocoles">Protocoles & Services</a></li>
-                <li><a href="#illusions">Illusions Conceptuelles</a></li>
+                <li><a href="#illusions">Idées reçues</a></li>
                 <li><a href="#raisonnement">Raisonnement Expert</a></li>
                 <li><a href="#synthese">Synthèse</a></li>
                 <li><a href="#extension">Extension</a></li>
@@ -433,26 +433,26 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
           <div style="height:12px;"></div>
           <ul class="sidebar-nav">
 
-                <li><a href="#analogie" class="active-section">🧠 Analogie Systémique Maître</a></li>
-                <li><a href="#modele-mental">🧩 Modèle Mental Global</a></li>
-                <li><a href="#architecture">1️⃣ Architecture Conceptuelle Fondamentale</a></li>
-                <li><a href="#mecanismes">2️⃣ Mécanismes Internes Détaillés</a>
+                <li><a href="#analogie" class="active-section">Analogie de départ</a></li>
+                <li><a href="#modele-mental">Vue d'ensemble</a></li>
+                <li><a href="#architecture">1. Architecture</a></li>
+                <li><a href="#mecanismes">2. Fonctionnement interne</a>
                     <ul style="margin-left: 1rem; margin-top: 0.5rem; font-size: 0.9rem;">
                         <li><a href="#sequence-canonique">Séquence Canonique</a></li>
                         <li><a href="#cycle-de-vie">Cycle de Vie d'une Route</a></li>
                     </ul>
                 </li>
-                <li><a href="#protocoles">3️⃣ Protocoles, Couches & Services</a>
+                <li><a href="#protocoles">3. Protocoles, Couches & Services</a>
                     <ul style="margin-left: 1rem; margin-top: 0.5rem; font-size: 0.9rem;">
                         <li><a href="#types-routes">Types de Routes Statiques</a></li>
                         <li><a href="#commandes-diagnostic">Commandes de Diagnostic</a></li>
                     </ul>
                 </li>
-                <li><a href="#illusions">4️⃣ Erreurs Conceptuelles Majeures</a></li>
-                <li><a href="#raisonnement">5️⃣ Raisonnement d'Administrateur Réseau Expert</a></li>
-                <li><a href="#synthese">6️⃣ Synthèse Mémorisable Long Terme</a></li>
-                <li><a href="#extension">7️⃣ Extension Au-Delà de NetAcad (200%+)</a></li>
-                <li><a href="#objectifs">🎯 Objectifs Cognitifs Finaux</a></li>
+                <li><a href="#illusions">4. Erreurs Conceptuelles Majeures</a></li>
+                <li><a href="#raisonnement">5. Démarche de l'administrateur réseau</a></li>
+                <li><a href="#synthese">6. Synthèse à retenir</a></li>
+                <li><a href="#extension">7. Extension Au-Delà de NetAcad (200%+)</a></li>
+                <li><a href="#objectifs">Objectifs du module</a></li>
             
           </ul>
         </nav>
@@ -469,7 +469,7 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
             <section id="analogie" class="module-section">
                 <div class="section-header">
                     <span class="section-tag">Fondation Cognitive</span>
-                    <h2>🧠 Analogie Systémique Maître : Le Système de Tri Postal à Instructions Figées</h2>
+                    <h2>Analogie : Le Système de Tri Postal à Instructions Figées</h2>
                 </div>
                 <p>Imaginez un réseau de centres de tri postal interconnectés. Chaque centre (routeur) reçoit des colis (paquets) portant une adresse de ville et de rue (adresse IP). Le fonctionnement interne repose sur des <strong>fiches de routage manuscrites et immuables</strong> (routes statiques) accrochées au mur, et un processus mécanique strict.</p>
                 <div class="analogy-box">
@@ -480,7 +480,7 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
                     <p><strong>Le Cri dans l'Entrepôt (Requête ARP - Adresse MAC Broadcast)</strong> : Lorsque la fiche dit « envoyez au centre 10.0.0.2 », mais que l'opérateur ne sait pas sur quel quai de chargement ce centre se trouve (adresse MAC inconnue), il <strong>crie</strong> (broadcast) dans l'entrepôt : « Le centre 10.0.0.2, signalez-vous ! ». Cette technique (`FF:FF:FF:FF:FF:FF`) n'est utilisée <strong>que pour cette demande de localisation interne</strong>, jamais pour expédier le colis lui-même.</p>
                     <p><strong>L'Absence de Fiche et l'Impassé (Pas de Route)</strong> : Un colis pour une destination sans fiche correspondante et sans instruction « divers » (pas de route par défaut) est <strong>mis au rebut</strong> (supprimé).</p>
                 </div>
-                <h4>Mapping Cognitif :</h4>
+                <h4>Correspondances :</h4>
                 <ul>
                     <li><span class="concept-key">Changement de Bon de Transport = Ré-encapsulation L2</span> à chaque saut.</li>
                     <li><span class="concept-key">Fiche pointant vers un Convoyeur en Panne</span> = Route statique non installée car l'interface est down.</li>
@@ -493,7 +493,7 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
             <section id="modele-mental" class="module-section">
                 <div class="section-header">
                     <span class="section-tag">Schéma Directeur</span>
-                    <h2>🧩 Modèle Mental Global du Système : Automate à États Finis Déterministe</h2>
+                    <h2>Vue d'ensemble : Automate à États Finis Déterministe</h2>
                 </div>
                 <p>Le routage statique est un <strong>automate à états finis déterministe</strong> où la connectivité résulte de l'interaction entre une <strong>intention de configuration</strong> et l'<strong>état physique dynamique</strong> des interfaces. Le diagramme ci-dessous modélise la logique de décision et les points de défaillance critiques.</p>
                 <div class="mermaid-diagram">
@@ -540,7 +540,7 @@ graph TD
             <section id="architecture" class="module-section">
                 <div class="section-header">
                     <span class="section-tag">Cadre Théorique</span>
-                    <h2>1️⃣ Architecture Conceptuelle Fondamentale</h2>
+                    <h2>1. Architecture</h2>
                 </div>
                 <p>Le routage statique est un service de <strong>couche 3 (réseau)</strong> qui implémente une <strong>fonction de transfert déterministe</strong>. Contrairement aux protocoles dynamiques, il ne construit pas une *représentation apprise* de la topologie, mais applique une *représentation prescrite* par l'administrateur.</p>
                 
@@ -562,7 +562,7 @@ graph TD
             <section id="mecanismes" class="module-section">
                 <div class="section-header">
                     <span class="section-tag">Fonctionnement Granulaire</span>
-                    <h2>2️⃣ Mécanismes Internes Détaillés</h2>
+                    <h2>2. Fonctionnement interne</h2>
                 </div>
 
                 <h3 id="sequence-canonique">A. L'Algorithme de Forwarding : Une Séquence Canonique Non-Négociable</h3>
@@ -593,7 +593,7 @@ graph TD
             <section id="protocoles" class="module-section">
                 <div class="section-header">
                     <span class="section-tag">Écosystème Technologique</span>
-                    <h2>3️⃣ Protocoles, Couches et Services (Exhaustif)</h2>
+                    <h2>3. Protocoles, couches et services</h2>
                 </div>
                 
                 <h3>A. La Pile Protocolaire et Ses Points d'Interaction</h3>
@@ -628,7 +628,7 @@ graph TD
             <section id="illusions" class="module-section">
                 <div class="section-header">
                     <span class="section-tag">Pièges Cognitifs</span>
-                    <h2>4️⃣ Erreurs Conceptuelles Majeures (Issues des Réponses Fausses)</h2>
+                    <h2>4. Erreurs fréquentes</h2>
                 </div>
 
                 <div class="illusion-box">
@@ -666,10 +666,10 @@ graph TD
             <section id="raisonnement" class="module-section">
                 <div class="section-header">
                     <span class="section-tag">Méthode Expert</span>
-                    <h2>5️⃣ Raisonnement d'Administrateur Réseau Expert</h2>
+                    <h2>5. Démarche de l'administrateur réseau</h2>
                 </div>
 
-                <h3>A. La Méthodologie de Dépannage Systémique (Pour « La route est configurée mais le trafic ne passe pas »)</h3>
+                <h3>A. La Méthodologie de dépannage (Pour « La route est configurée mais le trafic ne passe pas »)</h3>
                 <ol>
                     <li><strong>Isoler la Couche (The Layer Check) :</strong> Utiliser `traceroute`. S'arrête-t-il au <strong>routeur local</strong> (premier saut) ? → Problème de <strong>couche 3 local ou couche 2 vers le next-hop</strong>.</li>
                     <li><strong>Vérifier la Décision L3 (The Route Lookup) :</strong> `show ip route <destination_exacte>`. La route (`S`) est-elle <strong>présente</strong> ? Via quel next-hop/interface ?</li>
@@ -693,17 +693,17 @@ graph TD
             <section id="synthese" class="module-section">
                 <div class="section-header">
                     <span class="section-tag">À Retenir Absolument</span>
-                    <h2>6️⃣ Synthèse Mémorisable Long Terme</h2>
+                    <h2>6. Synthèse à retenir</h2>
                 </div>
 
-                <h3>🧠 Équations Mentales (Les Lois du Système)</h3>
+                <h3>Équations clés (Les Lois du Système)</h3>
                 <div class="equation-box">
                     <p>1. <strong>Équation d'État d'une Route :</strong> `[Route_Active] = [Config_Présente] ∧ [Interface_Sortie = UP] ∧ ([Next-Hop_Routable] ∨ [Lien_Est_PointÀPoint])`</p>
                     <p>2. <strong>Équation de Transfert Réussi :</strong> `[Trame_Acceptée] → [LPM_Réussi] → [Résolution_ARP_Réussie] → [Trame_Réécrite] → [Transmission]`</p>
                     <p>3. <strong>Équation de l'Adressage :</strong> `IP_Dest (Constant) | MAC_Dest (Change à Chaque Saut) | Broadcast_MAC (Uniquement pour ARP/Découverte)`</p>
                 </div>
 
-                <h3>📜 Lois Conceptuelles</h3>
+                <h3>Lois Conceptuelles</h3>
                 <div class="law-box">
                     <p>1. <strong>Loi de la Ré-encapsulation (Loi de la Réécriture L2) :</strong> « Un routeur change l'enveloppe à chaque saut. L'adresse MAC de destination est toujours celle du prochain périphérique L3 adjacent sur le lien. »</p>
                     <p>2. <strong>Loi de la Persistance Statique (Loi de l'Inertie Configurationnelle) :</strong> « Une route statique existe jusqu'à ce qu'elle soit explicitement détruite. Elle est aveugle aux changements de topologie en aval de son point de sortie. »</p>
@@ -711,7 +711,7 @@ graph TD
                     <p>4. <strong>Loi de la Suppression (Loi de l'Action Explicite) :</strong> « Pour supprimer une route statique, il faut annuler sa configuration, pas la modifier. »</p>
                 </div>
 
-                <h3>🚦 Règles de Dépannage Rapide (Heuristiques)</h3>
+                <h3>Règles de Dépannage Rapide (Heuristiques)</h3>
                 <ul>
                     <li><strong>Route absente de `show ip route` ?</strong> → <strong>`show ip interface brief`</strong> (99% du temps : interface down).</li>
                     <li><strong>Ping échoue mais la route est là ?</strong> → <strong>`show arp`</strong> (Résolution L2 échouée).</li>
@@ -719,7 +719,7 @@ graph TD
                     <li><strong>Configuration IPv6 ?</strong> → <strong>Préfixe + /longueur</strong>. Point final.</li>
                 </ul>
 
-                <h3>🔗 Retour à l'Analogie (Pour Ancrage)</h3>
+                <h3>Retour à l'Analogie (Pour Ancrage)</h3>
                 <div class="analogy-box">
                     <p>« Le bon de transport change à chaque centre de tri. »<br>
                     « Une fiche qui dit 'utilisez le convoyeur bleu' est inutile si le convoyeur bleu est en panne. »<br>
@@ -731,7 +731,7 @@ graph TD
             <section id="extension" class="module-section">
                 <div class="section-header">
                     <span class="section-tag">Perspectives</span>
-                    <h2>7️⃣ Extension Au-Delà de NetAcad (200%+)</h2>
+                    <h2>7. Extension Au-Delà de NetAcad (200%+)</h2>
                 </div>
 
                 <h3>A. Concepts Avancés et Implications Architecturale</h3>
@@ -760,7 +760,7 @@ graph TD
             <section id="objectifs" class="module-section">
                 <div class="section-header">
                     <span class="section-tag">Finalité</span>
-                    <h2>🎯 Objectifs Cognitifs Finaux – Administrateur Réseau Élite</h2>
+                    <h2>Objectifs du module</h2>
                 </div>
                 <div class="cognitive-objectives">
                     <p>À la fin de ce module, vous pensez désormais en termes de <span class="concept-key">dépendances systémiques</span> et d'<span class="concept-key">états conditionnels</span>. Vous concevez des chemins de routage en comprenant leur récursivité et leurs points de défaillance uniques. Vous savez que la route statique est un outil de précision architecturale, pas une simple commande de configuration.</p>
