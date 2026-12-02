@@ -632,6 +632,8 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
 ::-webkit-scrollbar{width:10px;height:10px}::-webkit-scrollbar-track{background:#080812}::-webkit-scrollbar-thumb{background:#12122a;border:1px solid rgba(74,242,200,.25);border-radius:8px}
 
 </style>
+<style id="nx-wait">body{opacity:0}</style>
+<script>setTimeout(function(){var s=document.getElementById('nx-wait');if(s)s.remove()},2500)</script>
 </head>
 <body>
   <div class="model-page">
@@ -711,13 +713,13 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
 flowchart TD
     A[Client: État INIT<br/>Sans IP] --> B{Boot ou<br/>Réinitialisation}
     B --> C[Étape 1: DHCPDISCOVER<br/>Broadcast L2/L3<br/>Src: 0.0.0.0:68<br/>Dst: 255.255.255.255:67]
-    C --> D{Serveur(s)<br/>disponible(s)?}
+    C --> D{"Serveur(s)<br/>disponible(s)?"}
     
     D -->|Oui| E[Étape 2: DHCPOFFER<br/>Unicast ou Broadcast<br/>Propose IP, Masque, Serveur ID]
     D -->|Non<br/>Timeout| F[Attente 1-10s aléatoire<br/>Retransmission x4<br/>Si échec → APIPA 169.254.x.x]
     
     E --> G[Client: État SELECTING<br/>Compare les offres<br/>Premier arrivé ou préférence]
-    G --> H[Étape 3: DHCPREQUEST<br/>Broadcast pour sélection<br/>"J'accepte l'offre du serveur X"]
+    G --> H["Étape 3: DHCPREQUEST<br/>Broadcast pour sélection<br/>#quot;J'accepte l'offre du serveur X#quot;"]
     
     H --> I[Étape 4: DHCPACK<br/>Confirmation finale<br/>Inclut toutes les options]
     I --> J[Client: État BOUND<br/>Configure l'interface<br/>Lance les timers T1 & T2]
@@ -1408,9 +1410,9 @@ DHCPNAK              5`
     document.addEventListener('DOMContentLoaded', function () {
       if (window.mermaid) {
         document.querySelectorAll('.mermaid').forEach(function (el) {
-          el.removeAttribute('data-processed');
+          if (!el.querySelector('svg')) el.removeAttribute('data-processed');
         });
-        window.mermaid.run({ querySelector: '.mermaid' });
+        window.mermaid.run({ querySelector: '.mermaid:not([data-processed])' });
       }
 
       document.querySelectorAll('.mermaid, .mermaid-diagram .diagram-container, .diagram-container .mermaid').forEach(function (target) {

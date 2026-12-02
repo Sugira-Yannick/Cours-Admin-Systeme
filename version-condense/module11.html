@@ -389,6 +389,8 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
 ::-webkit-scrollbar{width:10px;height:10px}::-webkit-scrollbar-track{background:#080812}::-webkit-scrollbar-thumb{background:#12122a;border:1px solid rgba(74,242,200,.25);border-radius:8px}
 
 </style>
+<style id="nx-wait">body{opacity:0}</style>
+<script>setTimeout(function(){var s=document.getElementById('nx-wait');if(s)s.remove()},2500)</script>
 </head>
 <body>
 <div class="page">
@@ -538,11 +540,11 @@ graph TD
                 <div class="mermaid-diagram">
                     <div class="mermaid">
 graph LR
-    A[État Initial<br/>Port actif (no shutdown)] --> B[Apprentissage & Validation<br/>MACs apprises, Sticky converti];
+    A["État Initial<br/>Port actif (no shutdown)"] --> B[Apprentissage & Validation<br/>MACs apprises, Sticky converti];
     B --> C[Surveillance<br/>Comparaison à la politique];
     C --> D{Violation ?};
     D -->|Non| E[Port opérationnel];
-    D -->|Oui| F[Action (shutdown, restrict, protect)];
+    D -->|Oui| F["Action (shutdown, restrict, protect)"];
     F --> G[État err-disabled<br/>si action = shutdown];
     G --> H[Intervention Admin<br/>shutdown/no shutdown];
     H --> A;
@@ -564,7 +566,7 @@ graph TD
     F -->|Oui| H{Comparer MAC Destination Ethernet<br/>et MAC Cible ARP};
     H -->|Correspond| G;
     H -->|Ne correspond pas| E;
-    B -->|Non (Port Trusted)| G;
+    B -->|"Non (Port Trusted)"| G;
                     </div>
                 </div>
                 <p><strong>Séquence Logique</strong> : Pour une trame ARP, le commutateur applique d'abord la politique de port (trusted/untrusted). Si untrusted, il valide le contenu ARP contre la table de liaison DHCP Snooping (source de vérité). Une validation optionnelle (`dst-mac`) offre une couche de sécurité supplémentaire.</p>
@@ -803,7 +805,7 @@ graph TD
 
       if (window.mermaid) {
         document.querySelectorAll('.mermaid').forEach(el => el.removeAttribute('data-processed'));
-        window.mermaid.run({ querySelector: '.mermaid' });
+        window.mermaid.run({ querySelector: '.mermaid:not([data-processed])' });
       }
 
       document.querySelectorAll('.mermaid-diagram').forEach(diagram => {

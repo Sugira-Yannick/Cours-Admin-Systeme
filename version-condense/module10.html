@@ -389,6 +389,8 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
 ::-webkit-scrollbar{width:10px;height:10px}::-webkit-scrollbar-track{background:#080812}::-webkit-scrollbar-thumb{background:#12122a;border:1px solid rgba(74,242,200,.25);border-radius:8px}
 
 </style>
+<style id="nx-wait">body{opacity:0}</style>
+<script>setTimeout(function(){var s=document.getElementById('nx-wait');if(s)s.remove()},2500)</script>
 </head>
 <body>
 <div class="page">
@@ -494,18 +496,18 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
                 <div class="mermaid-diagram">
                     <div class="mermaid">
 graph TD
-    A[Infrastructure Couche 2<br/>(Switch, VLANs, Ports)] --> B{Comportement Normal ?};
+    A["Infrastructure Couche 2<br/>(Switch, VLANs, Ports)"] --> B{Comportement Normal ?};
     B -- Oui --> C[Transfert Fiable des Données];
     B -- Non --> D[Vulnérabilités Exploitées];
 
-    D --> E[Attaques Couche 2<br/>(Usurpation, Inondation, Saut)];
+    D --> E["Attaques Couche 2<br/>(Usurpation, Inondation, Saut)"];
     E --> F[Pertes: Confidentialité, Intégrité, Disponibilité];
 
-    G[Système de Contrôle d'Accès<br/>(AAA & 802.1X)] --> H{Autorise l'Accès ?};
+    G["Système de Contrôle d'Accès<br/>(AAA & 802.1X)"] --> H{Autorise l'Accès ?};
     H -- Oui, avec restrictions --> I[Accès Utilisateur Sécurisé];
     H -- Non / Serveur Indisponible --> J[Blocage ou Secours Local];
 
-    K[Systèmes Immunitaires<br/>(NGFW, IPS, ESA, WSA)] --> L{Détecte/Mitige la Menace ?};
+    K["Systèmes Immunitaires<br/>(NGFW, IPS, ESA, WSA)"] --> L{Détecte/Mitige la Menace ?};
     L -- Oui --> M[Menace Neutralisée];
     L -- Non / Désactivé --> N[Menace Pénètre le Réseau];
 
@@ -575,8 +577,8 @@ graph LR
                     <div class="mermaid">
 graph TD
     A[Hôte A veut IP X] --> B{IP X dans cache ARP ?};
-    B -- Non --> C[A diffuse "Qui a X ?"];
-    C --> D[Hôte avec X répond "X est à MAC Y"];
+    B -- Non --> C["A diffuse #quot;Qui a X ?#quot;"];
+    C --> D["Hôte avec X répond #quot;X est à MAC Y#quot;"];
     D --> E[A met à jour son cache];
     B -- Oui --> F[Utilise MAC du cache];
                     </div>
@@ -882,7 +884,7 @@ graph TD
 
       if (window.mermaid) {
         document.querySelectorAll('.mermaid').forEach(el => el.removeAttribute('data-processed'));
-        window.mermaid.run({ querySelector: '.mermaid' });
+        window.mermaid.run({ querySelector: '.mermaid:not([data-processed])' });
       }
 
       document.querySelectorAll('.mermaid-diagram').forEach(diagram => {

@@ -389,6 +389,8 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
 ::-webkit-scrollbar{width:10px;height:10px}::-webkit-scrollbar-track{background:#080812}::-webkit-scrollbar-thumb{background:#12122a;border:1px solid rgba(74,242,200,.25);border-radius:8px}
 
 </style>
+<style id="nx-wait">body{opacity:0}</style>
+<script>setTimeout(function(){var s=document.getElementById('nx-wait');if(s)s.remove()},2500)</script>
 </head>
 <body>
 <div class="page">
@@ -542,7 +544,7 @@ graph TD
                     <div class="mermaid">
 graph TB
     subgraph "Couche 7: Applications"
-        A1[DHCPv6 (Étatique)<br/>Administration des Identités]
+        A1["DHCPv6 (Étatique)<br/>Administration des Identités"]
     end
     
     subgraph "Couche 4: Transport"
@@ -550,11 +552,11 @@ graph TB
     end
     
     subgraph "FRONTIÈRE ONTOLOGIQUE"
-        F1[Ce qui est Contrôlé (DHCP)<br/>vs<br/>Ce qui est Libre (SLAAC)]
+        F1["Ce qui est Contrôlé (DHCP)<br/>vs<br/>Ce qui est Libre (SLAAC)"]
     end
     
     subgraph "Couche 3: Réseau"
-        R1[ICMPv6 (Libertaire)<br/>Langage Constitutionnel du Lien]
+        R1["ICMPv6 (Libertaire)<br/>Langage Constitutionnel du Lien"]
         R2[RA : Proclamation de la Loi Fondamentale]
         R3[RS : Droit de Pétition]
         R4[NDP/DAD : Contrat Social d'Unicité]
@@ -597,7 +599,7 @@ graph TD
     A[Client Démarre] --> B[Config. Link-Local<br/>fe80::/EUI-64];
     B --> C{Mode d'Écoute};
     C -->|Passif| D[Attente RA Périodique];
-    C -->|Actif| E[Émission RS (ff02::2)];
+    C -->|Actif| E["Émission RS (ff02::2)"];
     D & E --> F[Réception RA avec A=1];
     F --> G[Génération Adresse = Préfixe + IID];
     G --> H[Exécution DAD];
@@ -659,13 +661,13 @@ graph TD
                     <div class="mermaid">
 graph TD
     A[Client Génère Adresse] --> B[Création Neighbor Solicitation];
-    B --> C[Source: :: (Adresse Non-Spécifiée)];
+    B --> C["Source: :: (Adresse Non-Spécifiée)"];
     C --> D[Target: Adresse Candidate];
     D --> E[Envoi à l'Adresse<br/>Solicited-Node Multicast];
     E --> F[Attente 1s x 3];
     F --> G{Réception NA ?};
     G -->|Non| H[✅ SILENCE = PERMISSION<br/>Adresse Unique];
-    G -->|Oui| I[❌ CATASTROPHE EXISTENTIELLE<br/>"JE SUIS DÉJÀ ÇA !"<br/>Abandon de l'Adresse];
+    G -->|Oui| I["❌ CATASTROPHE EXISTENTIELLE<br/>#quot;JE SUIS DÉJÀ ÇA !#quot;<br/>Abandon de l'Adresse"];
                     </div>
                 </div>
             </section>
@@ -933,7 +935,7 @@ graph LR
                 <div class="mermaid-diagram">
                     <div class="mermaid">
 graph TD
-    A[Routeur CPE (Client)] --> B[Serveur FAI];
+    A["Routeur CPE (Client)"] --> B[Serveur FAI];
     A --> C[SOLICIT avec IA_PD];
     B --> D[REPLY avec Préfixe /56];
     D --> E[Routeur CPE];
@@ -1057,7 +1059,7 @@ graph TD
 
       if (window.mermaid) {
         document.querySelectorAll('.mermaid').forEach(el => el.removeAttribute('data-processed'));
-        window.mermaid.run({ querySelector: '.mermaid' });
+        window.mermaid.run({ querySelector: '.mermaid:not([data-processed])' });
       }
 
       document.querySelectorAll('.mermaid-diagram').forEach(diagram => {

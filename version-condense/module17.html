@@ -389,6 +389,8 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
 ::-webkit-scrollbar{width:10px;height:10px}::-webkit-scrollbar-track{background:#080812}::-webkit-scrollbar-thumb{background:#12122a;border:1px solid rgba(74,242,200,.25);border-radius:8px}
 
 </style>
+<style id="nx-wait">body{opacity:0}</style>
+<script>setTimeout(function(){var s=document.getElementById('nx-wait');if(s)s.remove()},2500)</script>
 </head>
 <body>
 <div class="page">
@@ -578,10 +580,10 @@ graph LR
                 <div class="mermaid-diagram">
                     <div class="mermaid">
 graph TB
-    A[Votre FAI AS64512] -->|Annonce: "J'ai 91.168.0.0/16"| B[Fournisseur Tier 2];
-    B -->|Annonce à tous: "Je sais<br/>atteindre 91.168.0.0/16<br/>via AS64512"| C[Tout Internet];
+    A[Votre FAI AS64512] -->|"Annonce: #quot;J'ai 91.168.0.0/16#quot;"| B[Fournisseur Tier 2];
+    B -->|"Annonce à tous: #quot;Je sais<br/>atteindre 91.168.0.0/16<br/>via AS64512#quot;"| C[Tout Internet];
     
-    D[Google AS15169] -->|Annonce: "J'ai 142.250.0.0/15"| E[Tier 1];
+    D[Google AS15169] -->|"Annonce: #quot;J'ai 142.250.0.0/15#quot;"| E[Tier 1];
     E -->|Propagation mondiale| F[Tous les AS];
     
     G[Route choisie =<br/>plus court AS-PATH<br/>+ politiques locales] --> H[Internet =<br/>70,000 AS qui<br/>se font confiance];
@@ -802,7 +804,7 @@ graph TB
     end
     
     subgraph "Infrastructure Critique"
-        C1[Câbles sous-marins<br/>Google/Facebook/Microsoft] --> C2[Points d'échange (IXP)<br/>Lieux stratégiques];
+        C1[Câbles sous-marins<br/>Google/Facebook/Microsoft] --> C2["Points d'échange (IXP)<br/>Lieux stratégiques"];
         C2 --> C3[Serveurs racine DNS<br/>12 organisations<br/>Majorité aux USA];
     end
                     </div>
@@ -906,7 +908,7 @@ graph TB
 
       if (window.mermaid) {
         document.querySelectorAll('.mermaid').forEach(el => el.removeAttribute('data-processed'));
-        window.mermaid.run({ querySelector: '.mermaid' });
+        window.mermaid.run({ querySelector: '.mermaid:not([data-processed])' });
       }
 
       document.querySelectorAll('.mermaid-diagram').forEach(diagram => {

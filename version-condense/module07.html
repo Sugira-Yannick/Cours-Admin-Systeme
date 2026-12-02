@@ -389,6 +389,8 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
 ::-webkit-scrollbar{width:10px;height:10px}::-webkit-scrollbar-track{background:#080812}::-webkit-scrollbar-thumb{background:#12122a;border:1px solid rgba(74,242,200,.25);border-radius:8px}
 
 </style>
+<style id="nx-wait">body{opacity:0}</style>
+<script>setTimeout(function(){var s=document.getElementById('nx-wait');if(s)s.remove()},2500)</script>
 </head>
 <body>
 <div class="page">
@@ -499,7 +501,7 @@ graph TD
         S2 -->|Réception REQUEST pour cette offre| S3[Attribuée à MAC X<br>Binding: MAC X ↔ IP Y<br>Timer Bail]
         S3 -->|ACK de renouvellement| S3
         S3 -->|Expiration du Timer Bail| S1
-        S2 -->|Timeout (offre non acceptée)| S1
+        S2 -->|"Timeout (offre non acceptée)"| S1
         S3 -->|Réception RELEASE| S1
     end
 
@@ -511,7 +513,7 @@ graph TD
         C5 -->|T1 atteint, envoi RENEW| C6[En renouvellement]
         C6 -->|Réception ACK| C5
         C5 -->|T2 atteint, envoi REBIND| C7[En rebind]
-        C7 -->|Réception ACK (d'un autre serveur)| C5
+        C7 -->|"Réception ACK (d'un autre serveur)"| C5
         C5 -->|Expiration Bail| C1
         C6 -->|Réception NAK| C1
         C7 -->|Pas de réponse à T2+ | C1
@@ -568,8 +570,8 @@ graph TD
     C -->|Réception DHCPACK| A;
     C -->|Pas de réponse| D{Attente jusqu'à T2};
     D --> E[T2 = 87.5% du Bail];
-    E -->|Client envoie DHCPREQUEST Broadcast| F[Renouvellement de Secours (Rebinding)];
-    F -->|Réception DHCPACK (de n'importe quel serveur)| A;
+    E -->|Client envoie DHCPREQUEST Broadcast| F["Renouvellement de Secours (Rebinding)"];
+    F -->|"Réception DHCPACK (de n'importe quel serveur)"| A;
     F -->|Pas de réponse| G[Expiration à 100%];
     G --> H[Client libère l'adresse, retour à l'état initial];
                     </div>
@@ -585,7 +587,7 @@ graph TD
     end
     subgraph "Routeur (Agent Relais)"
         B --> C{Processus Relay};
-        C --> D[Modification:<br/>1. IP Source = 0.0.0.0 → IP(Interface Fa0/1)<br/>   (Remplit champ `giaddr`)<br/>2. IP Dest = 255.255.255.255 → IP_SRV_DHCP];
+        C --> D["Modification:<br/>1. IP Source = 0.0.0.0 → IP(Interface Fa0/1)<br/>   (Remplit champ `giaddr`)<br/>2. IP Dest = 255.255.255.255 → IP_SRV_DHCP"];
         D --> E[Paquet modifié routé en Unicast];
     end
     subgraph "Réseau du Serveur"
@@ -809,7 +811,7 @@ graph TD
 
       if (window.mermaid) {
         document.querySelectorAll('.mermaid').forEach(el => el.removeAttribute('data-processed'));
-        window.mermaid.run({ querySelector: '.mermaid' });
+        window.mermaid.run({ querySelector: '.mermaid:not([data-processed])' });
       }
 
       document.querySelectorAll('.mermaid-diagram').forEach(diagram => {
