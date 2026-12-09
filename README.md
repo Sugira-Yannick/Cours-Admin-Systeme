@@ -1,3 +1,5 @@
+![Réseau en 17 modules](https://repository-images.githubusercontent.com/1116501055/29874c1e-b724-4ae2-be17-6030a5b4e05d)
+
 # Administration systèmes et réseaux : commutation, routage et sans-fil
 
 Référentiel de cours sur les réseaux locaux d'entreprise, construit sur la progression Cisco (commutation, routage, WLAN). Il existe en plusieurs niveaux de lecture selon le temps dont on dispose.
