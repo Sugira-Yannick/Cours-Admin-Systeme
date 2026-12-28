@@ -6,6 +6,9 @@ Référentiel de cours sur les réseaux locaux d'entreprise, construit sur la pr
 
 **Lire le cours :** https://sugira-yannick.github.io/Cours-Admin-Systeme/
 
+**Anatomy interactive :** https://sugira-yannick.github.io/Cours-Admin-Systeme/Cisco_LAN_Anatomy.html
+34 mécanismes en 8 zones, de la trame à la route : trajets simulés, captures reconstituées et trames décodées octet par octet.
+
 ## Les versions
 
 | Version | Pour qui | Lien |
@@ -37,9 +40,10 @@ La version condensée ajoute un module de synthèse sur l'architecture réseau d
 ## Arborescence
 
 ```text
-index.html          page d'accueil, choix de la version
-version-filtre/     16 modules, format fiche
-version-condense/   17 modules, format cours
+index.html              page d'accueil, choix de la version
+Cisco_LAN_Anatomy.html  Anatomy interactive, commutation et routage
+version-filtre/         16 modules, format fiche
+version-condense/       17 modules, format cours
 ```
 
 ## Licence
