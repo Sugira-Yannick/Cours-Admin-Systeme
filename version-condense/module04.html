@@ -661,7 +661,7 @@ graph TD
 
                 <h3>C. Les Services de Découverte et de Maintenance (Couches 2-3)</h3>
                 <ul>
-                    <li><span class="concept-key">ARP (Address Resolution Protocol)</span> : <strong>Absolument critique</strong>. La passerelle doit faire du <strong>proxy ARP</strong> pour les hôtes d'autres VLANs. <code>show arp</code> est un outil de diagnostic vital.</li>
+                    <li><span class="concept-key">ARP (Address Resolution Protocol)</span> : <strong>Absolument critique</strong>. Pour joindre un autre VLAN, l'hôte demande l'adresse MAC de <strong>sa passerelle</strong>, qui répond pour sa propre IP. Le <strong>proxy ARP</strong> n'est pas nécessaire : il ne sert qu'aux hôtes dont le masque ou la passerelle est mal configuré. <code>show arp</code> est un outil de diagnostic vital.</li>
                     <li><span class="concept-key">Table de Routage</span> : Doit contenir les réseaux directement connectés de chaque SVI/sous-interface. Une route statique ou dynamique n'est <strong>pas</strong> nécessaire pour le routage inter-VLAN de base.</li>
                 </ul>
             </section>

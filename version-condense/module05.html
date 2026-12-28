@@ -583,9 +583,9 @@ graph TD
 
                 <h3 id="protocole-stp">A. Le Cœur : Spanning Tree Protocol (STP - IEEE 802.1D)</h3>
                 <ul>
-                    <li><strong>Objectif</strong> : Établir une topologie en boucle unique en quatre étapes.</li>
+                    <li><strong>Objectif</strong> : Établir une topologie sans boucle en quatre étapes.</li>
                     <li><strong>Couche</strong> : 2 (Liaison de données).</li>
-                    <li><strong>Encapsulation</strong> : Trame Ethernet de type 0x4242 (propriétaire Cisco) ou destination MAC 01:80:C2:00:00:00 (adresse MAC de pontage IEEE).</li>
+                    <li><strong>Encapsulation</strong> : Trame IEEE 802.3 avec en-tête LLC (DSAP 0x42, SSAP 0x42, contrôle 0x03), envoyée à la MAC multicast 01:80:C2:00:00:00. Il n'y a pas d'EtherType. En PVST+, Cisco envoie aussi sur les trunks des BPDU en encapsulation SNAP vers 01:00:0C:CC:CC:CD.</li>
                     <li><strong>Champs importants</strong> : Bridge ID (BID), Root BID, Root Path Cost, Port ID.</li>
                     <li><strong>Comportement normal</strong> : Convergence lente (30 à 50 secondes). Utilise 5 états de port.</li>
                     <li><strong>Interactions</strong> : Nécessite des minuteurs (Hello, Fwd Delay, Max Age) synchronisés sur le Pont Racine.</li>
@@ -745,7 +745,7 @@ graph TD
                         <ul>
                             <li><strong>Étape 1 : Identifier le Pont Racine réel (<code>show spanning-tree root</code>)</strong>. Est-ce le switch souhaité par le design ? Sinon, vérifier les BID.</li>
                             <li><strong>Étape 2 : Vérifier les rôles de port (<code>show spanning-tree detail</code>)</strong>. Pour un lien qui devrait être actif mais ne passe pas de trafic : est-ce que le port est bien en <em>Forwarding</em> ? Est-il DP ou RP ? Si non, pourquoi ? (Coût trop élevé ? BID voisin meilleur ?)</li>
-                            <li><strong>Étape 3 : Auditer la cohérence</strong>. Les BPDU sont-elles reçues partout ? Un filtre ACL bloque-t-il le protocole 0x4242 ou l'adresse MAC 01:80:C2:00:00:00 ?</li>
+                            <li><strong>Étape 3 : Auditer la cohérence</strong>. Les BPDU sont-elles reçues partout ? Un filtre ACL bloque-t-il le LSAP 0x4242 (en-tête LLC des BPDU) ou les adresses MAC 01:80:C2:00:00:00 et 01:00:0C:CC:CC:CD ?</li>
                             <li><strong>Étape 4 : Vérifier les optimisations</strong>. Les ports d'accès ont-ils PortFast et BPDU Guard ? Si oui, un port est-il en err-disabled ? Cela signale une mauvaise connexion.</li>
                         </ul>
                     </li>
