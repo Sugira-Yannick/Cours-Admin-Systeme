@@ -960,7 +960,7 @@ graph TD
             
             <div id="tab-ccna" class="tab-content active">
                 <h3>Configuration Fondamentale HSRPv2</h3>
-                <pre><code class="comment">! Sur R1 (Désigné comme Actif Préféré)</span>
+                <pre><code class="comment">! Sur R1 (Désigné comme Actif Préféré)</code>
 <code class="keyword">interface</code> <code class="string">GigabitEthernet0/0.10</code>
  <code class="command">description</code> <code class="string">VLAN10 - Gateway</code>
  <code class="command">encapsulation dot1Q</code> <code class="number">10</code>
@@ -976,7 +976,7 @@ graph TD
 <code class="command">show standby brief</code>
 <span class="comment">! Sortie attendue :</span>
 <span class="comment">! Grp  Prio State   Active          Standby         Virtual IP</span>
-<span class="comment">! 10   150  Active  local           10.1.10.3       10.1.10.1</span></code></pre>
+<span class="comment">! 10   150  Active  local           10.1.10.3       10.1.10.1</span></pre>
             </div>
             
             <div id="tab-prod" class="tab-content">
@@ -992,12 +992,12 @@ graph TD
  <code class="command">standby 10 track 1 decrement</code> <code class="number">30</code>                              <span class="comment">! 🎯 Tracking d'interface</span>
 !
 <span class="comment">! Risque si omis : Sans authentification, risque d'usurpation HSRP (HSRP Hijacking).</span>
-<span class="comment">! Justification tracking : Si l'interface vers le cœur (Serial0/0/0) tombe, la priorité de R1 diminue de 30, permettant à R2 (priorité 140) de prendre le relais, même si R1 est toujours en ligne localement.</span></code></pre>
+<span class="comment">! Justification tracking : Si l'interface vers le cœur (Serial0/0/0) tombe, la priorité de R1 diminue de 30, permettant à R2 (priorité 140) de prendre le relais, même si R1 est toujours en ligne localement.</span></pre>
             </div>
             
             <div id="tab-expert" class="tab-content">
                 <h3>Automatisation avec Ansible</h3>
-                <pre><code class="comment"># playbook_deploy_hsrp.yml</span>
+                <pre><code class="comment"># playbook_deploy_hsrp.yml</code>
 ---
 - <code class="string">name</code>: <code class="string">Deploy Secure HSRP Configuration</code>
   <code class="string">hosts</code>: <code class="string">core_routers</code>
@@ -1018,7 +1018,7 @@ graph TD
           - <code class="string">"standby {{ item.group_id }} timers msec 500 msec 1500"</code>
         <code class="string">parents</code>: <code class="string">"interface GigabitEthernet0/0.{{ item.vlan }}"</code>
       <code class="string">loop</code>: <code class="string">"{{ hsrp_groups }}"</code>
-      <code class="string">tags</code>: <code class="string">hsrp_config</code></code></pre>
+      <code class="string">tags</code>: <code class="string">hsrp_config</code></pre>
                 <div class="info-box">
                     <p><strong>Avantage :</strong> Déploiement cohérent, infaillible et documenté sur des dizaines de VLANs. Gestion centralisée des clés de sécurité via un coffre (Ansible Vault). <strong>Temps gagné :</strong> Réduction de 95% du temps de configuration manuelle et élimination des erreurs de frappe.</p>
                 </div>
@@ -1066,7 +1066,7 @@ graph TD
 <span class="comment">! Vérifier si les paquets HSRP sont bloqués</span>
 <code class="command">debug standby packets</code>
 <span class="comment">! (À utiliser avec précaution) Vérifier les ACL ou les filtres</span>
-<code class="command">show ip interface Gig0/0.30 | include access list</code></pre>
+<code class="command">show ip interface Gig0/0.30 | include access list</code></code></pre>
                 </li>
                 <li><strong>Hypothèse la plus probable :</strong> Une ACL mal configurée sur l'un des liens trunk, ou un problème de VLAN pruning, <span class="color-coded red-code">bloque le trafic multicast HSRP (224.0.0.2 ou 224.0.0.102)</span> entre R1 et R2. Chaque routeur pense que l'autre est mort et se proclame Actif.</li>
             </ol>

@@ -5,6 +5,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Module-Kit de Maîtrise : STP (Spanning Tree Protocol)</title>
+<style id="nx-wait">body{opacity:0}</style>
+<script>setTimeout(function(){var s=document.getElementById('nx-wait');if(s)s.remove()},2500)</script>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <script src="https://cdn.jsdelivr.net/npm/mermaid@10.6.1/dist/mermaid.min.js"></script>
   <style>
@@ -91,73 +93,32 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
 <div class="page-shell">
   <section class="hero">
     <p class="eyebrow">Cours Admin Système</p>
-    <h1>Module-Kit de Maîtrise : STP (Spanning Tree Protocol)</h1>
+    <h1>Module-Kit de Maîtrise : STP</h1>
+    <p class="hero-copy">Spanning Tree Protocol</p>
   </section>
   <div class="layout">
-    <aside class="sidebar">
-      <section class="panel">
-        <h2 class="side-title">Navigation</h2>
-        <nav class="nav">
-          <ul>
-            <li><a href="#contenu">Contenu</a></li>
-          </ul>
-        </nav>
-      </section>
-      <section class="panel">
-        <h2 class="side-title">Source</h2>
-        <p class="meta"><code>Cours-Admin-Systeme\version-filtre\module05.html</code></p>
-      </section>
-    </aside>
     <main class="main">
       <section class="panel" id="contenu">
         <div class="native-source">
-<!-- Header -->
-    <div class="header">
-        <h1><i class="fas fa-project-diagram"></i> Module-Kit de Maîtrise : STP</h1>
-        <p class="subtitle">Spanning Tree Protocol - Reconstruction Pédagogique 200%</p>
-    </div>
-
-    <!-- Navigation Menu -->
-    <nav class="nav-container">
-        <ul class="nav-list">
-            <li class="nav-item"><a href="#analogie"><i class="fas fa-brain"></i> Analogie</a></li>
-            <li class="nav-item"><a href="#modele-mental"><i class="fas fa-sitemap"></i> Vue d'ensemble</a></li>
-            <li class="nav-item"><a href="#noyau-dur"><i class="fas fa-gavel"></i> Noyau Dur</a></li>
-            <li class="nav-item"><a href="#securite"><i class="fas fa-shield-alt"></i> Sécurité</a></li>
-            <li class="nav-item"><a href="#examen"><i class="fas fa-graduation-cap"></i> Examen CCNA</a></li>
-            <li class="nav-item"><a href="#lab"><i class="fas fa-flask"></i> Lab & Automatisation</a></li>
-            <li class="nav-item"><a href="#depannage"><i class="fas fa-wrench"></i> Dépannage</a></li>
-            <li class="nav-item"><a href="#connections"><i class="fas fa-network-wired"></i> Connections</a></li>
-            <li class="nav-item"><a href="#validation"><i class="fas fa-check-double"></i> Validation</a></li>
-            <li class="nav-item"><a href="#microkit"><i class="fas fa-compress-arrows-alt"></i> Micro-Kit</a></li>
-        </ul>
-    </nav>
-
-    <div class="container">
+<div class="container">
         <!-- Analogy Section -->
         <section id="analogie">
             <div class="card priority-purple">
-                <div class="card-title">
-                    <div>
-                        <i class="fas fa-brain"></i> 📍 ANALOGIE SYSTÉMIQUE
-                    </div>
-                    <button class="toggle-btn" onclick="toggleSection('analogie-content')">Cliquer pour voir/masquer</button>
-                </div>
+                <h2>ANALOGIE</h2>
                 
-                <div id="analogie-content" class="collapsible-content">
-                    <p>Format Texte Libre et application de styles et de couleurs texteul.</p>
+                <div id="analogie-content">
                     
-                    <p><strong>Thème_central:</strong> "Le Directeur de la Circulation Réseau"</p>
-                    <p><strong>Métaphore:</strong> "Un système de gestion du trafic aérien (ATC) pour un aéroport (votre réseau)."</p>
-                    <p><strong>Éléments_clés:</strong></p>
+                    <p><strong>Thème central :</strong> "Le Directeur de la Circulation Réseau"</p>
+                    <p><strong>Métaphore :</strong> "Un système de gestion du trafic aérien (ATC) pour un aéroport (votre réseau)."</p>
+                    <p><strong>Éléments clés :</strong></p>
                     <ul>
-                        <li><strong>Élément_1:</strong> "L'Aéroport Principal (Pont Racine) est choisi comme référence unique pour tous les vols. C'est le point de convergence le plus 'important' ou le plus central."</li>
-                        <li><strong>Élément_2:</strong> "Les Tours de Contrôle (Commutateurs) échangent des messages radios (BPDU) pour se coordonner et éviter les collisions."</li>
-                        <li><strong>Élément_3:</strong> "Les Pistes Actives (Ports Désignés/Racine) sont les seules voies autorisées pour le décollage et l'atterrissage du trafic (données) vers/depuis l'aéroport principal."</li>
-                        <li><strong>Élément_4:</strong> "Les Pistes de Secours/Alternatives (Ports Alternatifs/Blocking) sont fermées à la circulation mais prêtes à être activées en cas de problème sur une piste active. Elles empêchent deux avions de s'engager en même temps (boucle)."</li>
-                        <li><strong>Élément_5:</strong> "Le Plan de Vol (Coût du Chemin) est calculé pour chaque avion (trame) pour déterminer la route la plus courte/efficace vers l'aéroport principal."</li>
+                        <li>L'Aéroport Principal (Pont Racine) est choisi comme référence unique pour tous les vols. C'est le point de convergence le plus 'important' ou le plus central.</li>
+                        <li>Les Tours de Contrôle (Commutateurs) échangent des messages radios (BPDU) pour se coordonner et éviter les collisions.</li>
+                        <li>Les Pistes Actives (Ports Désignés/Racine) sont les seules voies autorisées pour le décollage et l'atterrissage du trafic (données) vers/depuis l'aéroport principal.</li>
+                        <li>Les Pistes de Secours/Alternatives (Ports Alternatifs/Blocking) sont fermées à la circulation mais prêtes à être activées en cas de problème sur une piste active. Elles empêchent deux avions de s'engager en même temps (boucle).</li>
+                        <li>Le Plan de Vol (Coût du Chemin) est calculé pour chaque avion (trame) pour déterminer la route la plus courte/efficace vers l'aéroport principal.</li>
                     </ul>
-                    <p><strong>Risque_analogique:</strong> "Un pirate qui se fait passer pour un nouvel aéroport principal (Pont Racine usurpé) avec une fausse fréquence radio (BPDU forgés) et reroute tout le trafic vers son 'aéroport' pour l'espionner ou le faire crash. Cela correspond à une attaque par usurpation de pont racine (Root Guard/BPDU Guard)."</p>
+                    <p><strong>Risque analogique :</strong> "Un pirate qui se fait passer pour un nouvel aéroport principal (Pont Racine usurpé) avec une fausse fréquence radio (BPDU forgés) et reroute tout le trafic vers son 'aéroport' pour l'espionner ou le faire crash. Cela correspond à une attaque par usurpation de pont racine (Root Guard/BPDU Guard)."</p>
                 </div>
             </div>
         </section>
@@ -165,14 +126,9 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
         <!-- Mental Model Section -->
         <section id="modele-mental">
             <div class="card priority-purple">
-                <div class="card-title">
-                    <div>
-                        <i class="fas fa-sitemap"></i> 🧠 MODÈLE MENTAL (Diagramme Flowchart)
-                    </div>
-                    <button class="toggle-btn" onclick="toggleSection('modele-content')">Cliquer pour voir/masquer</button>
-                </div>
+                <h2>VUE D'ENSEMBLE</h2>
                 
-                <div id="modele-content" class="collapsible-content">
+                <div id="modele-content">
                     <div class="mermaid-container">
                         <div class="mermaid">
 flowchart TD
@@ -191,7 +147,7 @@ flowchart TD
     C3 --> D
     C4 --> D
 
-    D --> E{["Lien actif tombe ?"]}
+    D --> E{"Lien actif tombe ?"}
     E -- Oui --> F["Recalcul STA (Topology Change)<br>AP devient DP/RP<br>Temps de convergence:<br>STP=30-50s, RSTP <1s"]
     E -- Non --> G["État Stable<br>BPDU Hello toutes les 2s"]
 
@@ -205,14 +161,9 @@ flowchart TD
         <!-- Core Principles Section -->
         <section id="noyau-dur">
             <div class="card priority-red">
-                <div class="card-title">
-                    <div>
-                        <i class="fas fa-gavel"></i> ⚡ NOYAU DUR (Les lois Immuables)
-                    </div>
-                    <button class="toggle-btn" onclick="toggleSection('noyau-content')">Cliquer pour voir/masquer</button>
-                </div>
+                <h2>RÈGLES FONDAMENTALES</h2>
                 
-                <div id="noyau-content" class="collapsible-content">
+                <div id="noyau-content">
                     <div class="law">
                         <strong>Loi #1 :</strong> STP est un protocole de couche 2, aveugle aux VLAN par défaut (802.1D). Preuve/Pourquoi : Une instance STP unique couvre tous les VLANs sauf si on utilise PVST+ (Cisco) qui crée une instance par VLAN.
                     </div>
@@ -239,23 +190,18 @@ flowchart TD
         <!-- Security Section -->
         <section id="securite">
             <div class="card priority-red">
-                <div class="card-title">
-                    <div>
-                        <i class="fas fa-shield-alt"></i> 🔐 PROFONDEUR SÉCURITÉ & MÉTIER
-                    </div>
-                    <button class="toggle-btn" onclick="toggleSection('securite-content')">Cliquer pour voir/masquer</button>
-                </div>
+                <h2>SÉCURITÉ ET PRATIQUE MÉTIER</h2>
                 
-                <div id="securite-content" class="collapsible-content">
+                <div id="securite-content">
                     <h3>RISQUE PRINCIPAL</h3>
                     
                     <p><strong>Risque Principal :</strong> Usurpation de Pont Racine & Boucles Non Détectées</p>
                     <p><strong>→ Attaque Type :</strong> Attaque par BPDU forgées. Un pirate connecte un switch (ex: Kali Linux avec yersinia) et envoie des BPDU annonçant un BID avec priorité 0, devenant le Root Bridge. Le trafic peut être redirigé vers son port d'écoute.</p>
-                    <p><strong>→ Détection :</strong> <span class="inline-code">[Commande show ou log à monitorer]</span></p>
+                    <p><strong>→ Détection :</strong></p>
                     <pre class="code-text">show spanning-tree inconsistentports
 show spanning-tree root
 ! Vérifier des changements fréquents du Root Bridge</pre>
-                    <p><strong>→ Mitigation Immédiate :</strong> <span class="inline-code">[Suite de commandes correctrices]</span></p>
+                    <p><strong>→ Mitigation Immédiate :</strong></p>
                     <pre class="code-cisco">! Sur TOUS les ports d'accès (vers utilisateurs)
 interface range gi0/1-24
  spanning-tree bpduguard enable
@@ -277,14 +223,9 @@ interface range gi0/1-24
         <!-- Exam Section -->
         <section id="examen">
             <div class="card priority-orange">
-                <div class="card-title">
-                    <div>
-                        <i class="fas fa-graduation-cap"></i> 📚 PROFONDEUR EXAMEN CCNA
-                    </div>
-                    <button class="toggle-btn" onclick="toggleSection('examen-content')">Cliquer pour voir/masquer</button>
-                </div>
+                <h2>POINTS D'EXAMEN CCNA</h2>
                 
-                <div id="examen-content" class="collapsible-content">
+                <div id="examen-content">
                     <div class="trap">
                         <strong>Détail Oublié #1 :</strong> Le champ de priorité du Bridge ID fait 4 bits, mais Cisco l'incrémente par pas de 4096. La priorité réelle = Valeur de base (0-61440) + VLAN ID. Donc pour VLAN 10, priorité configurée 32768 = 32778 dans le BID.
                     </div>
@@ -303,18 +244,10 @@ interface range gi0/1-24
         <!-- Lab Section -->
         <section id="lab">
             <div class="card priority-blue">
-                <div class="card-title">
-                    <div>
-                        <i class="fas fa-flask"></i> ⚙️ LAB COMPLET : DE LA CONFIG À L'AUTOMATISATION
-                    </div>
-                    <button class="toggle-btn" onclick="toggleSection('lab-content')">Cliquer pour voir/masquer</button>
-                </div>
+                <h2>LAB : DE LA CONFIGURATION À L'AUTOMATISATION</h2>
                 
-                <div id="lab-content" class="collapsible-content">
-                    <h3>### Niveau 1 (CCNA) : Configuration Fondamentale</h3>
-                    <pre class="code-cisco">`[commande 1]` → *Objectif :* [...]
-`[commande 2]` → *Vérification :* `[show command]` → *Sortie attendue :* [...]</pre>
-                    
+                <div id="lab-content">
+                    <h3>Niveau 1 (CCNA) : Configuration Fondamentale</h3>
                     <pre class="code-cisco">! 1. Vérifier l'état STP actuel
 show spanning-tree
 show spanning-tree vlan 1
@@ -332,10 +265,7 @@ interface GigabitEthernet0/1
  spanning-tree vlan 1 cost 10
 ! Justification : Rendre ce lien plus attractif (coût bas) pour le VLAN 1.</pre>
                     
-                    <h3>### Niveau 2 (Production Sécurisée) : Hardening</h3>
-                    <pre class="code-cisco">`[commande 1 avec options sécurité]` → *Risque si omis :* [...]
-`[commande 2]` → *Justification best-practice :* [...]</pre>
-                    
+                    <h3>Niveau 2 (Production Sécurisée) : Hardening</h3>
                     <pre class="code-cisco">! 1. Activer les protections de base sur TOUS les ports d'accès
 interface range GigabitEthernet0/1-48
  switchport mode access
@@ -355,11 +285,7 @@ spanning-tree mode rapid-pvst
 show spanning-tree summary | include Mode
 ! Sortie : "Switch is in rapid-pvst mode"</pre>
                     
-                    <h3>### Niveau 3 (Expert/Automatisation) : Script & Scale</h3>
-                    <pre class="code-cisco"># Extrait de script Python (Netmiko) ou playbook Ansible
-[Code pertinent]
-→ Avantage : [Temps gagné, erreurs évitées].</pre>
-                    
+                    <h3>Niveau 3 (Expert/Automatisation) : Script & Scale</h3>
                     <pre class="code-python"># Script Python (Netmiko) pour auditer la configuration STP sur un parc de switches
 from netmiko import ConnectHandler
 import csv
@@ -393,7 +319,7 @@ with open('stp_audit.csv', 'w', newline='') as csvfile:
         writer.writerow(result)
         net_connect.disconnect()
 print("Audit terminé. Voir 'stp_audit.csv'")</pre>
-                    <p><strong>→ Avantage :</strong> [Temps gagné sur l'audit de sécurité, erreurs évitées, documentation automatisée.]</p>
+                    <p><strong>→ Avantage :</strong> Temps gagné sur l'audit de sécurité, erreurs évitées, documentation automatisée.</p>
                 </div>
             </div>
         </section>
@@ -401,17 +327,12 @@ print("Audit terminé. Voir 'stp_audit.csv'")</pre>
         <!-- Troubleshooting Section -->
         <section id="depannage">
             <div class="card priority-green">
-                <div class="card-title">
-                    <div>
-                        <i class="fas fa-wrench"></i> 🚨 SCÉNARIO DE DÉPANNAGE AVANCÉ
-                    </div>
-                    <button class="toggle-btn" onclick="toggleSection('depannage-content')">Cliquer pour voir/masquer</button>
-                </div>
+                <h2>SCÉNARIO DE DÉPANNAGE</h2>
                 
-                <div id="depannage-content" class="collapsible-content">
+                <div id="depannage-content">
                     <p><strong>Symptôme Complexe :</strong> Les utilisateurs du VLAN 10 se plaignent de lenteurs intermittentes et de déconnexions. Le monitoring montre une utilisation CPU à 95% sur le switch d'accès SW-ACC-01. Aucune alarme lien down.</p>
                     
-                    <h3>Processus de Diagnostic (Arbre Décisionnel) (Format Texte Libre) :</h3>
+                    <h3>Processus de Diagnostic (arbre décisionnel) :</h3>
                     
                     <p>1. Vérifier les erreurs sur les interfaces : show interface gi0/1-48 | include errors|broadcast. Si broadcast est anormalement élevé (ex: >100k/sec) → Suspicion de tempête de diffusion.</p>
                     
@@ -424,13 +345,6 @@ print("Audit terminé. Voir 'stp_audit.csv'")</pre>
                     <p><strong>Root Cause Probable :</strong> Boucle de couche 2. Un utilisateur a connecté un câble Ethernet entre deux ports d'un switch ou entre deux switches dans le même VLAN, en bypassant les liens trunk managés. Les protections STP (BPDU Guard) étaient désactivées sur ces ports d'accès.</p>
                     
                     <h3>Fix et Rollback :</h3>
-                    
-                    <pre class="code-cisco">! Fix
-[Commandes]
-! Vérification du fix
-[Commandes]
-! Rollback au cas où
-[Commandes de rollback]</pre>
                     
                     <pre class="code-cisco">! 1. IDENTIFICATION ET DÉSACTIVATION MANUELLE (CRISE)
 ! Trouver le port avec le plus de traffic broadcast
@@ -464,14 +378,9 @@ interface GigabitEthernet0/23
         <!-- Connections Section -->
         <section id="connections">
             <div class="card priority-blue">
-                <div class="card-title">
-                    <div>
-                        <i class="fas fa-network-wired"></i> 🔗 CONNECTIONS SYSTÉMIQUES
-                    </div>
-                    <button class="toggle-btn" onclick="toggleSection('connections-content')">Cliquer pour voir/masquer</button>
-                </div>
+                <h2>LIENS ENTRE LES NOTIONS</h2>
                 
-                <div id="connections-content" class="collapsible-content">
+                <div id="connections-content">
                     <p><strong>← Module Précédent (VLANs & Trunking) :</strong> STP utilise les VLAN IDs via l'Extended System ID. Une mauvaise configuration de trunk (ex: VLAN natif incorrect) ou de VLAN peut mener STP à créer une topologie sous-optimale ou à bloquer le mauvais lien.</p>
                     
                     <p><strong>→ Module Suivant (EtherChannel & FHRP) :</strong> STP voit un EtherChannel (LAG) comme un seul lien logique. C'est la méthode privilégiée pour fournir de la redondance sans que STP ne bloque un des liens physiques. Comprendre les coûts STP est crucial pour configurer des EtherChannels efficaces. Les protocoles FHRP comme HSRP/GLBP fonctionnent au-dessus de STP ; si STP bloque le chemin vers le routeur actif, la redondance L3 échoue.</p>
@@ -484,14 +393,9 @@ interface GigabitEthernet0/23
         <!-- Validation Section -->
         <section id="validation">
             <div class="card priority-purple">
-                <div class="card-title">
-                    <div>
-                        <i class="fas fa-check-double"></i> ❓ VALIDATION PAR EXERCICE MENTAL
-                    </div>
-                    <button class="toggle-btn" onclick="toggleSection('validation-content')">Cliquer pour voir/masquer</button>
-                </div>
+                <h2>EXERCICES D'AUTO-ÉVALUATION</h2>
                 
-                <div id="validation-content" class="collapsible-content">
+                <div id="validation-content">
                     <p><strong>Question de Concept :</strong> En utilisant l'analogie du contrôle aérien, expliquez ce qui se passe si la tour de contrôle principale (Root Bridge) tombe en panne. Qui prend le relais et comment les avions (trames) sont-ils informés du nouveau plan ?</p>
                     
                     <p><strong>Question de Piège :</strong> Un switch a une priorité de 28672 pour le VLAN 100. Quel est le VLAN ID ? (Rappel : Priorité = Base + VLAN ID. 28672 - 28672 % 4096 = 28672. (28672 % 4096 = 0). Donc Base = 28672, VLAN ID = 0? Impossible. En fait, 28672 / 4096 = 7. La base est 7*4096=28672. Donc VLAN ID = 0. Cela signifie que la priorité a été configurée sans considérer le VLAN, ou qu'il s'agit du VLAN 1 (car 28672+1=28673). C'est un piège !)</p>
@@ -507,19 +411,14 @@ interface GigabitEthernet0/23
         <!-- Micro-Kit Section -->
         <section id="microkit">
             <div class="card priority-green">
-                <div class="card-title">
-                    <div>
-                        <i class="fas fa-compress-arrows-alt"></i> 🧩 MICRO-KIT ESSENTIEL (SYNTHÈSE 1 PAGE A4)
-                    </div>
-                    <button class="toggle-btn" onclick="toggleSection('microkit-content')">Cliquer pour voir/masquer</button>
-                </div>
+                <h2>FICHE DE SYNTHÈSE (1 PAGE A4)</h2>
                 
-                <div id="microkit-content" class="collapsible-content">
-                    <p>À la fin du Module-Kit de Maîtrise, générez un Micro-Kit Ultra-Synthétique tenant sur une seule page A4, contenant :</p>
+                <div id="microkit-content">
+                    <p>L'essentiel du module, à garder sous les yeux.</p>
                     
                     <div class="microkit-grid">
                         <div class="microkit-item">
-                            <h4><i class="fas fa-gavel"></i> Les 5 Lois Immuables (version courte)</h4>
+                            <h4>Les 5 Lois Immuables (version courte)</h4>
                             <ol>
                                 <li><strong>STP bloque</strong> pour éviter les boucles.</li>
                                 <li><strong>Le Root est élu</strong> au BID le plus bas.</li>
@@ -530,7 +429,7 @@ interface GigabitEthernet0/23
                         </div>
                         
                         <div class="microkit-item">
-                            <h4><i class="fas fa-sitemap"></i> Un Carte des concepts simplifié (diagramme flowchart TD)</h4>
+                            <h4>Un Carte des concepts simplifié (diagramme flowchart TD)</h4>
                             <div class="mermaid">
 flowchart TD
     S[Start: STP Goal] --> R[Élire Root Bridge<br>Lowest BID Wins]
@@ -544,7 +443,7 @@ flowchart TD
                         </div>
                         
                         <div class="microkit-item">
-                            <h4><i class="fas fa-terminal"></i> Les 6 commandes CLI incontournables du module</h4>
+                            <h4>Les 6 commandes CLI incontournables du module</h4>
                             <ol>
                                 <li><code>show spanning-tree vlan X</code></li>
                                 <li><code>show spanning-tree root</code></li>
@@ -556,7 +455,7 @@ flowchart TD
                         </div>
                         
                         <div class="microkit-item">
-                            <h4><i class="fas fa-exclamation-triangle"></i> Les 3 pièges CCNA les plus fréquents</h4>
+                            <h4>Les 3 pièges CCNA les plus fréquents</h4>
                             <ol>
                                 <li>Priorité par défaut = 32768, mais <strong>BID = 32768 + VLAN ID</strong>.</li>
                                 <li><strong>PortFast sans BPDU Guard</strong> est dangereux.</li>
@@ -565,7 +464,7 @@ flowchart TD
                         </div>
                         
                         <div class="microkit-item">
-                            <h4><i class="fas fa-wrench"></i> Un scénario de dépannage résumé en 3 étapes</h4>
+                            <h4>Un scénario de dépannage résumé en 3 étapes</h4>
                             <ol>
                                 <li><strong>Symptôme :</strong> CPU élevé, broadcast storm. <strong>Action :</strong> <code>show interface | i broadcast</code> → trouver le port.</li>
                                 <li><strong>Diagnostic :</strong> Boucle L2. <strong>Action :</strong> <code>shutdown</code> le port fautif.</li>
@@ -574,7 +473,7 @@ flowchart TD
                         </div>
                         
                         <div class="microkit-item">
-                            <h4><i class="fas fa-project-diagram"></i> Un mini-schéma Un diagramme flowchart TD ultra-intuitif</h4>
+                            <h4>Mini-schéma</h4>
                             <div class="mermaid">
 flowchart TD
     A[Topologie avec<br>redondance L2] --> B{STP Activé?}
@@ -587,14 +486,14 @@ flowchart TD
                         </div>
                         
                         <div class="microkit-item">
-                            <h4><i class="fas fa-shield-alt"></i> 1 risque sécurité + la mitigation la plus cruciale</h4>
+                            <h4>1 risque sécurité + la mitigation la plus cruciale</h4>
                             <p><strong>Risque :</strong> Usurpation de Root Bridge via BPDU forgées.</p>
                             <p><strong>Mitigation :</strong> <code>spanning-tree bpduguard enable</code> sur <strong>TOUS</strong> les ports d'accès (<code>switchport mode access</code>).</p>
                         </div>
                         
                         <div class="microkit-item">
-                            <h4><i class="fas fa-calculator"></i> 1 Équation clé (ex: "STP = Priorité + MAC → Root")</h4>
-                            <p style="background-color:#0d0d1e; padding: 10px; border-radius: 5px; font-family: monospace; border:1px solid rgba(74,242,200,.18);">
+                            <h4>Équation clé</h4>
+                            <p>
                                 <strong>STP Decision =</strong><br>
                                 Lowest [Root BID] →<br>
                                 Lowest [Path Cost] →<br>
@@ -609,45 +508,11 @@ flowchart TD
             </div>
         </section>
     </div>
-	 <div style="text-align: center; margin-top: 50px; padding-top: 20px; border-top:1px solid var(--light-border); color:#9aa8ba; font-size: 0.9rem;">
-        <p>Module-Kit de Maîtrise - Concepts du STP</p>
-        <p>© 2025</p>
-    </div>
         </div>
       </section>
     </main>
   </div>
 </div>
-<script>
-        // Toggle section content
-        function toggleSection(sectionId) {
-            const section = document.getElementById(sectionId);
-            if (section.style.display === 'none') {
-                section.style.display = 'block';
-            } else {
-                section.style.display = 'none';
-            }
-        }
-
-        // Initialize Mermaid
-        mermaid.initialize({
-            startOnLoad: true,
-            theme: 'default',
-            flowchart: {
-                useMaxWidth: true,
-                htmlLabels: true,
-                curve: 'basis'
-            }
-        });
-
-        // Initialize all sections as visible
-        document.addEventListener('DOMContentLoaded', function() {
-            const sections = document.querySelectorAll('.collapsible-content');
-            sections.forEach(section => {
-                section.style.display = 'block';
-            });
-        });
-    </script>
 <script>
   document.addEventListener('DOMContentLoaded', function () {
     document.querySelectorAll('.nav a').forEach(function (link) {
@@ -696,6 +561,7 @@ flowchart TD
     });
   });
 </script>
+<script src="../assets/mise-en-page.js"></script>
 </body>
 </html>
 

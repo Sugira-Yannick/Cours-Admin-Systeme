@@ -757,9 +757,9 @@ code,pre,kbd,samp{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!i
         </section>
         
         <section id="securite" class="section-security">
-            <h2><i class="fas fa-lock icon color-orange"></i>##  SÉCURITÉ ET PRATIQUE MÉTIER</h2>
+            <h2><i class="fas fa-lock icon color-orange"></i>SÉCURITÉ ET PRATIQUE MÉTIER</h2>
             
-            <h3><i class="fas fa-exclamation-triangle icon color-red"></i>#  RISQUE PRINCIPAL</h3>
+            <h3><i class="fas fa-exclamation-triangle icon color-red"></i>RISQUE PRINCIPAL</h3>
             <p><strong>Risque Principal :</strong> Configuration de routes statiques incorrectes créant des trous noirs (black holes) ou des boucles de routage.</p>
             
             <div class="toggle-section" onclick="toggleSection('attaque-details')">
@@ -835,7 +835,7 @@ ip route 192.168.1.0 255.255.255.0 10.1.1.2 name "Route vers serveurs RH"</code>
             <h2><i class="fas fa-cogs icon color-gray"></i>LAB : DE LA CONFIGURATION À L'AUTOMATISATION</h2>
             
             <div class="toggle-section" onclick="toggleSection('niveau1')">
-                <h3><i class="fas fa-caret-right toggle-icon icon"></i>### Niveau 1 (CCNA) : Configuration Fondamentale</h3>
+                <h3><i class="fas fa-caret-right toggle-icon icon"></i>Niveau 1 (CCNA) : Configuration Fondamentale</h3>
             </div>
             <div id="niveau1" class="toggle-content">
                 <pre class="cisco-command"><code>! Configuration d'une route statique simple
@@ -857,7 +857,7 @@ R1# show ip route | begin Gateway
             </div>
             
             <div class="toggle-section" onclick="toggleSection('niveau2')">
-                <h3><i class="fas fa-caret-right toggle-icon icon"></i>### Niveau 2 (Production Sécurisée) : Hardening</h3>
+                <h3><i class="fas fa-caret-right toggle-icon icon"></i>Niveau 2 (Production Sécurisée) : Hardening</h3>
             </div>
             <div id="niveau2" class="toggle-content">
                 <pre class="cisco-command"><code>! 1. REMPLACER les routes par interface par des routes par next-hop
@@ -874,7 +874,7 @@ R1(config)# ip route 0.0.0.0 0.0.0.0 198.51.100.1 250 <!-- Lien backup, AD=250 -
             </div>
             
             <div class="toggle-section" onclick="toggleSection('niveau3')">
-                <h3><i class="fas fa-caret-right toggle-icon icon"></i>### Niveau 3 (Expert/Automatisation) : Script & Scale</h3>
+                <h3><i class="fas fa-caret-right toggle-icon icon"></i>Niveau 3 (Expert/Automatisation) : Script & Scale</h3>
             </div>
             <div id="niveau3" class="toggle-content">
                 <pre class="python-code"><code># Script Python (Netmiko) pour auditer et corriger les routes statiques
